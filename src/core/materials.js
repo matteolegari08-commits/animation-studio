@@ -1,5 +1,6 @@
 import * as T from 'three';
 export const materials={wood:[ '#93613c',.76,0],stone:['#888b91',.94,0],sand:['#d8b77d',.98,0],snow:['#e8f4ff',.85,0],concrete:['#a4a4a0',.91,0],metal:['#aebac7',.32,.8],glass:['#b9e5ee',.12,.05],fabric:['#8b536a',.98,0],grass:['#688e43',.95,0]};
+Object.assign(materials,{brick:['#a35c46',.9,0],plaster:['#e2d4bd',.9,0],asphalt:['#42454b',.95,0]});
 const cache=new Map();
 function texture(kind){
  if(cache.has(kind))return cache.get(kind);
@@ -21,7 +22,15 @@ function proceduralMaterial(kind,options={}){
 }
 
  // External PBR maps are optional; procedural fallback remains available offline.
- export const pbrLibrary={};
+ export const pbrSources={
+ wood: 'Wood034',
+ concrete: 'Concrete034',
+ brick: 'Bricks037',
+ plaster: 'Concrete012',
+ stone: 'Concrete037',
+ asphalt: 'Concrete049'
+};
+export const pbrLibrary=Object.fromEntries(Object.keys(pbrSources).map(k=>[k,Object.fromEntries(['color','normal','roughness'].map(m=>[m,new URL('../../assets/pbr/'+k+'/'+m+'.jpg',import.meta.url).href]))]));
  const loader=new T.TextureLoader();
  export function registerPBR(kind,maps){pbrLibrary[kind]={...maps}}
  export function makeMaterial(kind,options={}){
