@@ -13,9 +13,25 @@ function texture(kind){
  const p=(y*256+i)*4;im.data[p]=im.data[p+1]=im.data[p+2]=v;im.data[p+3]=255;}
  x.putImageData(im,0,0);const t=new T.CanvasTexture(c);t.wrapS=t.wrapT=T.RepeatWrapping;t.colorSpace=T.SRGBColorSpace;cache.set(kind,t);return t;
 }
-export function makeMaterial(kind,options={}){
+function proceduralMaterial(kind,options={}){
  const [color,roughness,metalness]=materials[kind]??materials.concrete;
  const t=texture(kind).clone();t.repeat.set(options.repeat??2,options.repeat??2);t.needsUpdate=true;
  const glass=kind==='glass';
  return new T.MeshStandardMaterial({color:options.color??color,roughness:options.roughness??roughness,metalness:options.metalness??metalness,map:glass?null:t,bumpMap:glass?null:t,bumpScale:options.bump??.025,transparent:glass,opacity:glass?(options.opacity??.38):1,depthWrite:!glass});
 }
+
+ // External PBR maps are optional; procedural fallback remains available offline.
+ export const pbrLibrary={};
+ const loader=new T.TextureLoader();
+ export function registerPBR(kind,maps){pbrLibrary[kind]={...maps}}
+ export function makeMaterial(kind,options={}){
+ const m=proceduralMaterial(kind,options),maps=options.maps??pbrLibrary[kind];
+ if(!maps||kind==='glass')return m;
+ let disposed=false;const owned=new Set([m.map].filter(Boolean));
+ m.addEventListener('dispose',()=>{disposed=true;for(const t of owned)t.dispose();owned.clear()});
+ for(const [key,field] of [['color','map'],['normal','normalMap'],['roughness','roughnessMap'],['metalness','metalnessMap']]){
+ if(!maps[key])continue;
+ loader.load(maps[key],t=>{if(disposed){t.dispose();return}t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.setScalar(options.repeat??2);t.colorSpace=key==='color'?T.SRGBColorSpace:T.NoColorSpace;t.anisotropy=4;owned.add(t);m[field]=t;if(key==='normal'){m.bumpMap=null;m.normalScale.setScalar(options.normalStrength??.7)}if(key==='color')m.color.set(options.color??'#ffffff');if(key==='roughness')m.roughness=1;m.needsUpdate=true;options.onLoad?.()},undefined,()=>options.onError?.(key));
+ }
+ return m;
+ }
