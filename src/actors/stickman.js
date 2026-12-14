@@ -1,6 +1,6 @@
 import * as T from 'three';
 import { V, group, link, cyl, ball, matte, torus, box, fabric, batch, mesh, rng } from 'core/kit';
-import { face } from './face.js?v=41';
+import { face } from './face.js?v=42';
 
 function hat(head, color, trim, rand) {
   const shell = group(head, 0, 0.24, 0),
@@ -44,6 +44,7 @@ function hairstyle(head,style){
  for(let j=0;j<=M;j++)for(let i=0;i<=N;i++){const a=i/N*Math.PI*2,front=Math.max(0,Math.cos(a)),limit=(long?2.15:1.75)-(long?1.12:.72)*Math.pow(front,3),t=.001+(limit-.001)*j/M,r=.487+.008*Math.sin(a*9)*Math.sin(t);pos.push(r*Math.sin(t)*Math.sin(a),r*Math.cos(t),r*Math.sin(t)*Math.cos(a));}
  for(let j=0;j<M;j++)for(let i=0;i<N;i++){const k=j*(N+1)+i;idx.push(k,k+1,k+N+1,k+1,k+N+2,k+N+1)}
  const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));geo.setIndex(idx);geo.computeVertexNormals();const scalp=mesh(g,geo,m);scalp.material.side=T.DoubleSide;
+ if(['fringe','messy','curly','part'].includes(kind))scalp.visible=false;
  function lock(points,width,depth=width*.65,mat=m){
  const curve=new T.CatmullRomCurve3(points.map(p=>V(...p)));const p=[],ix=[],n=24,k=12;
  for(let j=0;j<=n;j++){const t=j/n,c=curve.getPoint(t),d=curve.getTangent(t).normalize(),u=new T.Vector3(0,0,1).cross(d).normalize();if(u.lengthSq()<.01)u.set(1,0,0);const v=d.clone().cross(u).normalize(),w=Math.max(.035,Math.sin(Math.PI*(.12+.88*t))**.55);
@@ -78,7 +79,18 @@ export function stickman(parent, style = {}) {
   ball(head, matte(skin), 0, 0, 0, 0.47, 0.47, 0.47, 64);
   const draw = face(head, 0.47, style);
   if (style.hat === false) hairstyle(head, style);
-  if(style.glasses!=='none'&&style.glasses){const gm=matte('#252331');for(const sign of [-1,1]){torus(head,gm,sign*.18,.015,.43,.115,.014);if(style.glasses==='sun')ball(head,gm,sign*.18,.015,.435,.115,.115,.025)}box(head,gm,0,.015,.46,.13,.025,.025)}
+  if(style.glasses!=='none'&&style.glasses){
+ const gm=matte('#252331');
+ const bar=(a,b,r=.015)=>{const o=cyl(head,gm,0,0,0,r,1);link(o,V(...a),V(...b))};
+ for(const sign of [-1,1]){
+ const ring=torus(head,gm,sign*.19,.015,.455,.132,.018);ring.scale.y=.94;
+ if(style.glasses==='sun')ball(head,gm,sign*.19,.015,.455,.128,.12,.026);
+ bar([sign*.32,.035,.455],[sign*.46,.035,.30]);
+ bar([sign*.46,.035,.30],[sign*.48,.035,-.09]);
+ bar([sign*.48,.035,-.09],[sign*.46,-.045,-.20]);
+ }
+ bar([-.06,.04,.455],[0,.075,.48]);bar([0,.075,.48],[.06,.04,.455]);
+ }
   if(style.earrings)for(const sign of [-1,1]){const e=torus(head,0xe8bc56,sign*.46,-.15,0,.065,.012);e.rotation.y=sign*.65}
   const pom = style.hat === false ? null : hat(head, cap, accent, random);
   const thickness = style.thickness ?? 1;
