@@ -15,7 +15,27 @@ export function createTerrain(name='plain',options={}){
  return h*fade;
  }
  const pos=geo.attributes.position;for(let i=0;i<pos.count;i++)pos.setY(i,heightAt(pos.getX(i),pos.getZ(i)));pos.needsUpdate=true;geo.computeVertexNormals();
- const land=new T.Mesh(geo,makeMaterial(p.material,{repeat:size/3,...p.materialOptions}));land.receiveShadow=true;root.add(land);
+ const land=new T.Mesh(geo,makeMaterial(p.material,{repeat:size/3,...p.materialOptions}));
+// Natural terrain colors, using multiple spatial scales rather than repeating stripes.
+if(['plain','hills','mountains'].includes(name)){
+ const colors=[],c=new T.Color(),low=new T.Color(name==='plain'?'#83b94f':'#658d40'),high=new T.Color(name==='plain'?'#b4d77b':'#9db963'),rock=new T.Color('#96938b'),darkRock=new T.Color('#686b65');
+ for(let i=0;i<pos.count;i++){
+ const x=pos.getX(i),z=pos.getZ(i),y=pos.getY(i),seed=p.seed;
+ const noise=.5+.22*Math.sin(x*.49+Math.sin(z*.32+seed)*2)+.17*Math.cos(z*.73+x*.24)+.08*Math.sin(x*2.7+z*1.9);
+ c.copy(low).lerp(high,T.MathUtils.clamp(noise,0,1));
+ if(name==='mountains'){
+ const slope=Math.hypot(heightAt(x+.15,z)-heightAt(x-.15,z),heightAt(x,z+.15)-heightAt(x,z-.15))/.3;
+ const amount=T.MathUtils.smoothstep(y,.25,Math.max(.7,p.height*.43))*.75+T.MathUtils.smoothstep(slope,.25,1.1)*.25;
+ const stone=darkRock.clone().lerp(rock,T.MathUtils.clamp(noise+.12*Math.sin(y*12+x*.8),0,1));
+ c.lerp(stone,amount);
+ }
+ colors.push(c.r,c.g,c.b);
+ }
+ geo.setAttribute('color',new T.Float32BufferAttribute(colors,3));
+ land.material.map?.dispose();land.material.dispose();
+ land.material=new T.MeshStandardMaterial({vertexColors:true,roughness:.96});
+}
+land.receiveShadow=true;root.add(land);
  if(p.water){const water=new T.Mesh(new T.PlaneGeometry(size,size),new T.MeshStandardMaterial({color:p.waterColor??'#328ea8',roughness:.22,metalness:.15,transparent:true,opacity:.88}));water.rotation.x=-Math.PI/2;water.position.y=p.waterLevel??-.18;root.add(water)}
  return {root,heightAt,dispose(){root.traverse(o=>{if(o.isMesh){o.geometry.dispose();o.material.map?.dispose();o.material.dispose()}})}};
 }
