@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {terrains,createTerrain} from './src/sets/terrain.js?v=80';
 import {materials,makeMaterial} from './src/core/materials.js?v=70';
 import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
 import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
@@ -104,3 +105,13 @@ ec('material').onchange=()=>{samples.visible=true;ec('samples').checked=true;for
 function updateLighting(){const name=ec('lighting').value,p=lightingPresets[name];applyLighting(scene,{hemi,key,rim},name,{power:p.power*Number(ec('power').value),fog:Number(ec('fog').value)});renderer.toneMappingExposure=Number(ec('exposure').value);draw()}
 for(const k of ['lighting','power','fog','exposure'])ec(k).oninput=updateLighting;
 document.querySelector('h1').textContent='Character Studio / Material & Lighting 07';
+
+const terrainPanel=document.createElement('section');terrainPanel.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(terrainPanel,lib);
+terrainPanel.innerHTML='<h2>Terrain Engine</h2><label>Mostra terreno <input id="terrainOn" type="checkbox"></label><label>Tipo <select id="terrainType"></select></label><label>Rilievo <input id="terrainHeight" type="range" min="0" max="2" step=".1" value="1"></label><label>Dimensione <input id="terrainSize" type="range" min="16" max="64" step="4" value="32"></label><label>Acqua <input id="terrainWater" type="checkbox"></label><label>Seed <input id="terrainSeed" type="number" value="1" style="width:65px"></label><button id="terrainRandom">Nuova variante</button>';
+const tc=id=>terrainPanel.querySelector('#'+id);
+for(const [k,l] of Object.entries({plain:'Pianura',hills:'Colline',dunes:'Dune',mountains:'Montagne',snow:'Neve',island:'Isola'}))tc('terrainType').add(new Option(l,k));
+let terrain=null;
+function refreshTerrain(){if(terrain){scene.remove(terrain.root);terrain.dispose();terrain=null}const on=tc('terrainOn').checked;floor.visible=!on;if(on){const name=tc('terrainType').value;terrain=createTerrain(name,{height:terrains[name].height*Number(tc('terrainHeight').value),size:Number(tc('terrainSize').value),seed:Number(tc('terrainSeed').value)||1,water:tc('terrainWater').checked});scene.add(terrain.root)}draw()}
+for(const k of ['terrainOn','terrainType','terrainHeight','terrainSize','terrainWater','terrainSeed'])tc(k).onchange=()=>{if(k==='terrainType')tc('terrainWater').checked=!!terrains[tc(k).value].water;if(k!=='terrainOn')tc('terrainOn').checked=true;refreshTerrain()};
+tc('terrainRandom').onclick=()=>{tc('terrainSeed').value=Math.floor(Math.random()*10000);tc('terrainOn').checked=true;refreshTerrain()};
+document.querySelector('h1').textContent='Character Studio / Terrain 08';
