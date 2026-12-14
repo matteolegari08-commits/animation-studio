@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {createArchitecture} from './src/sets/architecture.js?v=100';
 import {scatterObjects} from './src/sets/objects.js?v=90';
 import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
 import {materials,makeMaterial} from './src/core/materials.js?v=70';
@@ -126,3 +127,12 @@ function refreshObjects(){for(const g of objectGroups){scene.remove(g.root);g.di
 oc('objectAdd').onclick=()=>{if(objectLayers.length>=12){oc('objectStatus').textContent='Limite anteprima: 12 gruppi';return}objectLayers.push({type:oc('objectType').value,count:Number(oc('objectCount').value),scale:Number(oc('objectScale').value),seed:Math.floor(Math.random()*1e6)});refreshObjects()};
 oc('objectClear').onclick=()=>{objectLayers=[];refreshObjects()};
 document.querySelector('h1').textContent='Character Studio / Objects 09';
+
+const arch=document.createElement('section');arch.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(arch,lib);
+arch.innerHTML='<h2>Architecture Engine</h2><label>Struttura <select id="archType"></select></label><label>Larghezza <input id="archW" type="range" min="2" max="10" step=".5" value="4"></label><label>Profondità <input id="archD" type="range" min="2" max="16" step=".5" value="4"></label><label>Altezza piano <input id="archH" type="range" min="2.4" max="5" step=".2" value="2.8"></label><label>Piani edificio <input id="archFloors" type="range" min="1" max="5" value="3"></label><label>Colore pareti <input id="archColor" type="color" value="#e2d4bd"></label><label>Colore tetto <input id="archRoof" type="color" value="#985044"></label><label>Posizione X <input id="archX" type="number" value="0" step=".5"></label><label>Posizione Z <input id="archZ" type="number" value="-4" step=".5"></label><label>Rotazione (gradi) <input id="archRot" type="number" value="0" step="15"></label><button id="archAdd">Aggiungi struttura</button><button id="archClear">Rimuovi strutture</button><p id="archStatus"></p>';
+const arc=id=>arch.querySelector('#'+id);
+for(const [k,l] of Object.entries({house:'Casa',room:'Stanza aperta',building:'Edificio',wall:'Muro con apertura',floor:'Pavimento',road:'Strada'}))arc('archType').add(new Option(l,k));
+let structures=[];
+arc('archAdd').onclick=()=>{if(structures.length>=20)return;const x=Number(arc('archX').value)||0,z=Number(arc('archZ').value)||0;const a=createArchitecture(arc('archType').value,{width:Number(arc('archW').value),depth:Number(arc('archD').value),height:Number(arc('archH').value),floors:Number(arc('archFloors').value),wallColor:arc('archColor').value,roofColor:arc('archRoof').value,position:[x,terrain?.heightAt(x,z)??0,z],rotation:Number(arc('archRot').value)*Math.PI/180});structures.push(a);scene.add(a.root);arc('archStatus').textContent=structures.length+' strutture';draw()};
+arc('archClear').onclick=()=>{for(const a of structures){scene.remove(a.root);a.dispose()}structures=[];arc('archStatus').textContent='0 strutture';draw()};
+document.querySelector('h1').textContent='Character Studio / Architecture 10';
