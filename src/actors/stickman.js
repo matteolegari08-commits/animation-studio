@@ -56,7 +56,12 @@ export function stickman(parent, style = {}) {
   ball(head, matte(skin), 0, 0, 0, 0.47, 0.47, 0.47, 64);
   const draw = face(head, 0.47);
   const pom = style.hat === false ? null : hat(head, cap, accent, random);
-  const spine = cyl(root, body, 0, 0, 0, 0.085, 1, 0.091);
+  const thickness = style.thickness ?? 1;
+  const headSize = style.headSize ?? 1;
+  head.scale.setScalar(headSize);
+  const spine = cyl(root, body, 0, 0, 0, 0.085 * thickness, 1, 0.091 * thickness);
+  const neck = cyl(root, body, 0, 0, 0, 0.065 * thickness, 1);
+  neck.visible = style.showNeck === true;
   const scarfGroup = group(chest);
   scarfGroup.visible = style.showScarf !== false;
   const belt = torus(scarfGroup, knit, 0, 0.08, 0, 0.178, 0.082);
@@ -67,7 +72,7 @@ export function stickman(parent, style = {}) {
   for (let y of [-0.37, -0.414]) box(tail, gold, 0, y, 0, 0.147, 0.023, 0.065, 0.01);
   for (let i = 0; i < 6; i++) cyl(tail, knit, -0.06 + i * 0.024, -0.48, 0, 0.009, 0.074);
   function limb(sign, arm) {
-    const r = arm ? 0.048 : 0.056;
+    const r = (arm ? 0.048 : 0.056) * thickness;
     const upper = cyl(root, body, 0, 0, 0, r, 1),
       lower = cyl(root, body, 0, 0, 0, r, 1),
       joint = ball(root, body, 0, 0, 0, r);
@@ -78,7 +83,7 @@ export function stickman(parent, style = {}) {
       ball(end, body, -sign * 0.068, 0.025, 0.023, 0.043, 0.063, 0.044).rotation.z = sign * 0.55;
     } else {
       ball(end, body, 0, -0.018, 0.046, 0.109, 0.089, 0.176);
-      ball(end, 0xffe6bc, 0, -0.069, 0.046, 0.108, 0.032, 0.17);
+      ball(end, style.sole ?? 0xffe6bc, 0, -0.069, 0.046, 0.108, 0.032, 0.17);
       end.rotation.y = sign * 0.21;
     }
     return (a, b, bend) => {
@@ -119,7 +124,8 @@ export function stickman(parent, style = {}) {
     link(spine, hip, shoulder);
     chest.position.copy(shoulder);
     chest.rotation.z = -sway;
-    head.position.set(sway, 1.925 + bob, 0.016);
+    head.position.set(sway, 1.925 + bob + (headSize - 1) * 0.47, 0.016);
+    link(neck, shoulder.clone().add(V(0,-0.025,0)), head.position.clone().add(V(0,-0.40 * headSize,0)));
     head.rotation.set(pitch, yaw, tilt, 'YXZ');
     if (pom) pom.rotation.z = 0.3 * Math.sin(t * 5) + tilt;
     tail.rotation.z = -0.28 - wind * 0.97 + 0.07 * Math.sin(t * 7);
