@@ -1,9 +1,9 @@
 import * as T from 'three';
-import {makeMaterial} from '../core/materials.js?v=101';
+import {makeMaterial} from '../core/materials.js?v=102';
 export function createArchitecture(type='house',options={}){
  const p={width:4,depth:4,height:2.8,wallColor:'#e2d4bd',roofColor:'#985044',...options};
  const root=new T.Group(),w=p.width,d=p.depth,h=p.height,t=.16;
- const wall=makeMaterial('concrete',{color:p.wallColor,maps:p.wallMaps,onLoad:p.onLoad}),wood=makeMaterial('wood',{maps:p.floorMaps,onLoad:p.onLoad}),glass=makeMaterial('glass'),roof=makeMaterial('stone',{color:p.roofColor,maps:p.roofMaps,onLoad:p.onLoad}),road=makeMaterial('concrete',{color:'#42454b',maps:p.roadMaps,onLoad:p.onLoad}),white=new T.MeshStandardMaterial({color:'#eee4bc'});
+ const wall=makeMaterial(p.wallMaterial??'plaster',{color:p.wallColor,maps:p.wallMaps,onLoad:p.onLoad}),wood=makeMaterial('wood',{maps:p.floorMaps,onLoad:p.onLoad}),glass=makeMaterial('glass'),roof=makeMaterial('stone',{color:p.roofColor,maps:p.roofMaps,onLoad:p.onLoad}),road=makeMaterial('asphalt',{color:'#a0a0a0',maps:p.roadMaps,onLoad:p.onLoad}),white=new T.MeshStandardMaterial({color:'#eee4bc'});
  const owned=[wall,wood,glass,roof,road,white];
  function box(x,y,z,a,b,c,mat){const m=new T.Mesh(new T.BoxGeometry(a,b,c),mat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;root.add(m);return m}
  function facade(z,door=true){const opening=door?Math.min(1,w*.3):Math.min(1.5,w*.4),oh=door?Math.min(2.05,h*.8):h*.42,base=door?0:h*.3;
