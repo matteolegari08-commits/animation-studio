@@ -57,10 +57,12 @@ export function stickman(parent, style = {}) {
   const draw = face(head, 0.47);
   const pom = style.hat === false ? null : hat(head, cap, accent, random);
   const spine = cyl(root, body, 0, 0, 0, 0.085, 1, 0.091);
-  const belt = torus(chest, knit, 0, 0.08, 0, 0.178, 0.082);
+  const scarfGroup = group(chest);
+  scarfGroup.visible = style.showScarf !== false;
+  const belt = torus(scarfGroup, knit, 0, 0.08, 0, 0.178, 0.082);
   belt.rotation.x = 1.48;
-  torus(chest, knit, 0, 0.016, 0, 0.172, 0.07).rotation.x = 1.68;
-  const tail = group(chest, -0.148, 0.06, 0.12);
+  torus(scarfGroup, knit, 0, 0.016, 0, 0.172, 0.07).rotation.x = 1.68;
+  const tail = group(scarfGroup, -0.148, 0.06, 0.12);
   box(tail, knit, 0, -0.224, 0, 0.145, 0.49, 0.063, 0.029);
   for (let y of [-0.37, -0.414]) box(tail, gold, 0, y, 0, 0.147, 0.023, 0.065, 0.01);
   for (let i = 0; i < 6; i++) cyl(tail, knit, -0.06 + i * 0.024, -0.48, 0, 0.009, 0.074);
