@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {scatterObjects} from './src/sets/objects.js?v=90';
 import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
 import {materials,makeMaterial} from './src/core/materials.js?v=70';
 import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
@@ -111,7 +112,17 @@ terrainPanel.innerHTML='<h2>Terrain Engine</h2><label>Mostra terreno <input id="
 const tc=id=>terrainPanel.querySelector('#'+id);
 for(const [k,l] of Object.entries({plain:'Pianura',hills:'Colline',dunes:'Dune',mountains:'Montagne',snow:'Neve',island:'Isola'}))tc('terrainType').add(new Option(l,k));
 let terrain=null;
-function refreshTerrain(){if(terrain){scene.remove(terrain.root);terrain.dispose();terrain=null}const on=tc('terrainOn').checked;floor.visible=!on;if(on){const name=tc('terrainType').value;terrain=createTerrain(name,{height:terrains[name].height*Number(tc('terrainHeight').value),size:Number(tc('terrainSize').value),seed:Number(tc('terrainSeed').value)||1,water:tc('terrainWater').checked});scene.add(terrain.root)}draw()}
+function refreshTerrain(){if(terrain){scene.remove(terrain.root);terrain.dispose();terrain=null}const on=tc('terrainOn').checked;floor.visible=!on;if(on){const name=tc('terrainType').value;terrain=createTerrain(name,{height:terrains[name].height*Number(tc('terrainHeight').value),size:Number(tc('terrainSize').value),seed:Number(tc('terrainSeed').value)||1,water:tc('terrainWater').checked});scene.add(terrain.root)}refreshObjects();draw()}
 for(const k of ['terrainOn','terrainType','terrainHeight','terrainSize','terrainWater','terrainSeed'])tc(k).onchange=()=>{if(k==='terrainType')tc('terrainWater').checked=!!terrains[tc(k).value].water;if(k!=='terrainOn')tc('terrainOn').checked=true;refreshTerrain()};
 tc('terrainRandom').onclick=()=>{tc('terrainSeed').value=Math.floor(Math.random()*10000);tc('terrainOn').checked=true;refreshTerrain()};
 document.querySelector('h1').textContent='Character Studio / Terrain 08.1';
+
+const objPanel=document.createElement('section');objPanel.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(objPanel,lib);
+objPanel.innerHTML='<h2>Object Engine</h2><label>Oggetti <select id="objectType"></select></label><label>Quantità <input id="objectCount" type="range" min="1" max="100" value="25"></label><label>Dimensione <input id="objectScale" type="range" min=".25" max="2" step=".05" value="1"></label><button id="objectAdd">Aggiungi gruppo</button><button id="objectClear">Rimuovi tutti</button><p id="objectStatus"></p>';
+const oc=id=>objPanel.querySelector('#'+id);
+for(const [k,l] of Object.entries({tree:'Alberi',pine:'Conifere',palm:'Palme',cactus:'Cactus',rock:'Rocce',bush:'Cespugli',grass:'Erba'}))oc('objectType').add(new Option(l,k));
+let objectLayers=[],objectGroups=[];
+function refreshObjects(){for(const g of objectGroups){scene.remove(g.root);g.dispose()}objectGroups=[];let total=0;for(const layer of objectLayers){const g=scatterObjects(layer.type,{...layer,size:terrain?Number(tc('terrainSize').value)*.85:18,heightAt:terrain?.heightAt??(()=>0),minHeight:terrain&&tc('terrainWater').checked?-.16:-Infinity});objectGroups.push(g);scene.add(g.root);total+=g.count}oc('objectStatus').textContent=objectLayers.length+' gruppi · '+total+' oggetti';draw()}
+oc('objectAdd').onclick=()=>{if(objectLayers.length>=12){oc('objectStatus').textContent='Limite anteprima: 12 gruppi';return}objectLayers.push({type:oc('objectType').value,count:Number(oc('objectCount').value),scale:Number(oc('objectScale').value),seed:Math.floor(Math.random()*1e6)});refreshObjects()};
+oc('objectClear').onclick=()=>{objectLayers=[];refreshObjects()};
+document.querySelector('h1').textContent='Character Studio / Objects 09';
