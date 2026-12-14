@@ -1,6 +1,6 @@
 import * as T from 'three';
 import { V, group, link, cyl, ball, matte, torus, box, fabric, batch, mesh, rng } from 'core/kit';
-import { face } from './face.js?v=40';
+import { face } from './face.js?v=41';
 
 function hat(head, color, trim, rand) {
   const shell = group(head, 0, 0.24, 0),
@@ -35,20 +35,27 @@ function hat(head, color, trim, rand) {
   batch(pom);
   return pom;
 }
-function hairstyle(head, style) {
-  const kind=style.hair ?? 'none';
-  if(kind==='none')return;
-  const g=group(head), m=matte(style.hairColor ?? '#493023',{roughness:.8});
-  const tuft=(x,y,z,a,b,c,tilt=0)=>{const o=ball(g,m,x,y,z,a,b,c,24);o.rotation.z=tilt;return o};
-  // A spherical scalp cap, with a higher hairline at the front.
-  const capGeo=new T.SphereGeometry(.482,40,20,0,Math.PI*2,0,1.12);
-  mesh(g,capGeo,m);
-  tuft(0,.15,-.20,.43,.33,.29);
-  if(kind==='fringe'){for(let i=0;i<5;i++)tuft((i-2)*.14,.32-.025*Math.abs(i-2),.32,.12,.19,.15,-.25);}
-  if(kind==='curly'){for(let j=0;j<3;j++){const theta=.28+j*.39;const n= j===0?5:10;for(let i=0;i<n;i++){const a=i*2*Math.PI/n+j*.4;tuft(.43*Math.sin(theta)*Math.sin(a),.43*Math.cos(theta),.43*Math.sin(theta)*Math.cos(a),.145,.145,.145)}}}
-  if(kind==='part'){for(const sign of [-1,1]){tuft(sign*.20,.40,.12,.23,.15,.34,sign*.35);tuft(sign*.25,.27,.32,.15,.23,.15,sign*.55)}}
-  if(kind==='messy'){for(let i=0;i<7;i++){const a=i*2*Math.PI/7;tuft(.26*Math.sin(a),.43+.05*Math.sin(i*3),.26*Math.cos(a),.105,.22,.11,.45*Math.sin(a))}tuft(0,.51,0,.12,.22,.12,-.25)}
-  if(kind==='slick'){for(let i=0;i<5;i++){const o=tuft((i-2)*.15,.42,.02,.105,.13,.40);o.rotation.x=-.24}}
+function hairstyle(head,style){
+ const kind=style.hair??'none';if(kind==='none')return;
+ const g=group(head), color=new T.Color(style.hairColor??'#493023'), m=matte(color,{roughness:.65}), highlight=matte(color.clone().multiplyScalar(1.13),{roughness:.7});
+ const long=['long','bob','waves','ponytail','bun'].includes(kind);
+ // Continuous scalp with a curved hairline: short above the eyes, longer at sides and back.
+ const pos=[],idx=[],N=64,M=24;
+ for(let j=0;j<=M;j++)for(let i=0;i<=N;i++){const a=i/N*Math.PI*2,front=Math.max(0,Math.cos(a)),limit=(long?2.15:1.75)-(long?1.12:.72)*Math.pow(front,3),t=.001+(limit-.001)*j/M,r=.487+.008*Math.sin(a*9)*Math.sin(t);pos.push(r*Math.sin(t)*Math.sin(a),r*Math.cos(t),r*Math.sin(t)*Math.cos(a));}
+ for(let j=0;j<M;j++)for(let i=0;i<N;i++){const k=j*(N+1)+i;idx.push(k,k+1,k+N+1,k+1,k+N+2,k+N+1)}
+ const geo=new T.BufferGeometry();geo.setAttribute('position',new T.Float32BufferAttribute(pos,3));geo.setIndex(idx);geo.computeVertexNormals();const scalp=mesh(g,geo,m);scalp.material.side=T.DoubleSide;
+ function lock(points,width,depth=width*.65,mat=m){
+ const curve=new T.CatmullRomCurve3(points.map(p=>V(...p)));const p=[],ix=[],n=24,k=12;
+ for(let j=0;j<=n;j++){const t=j/n,c=curve.getPoint(t),d=curve.getTangent(t).normalize(),u=new T.Vector3(0,0,1).cross(d).normalize();if(u.lengthSq()<.01)u.set(1,0,0);const v=d.clone().cross(u).normalize(),w=Math.max(.035,Math.sin(Math.PI*(.12+.88*t))**.55);
+ for(let i=0;i<=k;i++){const a=i/k*Math.PI*2,q=c.clone().addScaledVector(u,Math.cos(a)*width*w).addScaledVector(v,Math.sin(a)*depth*w);p.push(q.x,q.y,q.z)}}
+ for(let j=0;j<n;j++)for(let i=0;i<k;i++){const a=j*(k+1)+i;ix.push(a,a+1,a+k+1,a+1,a+k+2,a+k+1)}
+ const h=new T.BufferGeometry();h.setAttribute('position',new T.Float32BufferAttribute(p,3));h.setIndex(ix);h.computeVertexNormals();mesh(g,h,mat);
+ }
+ if(kind==='curly'){for(let j=0;j<4;j++){const t=.18+j*.33,n=5+j*4;for(let i=0;i<n;i++){const a=i/n*6.283+j*.4;ball(g,m,.45*Math.sin(t)*Math.sin(a),.45*Math.cos(t),.45*Math.sin(t)*Math.cos(a),.105,.105,.105,18)}}}
+ else if(kind==='fringe'||kind==='messy'||kind==='slick'){for(let i=0;i<7;i++){const x=(i-3)*.105,y=.48-.10*Math.abs(i-3)/3;lock([[x,y,-.17],[x+.035,y+.055,.07],[x+.055,y-.03,.29],[x+(kind==='messy'?.13:.07),kind==='slick'?y-.04:.25,.43]],.083,.055,i%3===0?highlight:m)}}
+ else {for(const sign of [-1,1]){for(let i=0;i<5;i++){const z=.34-i*.15;const length=kind==='long'||kind==='waves'?.76:kind==='bob'?.38:.13;lock([[sign*.025,.49,z*.6],[sign*.32,.40,z],[sign*.48,.06,z*.8],[sign*(kind==='waves'?.55:.40),-length,z-.08]],.11,.085,i%3===0?highlight:m)}}}
+ if(kind==='ponytail')lock([[0,.32,-.43],[0,.25,-.63],[.05,-.10,-.69],[.09,-.68,-.54]],.20,.17);
+ if(kind==='bun')ball(g,m,0,.40,-.42,.23,.22,.23,32);
 }
 export function stickman(parent, style = {}) {
   const {
@@ -60,7 +67,7 @@ export function stickman(parent, style = {}) {
     scale = 1,
   } = style;
   const root = group(parent);
-  root.scale.setScalar(scale);
+  root.scale.set(scale,scale*(style.height??1),scale);
   const body = matte(ink, { roughness: 0.48 }),
     knit = fabric(scarf),
     gold = fabric(accent),
@@ -71,10 +78,14 @@ export function stickman(parent, style = {}) {
   ball(head, matte(skin), 0, 0, 0, 0.47, 0.47, 0.47, 64);
   const draw = face(head, 0.47, style);
   if (style.hat === false) hairstyle(head, style);
+  if(style.glasses!=='none'&&style.glasses){const gm=matte('#252331');for(const sign of [-1,1]){torus(head,gm,sign*.18,.015,.43,.115,.014);if(style.glasses==='sun')ball(head,gm,sign*.18,.015,.435,.115,.115,.025)}box(head,gm,0,.015,.46,.13,.025,.025)}
+  if(style.earrings)for(const sign of [-1,1]){const e=torus(head,0xe8bc56,sign*.46,-.15,0,.065,.012);e.rotation.y=sign*.65}
   const pom = style.hat === false ? null : hat(head, cap, accent, random);
   const thickness = style.thickness ?? 1;
   const headSize = style.headSize ?? 1;
-  head.scale.setScalar(headSize);
+  const shape=style.headShape??'round';
+  const shapeY=shape==='oval'?1.12:shape==='long'?1.24:shape==='wide'?.88:1;
+  head.scale.set(headSize*(shape==='wide'?1.15:1),headSize*shapeY,headSize);
   const spine = cyl(root, body, 0, 0, 0, 0.085 * thickness, 1, 0.091 * thickness);
   const neck = cyl(root, body, 0, 0, 0, 0.065 * thickness, 1);
   neck.visible = style.showNeck === true;
@@ -107,7 +118,7 @@ export function stickman(parent, style = {}) {
         pole = V(...bend);
       pole.addScaledVector(axis, -pole.dot(axis)).normalize();
       const half = a.distanceTo(b) * 0.5,
-        L = arm ? 0.377 : 0.425;
+        L = arm ? 0.377*(style.armLength??1) : 0.425;
       joint.position
         .lerpVectors(a, b, 0.5)
         .addScaledVector(pole, Math.sqrt(Math.max(0.0005, L * L - half * half)));
@@ -140,15 +151,15 @@ export function stickman(parent, style = {}) {
     link(spine, hip, shoulder);
     chest.position.copy(shoulder);
     chest.rotation.z = -sway;
-    head.position.set(sway, 1.925 + bob + (headSize - 1) * 0.47, 0.016);
-    link(neck, shoulder.clone().add(V(0,-0.025,0)), head.position.clone().add(V(0,-0.40 * headSize,0)));
+    head.position.set(sway, 1.925 + bob + (headSize * shapeY - 1) * 0.47, 0.016);
+    link(neck, shoulder.clone().add(V(0,-0.025,0)), head.position.clone().add(V(0,-0.40 * headSize * shapeY,0)));
     head.rotation.set(pitch, yaw, tilt, 'YXZ');
     if (pom) pom.rotation.z = 0.3 * Math.sin(t * 5) + tilt;
     tail.rotation.z = -0.28 - wind * 0.97 + 0.07 * Math.sin(t * 7);
     tail.rotation.x = -0.2;
     [-1, 1].forEach((sign, i) => {
-      const palm = V(...(state.hands?.[i] ?? [sign * 0.36, 0.76 + bob, 0.09]));
-      arms[i](shoulder.clone().add(V(sign * 0.06, 0, 0)), palm, [sign, -1, -0.28]);
+      const palm = V(...(state.hands?.[i] ?? [sign * 0.36 * (style.shoulders??1), 1.338 - .578*(style.armLength??1) + bob, 0.09]));
+      arms[i](shoulder.clone().add(V(sign * 0.06 * (style.shoulders??1), 0, 0)), palm, [sign, -1, -0.28]);
       legs[i](hip, V(...(state.feet?.[i] ?? [sign * 0.215, 0.128, 0])), [sign * 0.4, 0, 1]);
     });
     draw(mood, t, look, blink, voice);
