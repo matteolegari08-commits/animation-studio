@@ -95,9 +95,18 @@ export function face(head, r, style = {}) {
       } else if(mood==="side"){stroke(323,338,384,324,441,337,14)} else if(mood==="smirk"){stroke(311,329,395,368,453,289,17)} else if (nervous) {
         stroke(331, 339, 382, 302, 438, 339, 15);
       } else stroke(312, 309, 384, 395, 456, 309, style.lipstick?24:17,style.lipstick?style.lipColor:ink);
-      if(style.beard==='mustache') {stroke(320,304,350,278,384,305,20,style.hairColor);stroke(384,305,418,278,448,304,20,style.hairColor)}
-      if(style.beard==='goatee')oval(384,405,35,25,style.hairColor);
-      if(style.beard==='short')stroke(260,340,384,490,508,340,35,style.hairColor);
+      if(style.beard==='mustache'||style.beard==='short'){
+        const hair=style.hairColor??'#493023';
+        stroke(307,289,340,265,375,282,19,hair);
+        stroke(393,282,428,265,461,289,19,hair);
+      }
+      if(style.beard==='goatee'){
+        c.fillStyle=style.hairColor??'#493023';c.beginPath();c.moveTo(334,389);c.quadraticCurveTo(384,408,434,389);c.quadraticCurveTo(430,450,384,465);c.quadraticCurveTo(338,450,334,389);c.fill();
+      }
+      if(style.beard==='short'){
+        const hair=style.hairColor??'#493023';
+        c.fillStyle=hair;c.beginPath();c.moveTo(165,300);c.quadraticCurveTo(190,402,384,466);c.quadraticCurveTo(578,402,603,300);c.lineTo(565,315);c.quadraticCurveTo(535,390,384,404);c.quadraticCurveTo(233,390,203,315);c.closePath();c.fill();
+      }
     }
     map.needsUpdate = true;
   };
