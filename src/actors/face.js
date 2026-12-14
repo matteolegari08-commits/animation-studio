@@ -1,7 +1,7 @@
 import * as T from 'three';
 import { mesh, tex, matte } from 'core/kit';
 // A spherical patch follows the head, even in profile. Coordinates in a 768 x 480 atlas.
-export function face(head, r) {
+export function face(head, r, style = {}) {
   const map = tex(768, 480, () => {}),
     c = map.image.getContext('2d');
   const ink = '#141022';
@@ -38,6 +38,7 @@ export function face(head, r) {
       for (let sign of [-1, 1]) {
         const x = 384 + sign * 142,
           y = 214;
+        if (style.blush !== false) {
         oval(x + sign * 57, 292, 55, 24, '#ff746d99');
         for (let k = -1; k <= 1; k++)
           stroke(
@@ -50,6 +51,7 @@ export function face(head, r) {
             5,
             '#ff666090',
           );
+        }
         if (happy || blink > 0.76) {
           stroke(x - 45, y + 15, x, y + (happy ? -44 : 22), x + 45, y + 15, 19);
         } else if (cold) {
@@ -62,7 +64,7 @@ export function face(head, r) {
           c.save();
           c.translate(px, py);
           c.scale(s, s * (1 - blink)*(mood==="side"||mood==="smirk"?.59:1));
-          oval(0, 0, 38, 64);
+          oval(0, 0, 38, 64, style.eyeColor ?? ink);
           oval(-9, -25, 13, 16, 'white');
           oval(12, 21, 6, 8, '#94c2e9');
           c.restore();
