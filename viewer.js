@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {stickman} from './src/actors/stickman.js?v=42';
+import {stickman} from './src/actors/stickman.js?v=50';
 const view=document.querySelector('#view');
 const renderer=new T.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap; renderer.toneMapping=T.ACESFilmicToneMapping; renderer.toneMappingExposure=1; view.append(renderer.domElement);
 const scene=new T.Scene(); scene.background=new T.Color('#292d39');
@@ -14,7 +14,7 @@ function draw(){camera.position.set(distance*Math.sin(angle)*Math.cos(elevation)
 function resize(){const w=view.clientWidth,h=view.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();draw();}new ResizeObserver(resize).observe(view);
 const canvas=renderer.domElement;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;angle-=(e.clientX-drag[0])*.009;elevation=T.MathUtils.clamp(elevation+(e.clientY-drag[1])*.007,-.15,1.2);drag=[e.clientX,e.clientY];draw()});for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,()=>drag=null);canvas.addEventListener('wheel',e=>{e.preventDefault();distance=T.MathUtils.clamp(distance*Math.exp(e.deltaY*.001),2.5,12);draw()},{passive:false});document.querySelector('#reset').onclick=()=>{angle=0;elevation=.08;distance=5.8;draw()};resize();window.viewerReady=true;
 
-const defaults={skin:'#ffefd7',ink:'#161328',cap:'#ff4821',scarf:'#ed3021',accent:'#ffc036',hat:true,showScarf:true,showNeck:false,hair:'none',hairColor:'#493023',eyeColor:'#141022',blush:true,headShape:'round',eyeSize:1,eyeSpacing:1,browSize:1,browColor:'#141022',beard:'none',mascara:false,lashes:false,lipstick:false,lipColor:'#bd385c',height:1,armLength:1,shoulders:1,glasses:'none',earrings:false,headSize:1,thickness:1,sole:'#ffe6bc',look:0,scale:1,mood:'smile'};
+const defaults={skin:'#ffefd7',ink:'#161328',cap:'#ff4821',scarf:'#ed3021',accent:'#ffc036',hat:true,showScarf:true,showNeck:false,hair:'none',hairColor:'#493023',eyeColor:'#141022',blush:true,top:'none',bottom:'none',topColor:'#416a9e',bottomColor:'#343b50',customShoes:false,shoeColor:'#ffffff',headShape:'round',eyeSize:1,eyeSpacing:1,browSize:1,browColor:'#141022',beard:'none',mascara:false,lashes:false,lipstick:false,lipColor:'#bd385c',height:1,armLength:1,shoulders:1,glasses:'none',earrings:false,headSize:1,thickness:1,sole:'#ffe6bc',look:0,scale:1,mood:'smile'};
 let style={...defaults};
 const panel=document.createElement('aside');panel.id='customizer';panel.innerHTML='<h2>Personalizza</h2>';
 document.body.append(panel);
@@ -38,6 +38,11 @@ for(const [k,l,min,max,step] of [['headSize','Dimensione testa',.75,1.25,.05],['
 const gaze=field('look','Direzione sguardo','range');gaze.min=-1;gaze.max=1;gaze.step=.1;gaze.value=0;gaze.oninput=()=>{style.look=Number(gaze.value);actor.pose(0,{mood:style.mood,look:style.look});draw()};
 const scale=field('scale','Dimensione','range');scale.min=.65;scale.max=1.35;scale.step=.05;scale.value=1;scale.oninput=()=>{style.scale=Number(scale.value);actor.root.scale.set(style.scale,style.scale*style.height,style.scale);target.y=1.35*style.scale*style.height;draw()};
 const row=document.createElement('label');row.textContent='Espressione';const select=document.createElement('select');for(const [v,l] of Object.entries({smile:'Felice',angry:'Arrabbiato',shock:'Sorpreso',freeze:'Infreddolito',worry:'Preoccupato',laugh:'Risata',smirk:'Furbo',side:'Sospettoso',idea:'Idea',relief:'Sollievo'})){select.add(new Option(l,v))}row.append(select);panel.append(row);controls.mood=select;select.onchange=()=>{style.mood=select.value;actor.pose(0,{mood:style.mood,look:style.look});draw()};
+const outfitTitle=document.createElement('h2');outfitTitle.textContent='Guardaroba';panel.append(outfitTitle);
+choice('top','Parte superiore',{none:'Nessuna',shirt:'Maglietta',hoodie:'Felpa',jacket:'Giacca'});
+choice('bottom','Parte inferiore',{none:'Nessuna',pants:'Pantaloni',skirt:'Gonna'});
+for(const [k,l] of Object.entries({topColor:'Colore parte superiore',bottomColor:'Colore parte inferiore',shoeColor:'Colore scarpe'})){const el=field(k,l,'color');el.onchange=()=>{style[k]=el.value;rebuild()}}
+const shoes=field('customShoes','Scarpe personalizzate','checkbox');shoes.onchange=()=>{style.customShoes=shoes.checked;rebuild()};
 const resetStyle=document.createElement('button');resetStyle.textContent='Ripristina personaggio';panel.append(resetStyle);resetStyle.onclick=()=>{style={...defaults};angle=0;elevation=.08;distance=5.8;for(const [k,el] of Object.entries(controls)){if(el.type==='checkbox')el.checked=style[k];else el.value=style[k]}rebuild()};
 document.querySelector('h1').textContent='Character Studio / Customizer 02.2';resize();
 
@@ -63,4 +68,4 @@ $('exportChars').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.strin
 $('importChars').onclick=()=>$('charFile').click();
 $('charFile').onchange=async()=>{const f=$('charFile').files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.version!==1||!Array.isArray(data.characters)||!data.characters.every(c=>c&&typeof c.name==='string'&&c.name.trim()&&c.style&&typeof c.style==='object'))throw Error('Formato non valido');const imported=data.characters.map(c=>({id:newId(),name:c.name.trim().slice(0,80),style:normalize(c.style)}));persist([...library,...imported],imported[0]?.id,'Importati '+imported.length+' personaggi.')}catch(e){notice('Importazione fallita: '+e.message)}finally{$('charFile').value=''}};
 list.onchange=()=>$('loadChar').click();
-refresh();document.querySelector('h1').textContent='Character Studio / Identity 04.2';
+refresh();document.querySelector('h1').textContent='Character Studio / Outfit 05';
