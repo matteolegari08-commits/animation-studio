@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {stickman} from './src/actors/stickman.js?v=41';
+import {stickman} from './src/actors/stickman.js?v=42';
 const view=document.querySelector('#view');
 const renderer=new T.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap; renderer.toneMapping=T.ACESFilmicToneMapping; renderer.toneMappingExposure=1; view.append(renderer.domElement);
 const scene=new T.Scene(); scene.background=new T.Color('#292d39');
@@ -63,4 +63,4 @@ $('exportChars').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.strin
 $('importChars').onclick=()=>$('charFile').click();
 $('charFile').onchange=async()=>{const f=$('charFile').files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.version!==1||!Array.isArray(data.characters)||!data.characters.every(c=>c&&typeof c.name==='string'&&c.name.trim()&&c.style&&typeof c.style==='object'))throw Error('Formato non valido');const imported=data.characters.map(c=>({id:newId(),name:c.name.trim().slice(0,80),style:normalize(c.style)}));persist([...library,...imported],imported[0]?.id,'Importati '+imported.length+' personaggi.')}catch(e){notice('Importazione fallita: '+e.message)}finally{$('charFile').value=''}};
 list.onchange=()=>$('loadChar').click();
-refresh();document.querySelector('h1').textContent='Character Studio / Identity 04.1';
+refresh();document.querySelector('h1').textContent='Character Studio / Identity 04.2';
