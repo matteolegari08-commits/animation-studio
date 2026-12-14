@@ -1,7 +1,7 @@
 import * as T from 'three';
 export async function importAsset(file,options={}){
  const {GLTFLoader}=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js');
- const data=await file.arrayBuffer(),gltf=await new GLTFLoader().parseAsync(data,'');
+ const data=await (typeof file==='string'?fetch(file).then(r=>{if(!r.ok)throw Error('Asset non disponibile');return r.arrayBuffer()}):file.arrayBuffer()),gltf=await new GLTFLoader().parseAsync(data,'');
  const root=new T.Group();root.add(gltf.scene);root.scale.setScalar(options.scale??1);root.updateMatrixWorld(true);
  const bounds=new T.Box3().setFromObject(root);if(!bounds.isEmpty())gltf.scene.position.y-=bounds.min.y/root.scale.y;
  root.position.set(...(options.position??[0,0,0]));root.rotation.y=options.rotation??0;
