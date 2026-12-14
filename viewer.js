@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {terrains,createTerrain} from './src/sets/terrain.js?v=80';
+import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
 import {materials,makeMaterial} from './src/core/materials.js?v=70';
 import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
 import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
@@ -114,4 +114,4 @@ let terrain=null;
 function refreshTerrain(){if(terrain){scene.remove(terrain.root);terrain.dispose();terrain=null}const on=tc('terrainOn').checked;floor.visible=!on;if(on){const name=tc('terrainType').value;terrain=createTerrain(name,{height:terrains[name].height*Number(tc('terrainHeight').value),size:Number(tc('terrainSize').value),seed:Number(tc('terrainSeed').value)||1,water:tc('terrainWater').checked});scene.add(terrain.root)}draw()}
 for(const k of ['terrainOn','terrainType','terrainHeight','terrainSize','terrainWater','terrainSeed'])tc(k).onchange=()=>{if(k==='terrainType')tc('terrainWater').checked=!!terrains[tc(k).value].water;if(k!=='terrainOn')tc('terrainOn').checked=true;refreshTerrain()};
 tc('terrainRandom').onclick=()=>{tc('terrainSeed').value=Math.floor(Math.random()*10000);tc('terrainOn').checked=true;refreshTerrain()};
-document.querySelector('h1').textContent='Character Studio / Terrain 08';
+document.querySelector('h1').textContent='Character Studio / Terrain 08.1';
