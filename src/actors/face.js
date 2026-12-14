@@ -36,7 +36,7 @@ export function face(head, r, style = {}) {
         nervous = cold || mood === 'worry',
         ah = mood === 'shock';
       for (let sign of [-1, 1]) {
-        const x = 384 + sign * 142,
+        const x = 384 + sign * 142 * (style.eyeSpacing ?? 1),
           y = 214;
         if (style.blush !== false) {
         oval(x + sign * 57, 292, 55, 24, '#ff746d99');
@@ -63,14 +63,16 @@ export function face(head, r, style = {}) {
             s = ah ? 1.18 : 1;
           c.save();
           c.translate(px, py);
-          c.scale(s, s * (1 - blink)*(mood==="side"||mood==="smirk"?.59:1));
+          c.scale(s*(style.eyeSize??1), s*(style.eyeSize??1) * (1 - blink)*(mood==="side"||mood==="smirk"?.59:1));
+          if(style.mascara)oval(0,0,43,69,ink);
           oval(0, 0, 38, 64, style.eyeColor ?? ink);
+          if(style.lashes)for(let i=0;i<3;i++)stroke(sign*(22+i*6),-43+i*10,sign*(43+i*5),-58+i*10,sign*(48+i*6),-67+i*12,6);
           oval(-9, -25, 13, 16, 'white');
           oval(12, 21, 6, 8, '#94c2e9');
           c.restore();
         }
         let dy = mood==="side"? (sign===1?-31:29):mood==="smirk"? (sign===1?10:-26):nervous ? -20 : mood === 'angry' ? 28 : mood === 'idea' && sign > 0 ? -23 : -7;
-        stroke(x - sign * 43, 132 + dy, x, 101 + dy * 0.5, x + sign * 41, 132, 14);
+        stroke(x - sign * 43, 132 + dy, x, 101 + dy * 0.5, x + sign * 41, 132, 14*(style.browSize??1),style.browColor??ink);
       }
       if (cold || mood === 'angry') {
         c.save();
@@ -92,7 +94,10 @@ export function face(head, r, style = {}) {
         oval(384, 337 + h * 0.53, wide * 0.62, h * 0.28, '#ff6974');
       } else if(mood==="side"){stroke(323,338,384,324,441,337,14)} else if(mood==="smirk"){stroke(311,329,395,368,453,289,17)} else if (nervous) {
         stroke(331, 339, 382, 302, 438, 339, 15);
-      } else stroke(312, 309, 384, 395, 456, 309, 17);
+      } else stroke(312, 309, 384, 395, 456, 309, style.lipstick?24:17,style.lipstick?style.lipColor:ink);
+      if(style.beard==='mustache') {stroke(320,304,350,278,384,305,20,style.hairColor);stroke(384,305,418,278,448,304,20,style.hairColor)}
+      if(style.beard==='goatee')oval(384,405,35,25,style.hairColor);
+      if(style.beard==='short')stroke(260,340,384,490,508,340,35,style.hairColor);
     }
     map.needsUpdate = true;
   };
