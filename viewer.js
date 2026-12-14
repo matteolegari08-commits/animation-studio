@@ -1,13 +1,15 @@
 import * as T from 'three';
+import {materials,makeMaterial} from './src/core/materials.js?v=70';
+import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
 import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
 import {stickman} from './src/actors/stickman.js?v=50';
 const view=document.querySelector('#view');
 const renderer=new T.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap; renderer.toneMapping=T.ACESFilmicToneMapping; renderer.toneMappingExposure=1; view.append(renderer.domElement);
 const scene=new T.Scene(); scene.background=new T.Color('#292d39');
 const camera=new T.PerspectiveCamera(38,1,.05,50);
-scene.add(new T.HemisphereLight(0xfffbff,0xd193aa,1.19));
+const hemi=new T.HemisphereLight(0xfffbff,0xd193aa,1.19);scene.add(hemi);
 function light(c,i,x,y,z){const l=new T.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l);return l;}
-const key=light(0xffefe0,1.92,3.7,3.8,4.3);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.normalBias=.014;light(0x66deff,2.1,-3,3,-3);
+const key=light(0xffefe0,1.92,3.7,3.8,4.3);key.castShadow=true;key.shadow.mapSize.set(1024,1024);key.shadow.normalBias=.014;const rim=light(0x66deff,2.1,-3,3,-3);
 const floor=new T.Mesh(new T.PlaneGeometry(200,200),new T.MeshStandardMaterial({color:0x343947,roughness:1}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
 let actor=stickman(scene);actor.pose(0,{mood:'smile'});
 let angle=0,elevation=.08,distance=5.8,drag=null;const target=new T.Vector3(0,1.35,0);
@@ -89,3 +91,16 @@ clip.onchange=()=>{fromPose=playing?currentPose:null;transitionStart=clock;elaps
 seek.oninput=()=>{pause();fromPose=null;elapsed=Number(seek.value);clock=elapsed;preview()};
 for(const k of ['intensity','amplitude','natural','headTilt','gestureWeight','gesture','talk'])ac(k).oninput=()=>preview();
 document.querySelector('h1').textContent='Character Studio / Dynamic Animation 06.1';
+
+const env=document.createElement('section');env.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(env,lib);
+env.innerHTML='<h2>Material & Lighting</h2><label>Campioni materiali <input id="samples" type="checkbox"></label><label>Materiale <select id="material"></select></label><label>Illuminazione <select id="lighting"></select></label><label>Potenza luce <input id="power" type="range" min="0" max="2" step=".05" value="1"></label><label>Nebbia <input id="fog" type="range" min="0" max=".15" step=".005" value="0"></label><label>Esposizione <input id="exposure" type="range" min=".4" max="2" step=".05" value="1"></label>';
+const ec=id=>env.querySelector('#'+id);
+for(const [k,l] of Object.entries({wood:'Legno',stone:'Pietra',sand:'Sabbia',snow:'Neve',concrete:'Cemento',metal:'Metallo',glass:'Vetro',fabric:'Tessuto',grass:'Erba'}))ec('material').add(new Option(l,k));
+for(const [k,l] of Object.entries({studio:'Studio originale',day:'Giorno',sunset:'Tramonto',night:'Notte',cinema:'Cinema'}))ec('lighting').add(new Option(l,k));
+const samples=new T.Group();scene.add(samples);samples.visible=false;
+for(const [geo,x,y] of [[new T.SphereGeometry(.38,32,24),-1.05,.42],[new T.BoxGeometry(.65,.65,.65),1.05,.34]]){const o=new T.Mesh(geo,makeMaterial('wood'));o.position.set(x,y,.1);o.castShadow=true;o.receiveShadow=true;samples.add(o)}
+ec('samples').onchange=()=>{samples.visible=ec('samples').checked;draw()};
+ec('material').onchange=()=>{samples.visible=true;ec('samples').checked=true;for(const o of samples.children){const old=o.material;old.map?.dispose();old.dispose();o.material=makeMaterial(ec('material').value)}draw()};
+function updateLighting(){const name=ec('lighting').value,p=lightingPresets[name];applyLighting(scene,{hemi,key,rim},name,{power:p.power*Number(ec('power').value),fog:Number(ec('fog').value)});renderer.toneMappingExposure=Number(ec('exposure').value);draw()}
+for(const k of ['lighting','power','fog','exposure'])ec(k).oninput=updateLighting;
+document.querySelector('h1').textContent='Character Studio / Material & Lighting 07';
