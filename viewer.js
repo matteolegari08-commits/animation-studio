@@ -1,8 +1,8 @@
 import * as T from 'three';
-import {createArchitecture} from './src/sets/architecture.js?v=101';
+import {createArchitecture} from './src/sets/architecture.js?v=102';
 import {scatterObjects} from './src/sets/objects.js?v=90';
 import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
-import {materials,makeMaterial,registerPBR} from './src/core/materials.js?v=101';
+import {materials,makeMaterial,registerPBR} from './src/core/materials.js?v=102';
 import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
 import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
 import {stickman} from './src/actors/stickman.js?v=50';
@@ -98,12 +98,12 @@ document.querySelector('h1').textContent='Character Studio / Dynamic Animation 0
 const env=document.createElement('section');env.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(env,lib);
 env.innerHTML='<h2>Material & Lighting</h2><label>Campioni materiali <input id="samples" type="checkbox"></label><label>Materiale <select id="material"></select></label><label>Illuminazione <select id="lighting"></select></label><label>Potenza luce <input id="power" type="range" min="0" max="2" step=".05" value="1"></label><label>Nebbia <input id="fog" type="range" min="0" max=".15" step=".005" value="0"></label><label>Esposizione <input id="exposure" type="range" min=".4" max="2" step=".05" value="1"></label>';
 const ec=id=>env.querySelector('#'+id);
-for(const [k,l] of Object.entries({wood:'Legno',stone:'Pietra',sand:'Sabbia',snow:'Neve',concrete:'Cemento',metal:'Metallo',glass:'Vetro',fabric:'Tessuto',grass:'Erba'}))ec('material').add(new Option(l,k));
+for(const [k,l] of Object.entries({wood:'Legno',stone:'Pietra',sand:'Sabbia',snow:'Neve',concrete:'Cemento',metal:'Metallo',glass:'Vetro',fabric:'Tessuto',grass:'Erba',brick:'Mattoni',plaster:'Intonaco',asphalt:'Asfalto'}))ec('material').add(new Option(l,k));
 for(const [k,l] of Object.entries({studio:'Studio originale',day:'Giorno',sunset:'Tramonto',night:'Notte',cinema:'Cinema'}))ec('lighting').add(new Option(l,k));
 const samples=new T.Group();scene.add(samples);samples.visible=false;
 for(const [geo,x,y] of [[new T.SphereGeometry(.38,32,24),-1.05,.42],[new T.BoxGeometry(.65,.65,.65),1.05,.34]]){const o=new T.Mesh(geo,makeMaterial('wood'));o.position.set(x,y,.1);o.castShadow=true;o.receiveShadow=true;samples.add(o)}
 ec('samples').onchange=()=>{samples.visible=ec('samples').checked;draw()};
-ec('material').onchange=()=>{samples.visible=true;ec('samples').checked=true;for(const o of samples.children){const old=o.material;old.map?.dispose();old.dispose();o.material=makeMaterial(ec('material').value)}draw()};
+ec('material').onchange=()=>{samples.visible=true;ec('samples').checked=true;for(const o of samples.children){const old=o.material;old.map?.dispose();old.dispose();o.material=makeMaterial(ec('material').value,{onLoad:draw})}draw()};
 function updateLighting(){const name=ec('lighting').value,p=lightingPresets[name];applyLighting(scene,{hemi,key,rim},name,{power:p.power*Number(ec('power').value),fog:Number(ec('fog').value)});renderer.toneMappingExposure=Number(ec('exposure').value);draw()}
 for(const k of ['lighting','power','fog','exposure'])ec(k).oninput=updateLighting;
 document.querySelector('h1').textContent='Character Studio / Material & Lighting 07';
@@ -129,11 +129,11 @@ oc('objectClear').onclick=()=>{objectLayers=[];refreshObjects()};
 document.querySelector('h1').textContent='Character Studio / Objects 09';
 
 const arch=document.createElement('section');arch.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(arch,lib);
-arch.innerHTML='<h2>Architecture Engine</h2><label>Struttura <select id="archType"></select></label><label>Larghezza <input id="archW" type="range" min="2" max="10" step=".5" value="4"></label><label>Profondità <input id="archD" type="range" min="2" max="16" step=".5" value="4"></label><label>Altezza piano <input id="archH" type="range" min="2.4" max="5" step=".2" value="2.8"></label><label>Piani edificio <input id="archFloors" type="range" min="1" max="5" value="3"></label><label>Colore pareti <input id="archColor" type="color" value="#e2d4bd"></label><label>Colore tetto <input id="archRoof" type="color" value="#985044"></label><label>Posizione X <input id="archX" type="number" value="0" step=".5"></label><label>Posizione Z <input id="archZ" type="number" value="-4" step=".5"></label><label>Rotazione (gradi) <input id="archRot" type="number" value="0" step="15"></label><button id="archAdd">Aggiungi struttura</button><button id="archClear">Rimuovi strutture</button><p id="archStatus"></p>';
+arch.innerHTML='<h2>Architecture Engine</h2><label>Struttura <select id="archType"></select></label><label>Larghezza <input id="archW" type="range" min="2" max="10" step=".5" value="4"></label><label>Profondità <input id="archD" type="range" min="2" max="16" step=".5" value="4"></label><label>Altezza piano <input id="archH" type="range" min="2.4" max="5" step=".2" value="2.8"></label><label>Piani edificio <input id="archFloors" type="range" min="1" max="5" value="3"></label><label>Materiale pareti <select id="archMat"><option value="plaster">Intonaco</option><option value="brick">Mattoni</option><option value="concrete">Cemento</option><option value="stone">Pietra</option><option value="wood">Legno</option></select></label><label>Colore pareti <input id="archColor" type="color" value="#e2d4bd"></label><label>Colore tetto <input id="archRoof" type="color" value="#985044"></label><label>Posizione X <input id="archX" type="number" value="0" step=".5"></label><label>Posizione Z <input id="archZ" type="number" value="-4" step=".5"></label><label>Rotazione (gradi) <input id="archRot" type="number" value="0" step="15"></label><button id="archAdd">Aggiungi struttura</button><button id="archClear">Rimuovi strutture</button><p id="archStatus"></p>';
 const arc=id=>arch.querySelector('#'+id);
 for(const [k,l] of Object.entries({house:'Casa',room:'Stanza aperta',building:'Edificio',wall:'Muro con apertura',floor:'Pavimento',road:'Strada'}))arc('archType').add(new Option(l,k));
 let structures=[];
-arc('archAdd').onclick=()=>{if(structures.length>=20)return;const x=Number(arc('archX').value)||0,z=Number(arc('archZ').value)||0;const a=createArchitecture(arc('archType').value,{width:Number(arc('archW').value),depth:Number(arc('archD').value),height:Number(arc('archH').value),floors:Number(arc('archFloors').value),wallColor:arc('archColor').value,roofColor:arc('archRoof').value,position:[x,terrain?.heightAt(x,z)??0,z],rotation:Number(arc('archRot').value)*Math.PI/180});structures.push(a);scene.add(a.root);arc('archStatus').textContent=structures.length+' strutture';draw()};
+arc('archAdd').onclick=()=>{if(structures.length>=20)return;const x=Number(arc('archX').value)||0,z=Number(arc('archZ').value)||0;const a=createArchitecture(arc('archType').value,{width:Number(arc('archW').value),depth:Number(arc('archD').value),height:Number(arc('archH').value),floors:Number(arc('archFloors').value),wallMaterial:arc('archMat').value,onLoad:draw,wallColor:arc('archColor').value,roofColor:arc('archRoof').value,position:[x,terrain?.heightAt(x,z)??0,z],rotation:Number(arc('archRot').value)*Math.PI/180});structures.push(a);scene.add(a.root);arc('archStatus').textContent=structures.length+' strutture';draw()};
 arc('archClear').onclick=()=>{for(const a of structures){scene.remove(a.root);a.dispose()}structures=[];arc('archStatus').textContent='0 strutture';draw()};
 document.querySelector('h1').textContent='Character Studio / Architecture 10';
 
@@ -142,4 +142,4 @@ pbr.innerHTML='<h2>PBR Materials</h2><p>Importa mappe immagine per il materiale 
 const pc=id=>pbr.querySelector('#'+id),pbrUrls=[];
 pc('pbrApply').onclick=()=>{const maps={};for(const [k,id] of [['color','pbrColor'],['normal','pbrNormal'],['roughness','pbrRough']]){const f=pc(id).files[0];if(f){maps[k]=URL.createObjectURL(f);pbrUrls.push(maps[k])}}if(!Object.keys(maps).length){pc('pbrStatus').textContent='Seleziona almeno una mappa';return}const kind=ec('material').value;registerPBR(kind,maps);samples.visible=true;ec('samples').checked=true;for(const o of samples.children){o.material.dispose();o.material=makeMaterial(kind,{onLoad:draw,onError:()=>{pc('pbrStatus').textContent='Errore caricamento mappa'}})}pc('pbrStatus').textContent='Mappe registrate per '+kind+' (sessione corrente)';draw()};
 window.addEventListener('pagehide',()=>pbrUrls.forEach(u=>URL.revokeObjectURL(u)));
-document.querySelector('h1').textContent='Character Studio / PBR 10.1';
+document.querySelector('h1').textContent='Character Studio / PBR Library 10.2';
