@@ -1,4 +1,7 @@
 import * as T from 'three';
+import {importAsset} from './src/core/assets.js?v=110';
+import {createAtmosphere} from './src/core/atmosphere.js?v=110';
+import {shots,cameraPose} from './src/core/camera.js?v=110';
 import {createArchitecture} from './src/sets/architecture.js?v=102';
 import {scatterObjects} from './src/sets/objects.js?v=90';
 import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
@@ -16,9 +19,9 @@ const key=light(0xffefe0,1.92,3.7,3.8,4.3);key.castShadow=true;key.shadow.mapSiz
 const floor=new T.Mesh(new T.PlaneGeometry(200,200),new T.MeshStandardMaterial({color:0x343947,roughness:1}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
 let actor=stickman(scene);actor.pose(0,{mood:'smile'});
 let angle=0,elevation=.08,distance=5.8,drag=null;const target=new T.Vector3(0,1.35,0);
-function draw(){camera.position.set(distance*Math.sin(angle)*Math.cos(elevation),target.y+distance*Math.sin(elevation),distance*Math.cos(angle)*Math.cos(elevation));camera.lookAt(target);renderer.render(scene,camera);}
+function draw(){camera.position.set(target.x+distance*Math.sin(angle)*Math.cos(elevation),target.y+distance*Math.sin(elevation),target.z+distance*Math.cos(angle)*Math.cos(elevation));camera.lookAt(target);renderer.render(scene,camera);}
 function resize(){const w=view.clientWidth,h=view.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();draw();}new ResizeObserver(resize).observe(view);
-const canvas=renderer.domElement;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;angle-=(e.clientX-drag[0])*.009;elevation=T.MathUtils.clamp(elevation+(e.clientY-drag[1])*.007,-.15,1.2);drag=[e.clientX,e.clientY];draw()});for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,()=>drag=null);canvas.addEventListener('wheel',e=>{e.preventDefault();distance=T.MathUtils.clamp(distance*Math.exp(e.deltaY*.001),2.5,12);draw()},{passive:false});document.querySelector('#reset').onclick=()=>{angle=0;elevation=.08;distance=5.8;draw()};resize();window.viewerReady=true;
+const canvas=renderer.domElement;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;angle-=(e.clientX-drag[0])*.009;elevation=T.MathUtils.clamp(elevation+(e.clientY-drag[1])*.007,-.15,1.2);drag=[e.clientX,e.clientY];draw()});for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,()=>drag=null);canvas.addEventListener('wheel',e=>{e.preventDefault();distance=T.MathUtils.clamp(distance*Math.exp(e.deltaY*.001),2.5,12);draw()},{passive:false});document.querySelector('#reset').onclick=()=>{angle=0;elevation=.08;distance=5.8;target.set(0,1.35,0);camera.fov=38;camera.updateProjectionMatrix();draw()};resize();window.viewerReady=true;
 
 const defaults={skin:'#ffefd7',ink:'#161328',cap:'#ff4821',scarf:'#ed3021',accent:'#ffc036',hat:true,showScarf:true,showNeck:false,hair:'none',hairColor:'#493023',eyeColor:'#141022',blush:true,top:'none',bottom:'none',topColor:'#416a9e',bottomColor:'#343b50',customShoes:false,shoeColor:'#ffffff',headShape:'round',eyeSize:1,eyeSpacing:1,browSize:1,browColor:'#141022',beard:'none',mascara:false,lashes:false,lipstick:false,lipColor:'#bd385c',height:1,armLength:1,shoulders:1,glasses:'none',earrings:false,headSize:1,thickness:1,sole:'#ffe6bc',look:0,scale:1,mood:'smile'};
 let style={...defaults};
@@ -143,3 +146,26 @@ const pc=id=>pbr.querySelector('#'+id),pbrUrls=[];
 pc('pbrApply').onclick=()=>{const maps={};for(const [k,id] of [['color','pbrColor'],['normal','pbrNormal'],['roughness','pbrRough']]){const f=pc(id).files[0];if(f){maps[k]=URL.createObjectURL(f);pbrUrls.push(maps[k])}}if(!Object.keys(maps).length){pc('pbrStatus').textContent='Seleziona almeno una mappa';return}const kind=ec('material').value;registerPBR(kind,maps);samples.visible=true;ec('samples').checked=true;for(const o of samples.children){o.material.dispose();o.material=makeMaterial(kind,{onLoad:draw,onError:()=>{pc('pbrStatus').textContent='Errore caricamento mappa'}})}pc('pbrStatus').textContent='Mappe registrate per '+kind+' (sessione corrente)';draw()};
 window.addEventListener('pagehide',()=>pbrUrls.forEach(u=>URL.revokeObjectURL(u)));
 document.querySelector('h1').textContent='Character Studio / PBR Library 10.2';
+
+function extraSection(title,html){const e=document.createElement('section');e.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';e.innerHTML='<h2>'+title+'</h2>'+html;panel.insertBefore(e,lib);return id=>e.querySelector('#'+id)}
+const ai=extraSection('Asset Import','<label>Modello GLB <input id="assetFile" type="file" accept=".glb,.gltf"></label><label>Scala <input id="assetScale" type="number" min=".01" max="20" step=".1" value="1"></label><label>X <input id="assetX" type="number" value="2"></label><label>Z <input id="assetZ" type="number" value="0"></label><button id="assetAdd">Importa modello</button><button id="assetClear">Rimuovi modelli</button><p id="assetStatus"></p>');
+let imported=[];
+ai('assetAdd').onclick=async()=>{const f=ai('assetFile').files[0];if(!f)return;if(f.size>50*1024*1024||imported.length>=10){ai('assetStatus').textContent='Limite anteprima: 50 MB per file, 10 modelli';return}ai('assetAdd').disabled=true;try{const x=Number(ai('assetX').value)||0,z=Number(ai('assetZ').value)||0;const a=await importAsset(f,{scale:T.MathUtils.clamp(Number(ai('assetScale').value)||1,.01,20),position:[x,terrain?.heightAt(x,z)??0,z]});imported.push(a);scene.add(a.root);ai('assetStatus').textContent=imported.length+' modelli';draw()}catch(e){ai('assetStatus').textContent='Importazione fallita: '+e.message}finally{ai('assetAdd').disabled=false}};
+ai('assetClear').onclick=()=>{for(const a of imported){scene.remove(a.root);a.dispose()}imported=[];ai('assetStatus').textContent='0 modelli';draw()};
+const at=extraSection('Atmosphere','<label>Effetto <select id="weather"><option value="none">Nessuno</option><option value="rain">Pioggia</option><option value="snow">Neve</option><option value="dust">Polvere</option></select></label><label>Intensità <input id="weatherCount" type="range" min="100" max="1800" value="600"></label><label>Vento <input id="weatherWind" type="range" min="-4" max="4" step=".2" value="0"></label>');
+let weather=null,weatherFrame=0,weatherLast=0;
+function weatherTick(now){if(!weather)return;weather.update(Math.min(.05,(now-weatherLast)/1000));weatherLast=now;draw();weatherFrame=requestAnimationFrame(weatherTick)}
+function changeWeather(){cancelAnimationFrame(weatherFrame);if(weather){scene.remove(weather.root);weather.dispose();weather=null}if(at('weather').value!=='none'){weather=createAtmosphere(at('weather').value,{count:Number(at('weatherCount').value),wind:Number(at('weatherWind').value)});scene.add(weather.root);weatherLast=performance.now();weatherFrame=requestAnimationFrame(weatherTick)}draw()}
+for(const id of ['weather','weatherCount','weatherWind'])at(id).onchange=changeWeather;
+const ca=extraSection('Camera Engine','<label>Inquadratura <select id="shot"><option value="wide">Campo largo</option><option value="medium" selected>Campo medio</option><option value="close">Primo piano</option><option value="detail">Dettaglio</option></select></label><label>Verticale 9:16 <input id="vertical" type="checkbox"></label><label>Focale (FOV) <input id="fov" type="range" min="20" max="75" value="38"></label><button id="camA">Salva punto A</button><button id="camB">Salva punto B</button><label>Durata (s) <input id="camDuration" type="number" min=".5" max="20" value="3"></label><button id="camPlay">Riproduci movimento</button><button id="camStop">Ferma movimento</button><p id="camStatus"></p>');
+let camA=null,camB=null,camFrame=0;
+const captureCam=()=>({angle,elevation,distance,x:target.x,y:target.y,z:target.z,fov:camera.fov});
+function applyCam(p){angle=p.angle;elevation=p.elevation;distance=p.distance;target.set(p.x,p.y,p.z);camera.fov=p.fov;ca('fov').value=p.fov;camera.updateProjectionMatrix();draw()}
+ca('shot').onchange=()=>{const p=shots[ca('shot').value];applyCam({...captureCam(),distance:p.distance,y:p.y,fov:p.fov})};
+ca('fov').oninput=()=>applyCam({...captureCam(),fov:Number(ca('fov').value)});
+ca('vertical').onchange=()=>{view.style.width=ca('vertical').checked?'min(100%, calc((100dvh - 130px) * 0.5625))':'';view.style.margin=ca('vertical').checked?'0 auto':'';resize()};
+ca('camA').onclick=()=>{camA=captureCam();ca('camStatus').textContent='Punto A salvato'};
+ca('camB').onclick=()=>{camB=captureCam();ca('camStatus').textContent='Punto B salvato'};
+ca('camStop').onclick=()=>cancelAnimationFrame(camFrame);
+ca('camPlay').onclick=()=>{if(!camA||!camB){ca('camStatus').textContent='Salva prima A e B';return}cancelAnimationFrame(camFrame);const start=performance.now(),duration=T.MathUtils.clamp(Number(ca('camDuration').value)||3,.5,20)*1000;function frame(now){const t=Math.min(1,(now-start)/duration);applyCam(cameraPose(camA,camB,t));if(t<1)camFrame=requestAnimationFrame(frame)}camFrame=requestAnimationFrame(frame)};
+document.querySelector('h1').textContent='Animation Studio / Production 11';
