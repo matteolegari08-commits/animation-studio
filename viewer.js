@@ -1,8 +1,8 @@
 import * as T from 'three';
-import {createArchitecture} from './src/sets/architecture.js?v=100';
+import {createArchitecture} from './src/sets/architecture.js?v=101';
 import {scatterObjects} from './src/sets/objects.js?v=90';
 import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
-import {materials,makeMaterial} from './src/core/materials.js?v=70';
+import {materials,makeMaterial,registerPBR} from './src/core/materials.js?v=101';
 import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
 import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
 import {stickman} from './src/actors/stickman.js?v=50';
@@ -136,3 +136,10 @@ let structures=[];
 arc('archAdd').onclick=()=>{if(structures.length>=20)return;const x=Number(arc('archX').value)||0,z=Number(arc('archZ').value)||0;const a=createArchitecture(arc('archType').value,{width:Number(arc('archW').value),depth:Number(arc('archD').value),height:Number(arc('archH').value),floors:Number(arc('archFloors').value),wallColor:arc('archColor').value,roofColor:arc('archRoof').value,position:[x,terrain?.heightAt(x,z)??0,z],rotation:Number(arc('archRot').value)*Math.PI/180});structures.push(a);scene.add(a.root);arc('archStatus').textContent=structures.length+' strutture';draw()};
 arc('archClear').onclick=()=>{for(const a of structures){scene.remove(a.root);a.dispose()}structures=[];arc('archStatus').textContent='0 strutture';draw()};
 document.querySelector('h1').textContent='Character Studio / Architecture 10';
+
+const pbr=document.createElement('section');pbr.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(pbr,lib);
+pbr.innerHTML='<h2>PBR Materials</h2><p>Importa mappe immagine per il materiale selezionato in Material & Lighting.</p><label>Colore <input id="pbrColor" type="file" accept="image/*"></label><label>Normali <input id="pbrNormal" type="file" accept="image/*"></label><label>Rugosità <input id="pbrRough" type="file" accept="image/*"></label><button id="pbrApply">Applica materiale PBR</button><p id="pbrStatus"></p>';
+const pc=id=>pbr.querySelector('#'+id),pbrUrls=[];
+pc('pbrApply').onclick=()=>{const maps={};for(const [k,id] of [['color','pbrColor'],['normal','pbrNormal'],['roughness','pbrRough']]){const f=pc(id).files[0];if(f){maps[k]=URL.createObjectURL(f);pbrUrls.push(maps[k])}}if(!Object.keys(maps).length){pc('pbrStatus').textContent='Seleziona almeno una mappa';return}const kind=ec('material').value;registerPBR(kind,maps);samples.visible=true;ec('samples').checked=true;for(const o of samples.children){o.material.dispose();o.material=makeMaterial(kind,{onLoad:draw,onError:()=>{pc('pbrStatus').textContent='Errore caricamento mappa'}})}pc('pbrStatus').textContent='Mappe registrate per '+kind+' (sessione corrente)';draw()};
+window.addEventListener('pagehide',()=>pbrUrls.forEach(u=>URL.revokeObjectURL(u)));
+document.querySelector('h1').textContent='Character Studio / PBR 10.1';
