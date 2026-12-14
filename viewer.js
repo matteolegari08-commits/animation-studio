@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {clips,sampleAnimation} from './src/actors/animations.js?v=60';
 import {stickman} from './src/actors/stickman.js?v=50';
 const view=document.querySelector('#view');
 const renderer=new T.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap; renderer.toneMapping=T.ACESFilmicToneMapping; renderer.toneMappingExposure=1; view.append(renderer.domElement);
@@ -69,3 +70,17 @@ $('importChars').onclick=()=>$('charFile').click();
 $('charFile').onchange=async()=>{const f=$('charFile').files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.version!==1||!Array.isArray(data.characters)||!data.characters.every(c=>c&&typeof c.name==='string'&&c.name.trim()&&c.style&&typeof c.style==='object'))throw Error('Formato non valido');const imported=data.characters.map(c=>({id:newId(),name:c.name.trim().slice(0,80),style:normalize(c.style)}));persist([...library,...imported],imported[0]?.id,'Importati '+imported.length+' personaggi.')}catch(e){notice('Importazione fallita: '+e.message)}finally{$('charFile').value=''}};
 list.onchange=()=>$('loadChar').click();
 refresh();document.querySelector('h1').textContent='Character Studio / Outfit 05';
+
+const anim=document.createElement('section');anim.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(anim,lib);
+anim.innerHTML='<h2>Animation Studio</h2><label>Animazione <select id="clip"></select></label><button id="playAnim">Riproduci</button><button id="stopAnim">Stop / posa originale</button><label>Velocità <input id="animSpeed" type="range" min=".25" max="2" step=".25" value="1"></label><label>Ripeti <input id="animLoop" type="checkbox" checked></label><label>Timeline <input id="animTime" type="range" min="0" max="3" step=".01" value="0"></label><p id="animStatus" role="status"></p>';
+const ac=id=>anim.querySelector('#'+id),clip=ac('clip'),seek=ac('animTime'),play=ac('playAnim');
+for(const [k,c] of Object.entries(clips))clip.add(new Option(c.label,k));
+let playing=false,elapsed=0,last=0,raf=0;
+function preview(){actor.pose(elapsed,sampleAnimation(clip.value,elapsed,style));seek.value=elapsed;ac('animStatus').textContent=elapsed.toFixed(2)+' / '+clips[clip.value].duration.toFixed(2)+' s';draw()}
+function pause(){playing=false;cancelAnimationFrame(raf);play.textContent='Riproduci'}
+function tick(now){if(!playing)return;elapsed+=Math.min(.05,(now-last)/1000)*Number(ac('animSpeed').value);last=now;const d=clips[clip.value].duration;if(elapsed>=d){if(ac('animLoop').checked)elapsed%=d;else{elapsed=d;pause()}}preview();if(playing)raf=requestAnimationFrame(tick)}
+play.onclick=()=>{if(playing){pause();return}if(elapsed>=clips[clip.value].duration)elapsed=0;playing=true;last=performance.now();play.textContent='Pausa';raf=requestAnimationFrame(tick)};
+ac('stopAnim').onclick=()=>{pause();elapsed=0;seek.value=0;actor.pose(0,{mood:style.mood,look:style.look});ac('animStatus').textContent='Posa originale';draw()};
+clip.onchange=()=>{elapsed=0;seek.max=clips[clip.value].duration;preview()};
+seek.oninput=()=>{pause();elapsed=Number(seek.value);preview()};
+document.querySelector('h1').textContent='Character Studio / Animation 06';
