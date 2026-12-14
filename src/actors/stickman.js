@@ -1,6 +1,6 @@
 import * as T from 'three';
 import { V, group, link, cyl, ball, matte, torus, box, fabric, batch, mesh, rng } from 'core/kit';
-import { face } from 'actors/face';
+import { face } from './face.js?v=40';
 
 function hat(head, color, trim, rand) {
   const shell = group(head, 0, 0.24, 0),
@@ -35,6 +35,21 @@ function hat(head, color, trim, rand) {
   batch(pom);
   return pom;
 }
+function hairstyle(head, style) {
+  const kind=style.hair ?? 'none';
+  if(kind==='none')return;
+  const g=group(head), m=matte(style.hairColor ?? '#493023',{roughness:.8});
+  const tuft=(x,y,z,a,b,c,tilt=0)=>{const o=ball(g,m,x,y,z,a,b,c,24);o.rotation.z=tilt;return o};
+  // A spherical scalp cap, with a higher hairline at the front.
+  const capGeo=new T.SphereGeometry(.482,40,20,0,Math.PI*2,0,1.12);
+  mesh(g,capGeo,m);
+  tuft(0,.15,-.20,.43,.33,.29);
+  if(kind==='fringe'){for(let i=0;i<5;i++)tuft((i-2)*.14,.32-.025*Math.abs(i-2),.32,.12,.19,.15,-.25);}
+  if(kind==='curly'){for(let j=0;j<3;j++){const theta=.28+j*.39;const n= j===0?5:10;for(let i=0;i<n;i++){const a=i*2*Math.PI/n+j*.4;tuft(.43*Math.sin(theta)*Math.sin(a),.43*Math.cos(theta),.43*Math.sin(theta)*Math.cos(a),.145,.145,.145)}}}
+  if(kind==='part'){for(const sign of [-1,1]){tuft(sign*.20,.40,.12,.23,.15,.34,sign*.35);tuft(sign*.25,.27,.32,.15,.23,.15,sign*.55)}}
+  if(kind==='messy'){for(let i=0;i<7;i++){const a=i*2*Math.PI/7;tuft(.26*Math.sin(a),.43+.05*Math.sin(i*3),.26*Math.cos(a),.105,.22,.11,.45*Math.sin(a))}tuft(0,.51,0,.12,.22,.12,-.25)}
+  if(kind==='slick'){for(let i=0;i<5;i++){const o=tuft((i-2)*.15,.42,.02,.105,.13,.40);o.rotation.x=-.24}}
+}
 export function stickman(parent, style = {}) {
   const {
     skin = '#ffefd7',
@@ -54,7 +69,8 @@ export function stickman(parent, style = {}) {
     chest = group(root),
     sockets = { head, chest };
   ball(head, matte(skin), 0, 0, 0, 0.47, 0.47, 0.47, 64);
-  const draw = face(head, 0.47);
+  const draw = face(head, 0.47, style);
+  if (style.hat === false) hairstyle(head, style);
   const pom = style.hat === false ? null : hat(head, cap, accent, random);
   const thickness = style.thickness ?? 1;
   const headSize = style.headSize ?? 1;
