@@ -14,3 +14,36 @@ export function sampleAnimation(name,t,style={}){
  if(name==='gesture'||name==='talk'){s.bob=.015*Math.sin(a*2);s.tilt=.045*Math.sin(a);for(let i=0;i<2;i++){const sign=i?1:-1,q=a+i*1.7;hands[i]=[sign*(.38+.10*Math.sin(q))*w,hy+.22+.17*Math.sin(q),.24+.12*Math.cos(q)];}if(name==='talk')s.voice=.18+.65*Math.abs(Math.sin(a*5)*Math.cos(a*2));}
  return s;
 }
+
+ // Public pose API: deterministic, composable and independent of the viewer.
+ const mix=(a,b,t)=>a+(b-a)*t;
+ const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+ export function blendPoses(a,b,weight){
+ const w=clamp(weight,0,1),out={...a,...b};
+ for(const k of ['x','y','z','bob','sway','yaw','pitch','tilt','wind','look','blink','voice'])out[k]=mix(a[k]??0,b[k]??0,w);
+ for(const k of ['hands','feet'])if(a[k]&&b[k])out[k]=a[k].map((p,i)=>p.map((v,j)=>mix(v,b[k][i][j],w)));
+ out.mood=w<.5?a.mood:b.mood;return out;
+ }
+ export function dynamicPose(name,t,style={},options={}){
+ const intensity=clamp(options.intensity??1,0,2),amplitude=clamp(options.amplitude??1,0,2),natural=clamp(options.natural??.35,0,1);
+ const d=clips[name]?.duration??3,phase=clamp(t,0,d);
+ const base=sampleAnimation(name,phase,style),rest=sampleAnimation('idle',0,style);
+ const s=blendPoses(rest,base,Math.min(1,intensity));
+ for(const k of ['bob','sway','y','pitch','tilt'])s[k]=(s[k]??0)*Math.max(1,intensity)*amplitude;
+ for(const k of ['hands','feet'])s[k]=s[k].map((p,i)=>p.map((v,j)=>rest[k][i][j]+(v-rest[k][i][j])*amplitude*Math.max(1,intensity)));
+ const seed=options.seed??0,clock=options.clock??t;
+ s.tilt+=natural*.035*Math.sin(clock*2.7+seed)+(options.headTilt??0);
+ s.yaw=natural*.05*Math.sin(clock*1.9+seed)+(options.headYaw??0);
+ s.bob+=natural*.009*Math.sin(clock*4.1+seed);
+ if(options.gesture||options.talk){
+ const overlay=options.talk?'talk':'gesture',od=clips[overlay].duration;
+ const g=sampleAnimation(overlay,((clock%od)+od)%od,style),w=clamp(options.gestureWeight??.65,0,1);
+ s.hands=s.hands.map((p,i)=>p.map((v,j)=>mix(v,g.hands[i][j],w)));
+ if(options.talk)s.voice=g.voice;
+ }
+ if(Number.isFinite(options.voice))s.voice=clamp(options.voice,0,1);
+ if(options.mood)s.mood=options.mood;
+ // Episode-specific overrides can supply exact pose channels or a callback.
+ const custom=typeof options.override==='function'?options.override(s,t):options.override;
+ return custom?{...s,...custom}:s;
+ }
