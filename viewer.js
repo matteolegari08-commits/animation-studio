@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {clips,sampleAnimation} from './src/actors/animations.js?v=60';
+import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
 import {stickman} from './src/actors/stickman.js?v=50';
 const view=document.querySelector('#view');
 const renderer=new T.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap; renderer.toneMapping=T.ACESFilmicToneMapping; renderer.toneMappingExposure=1; view.append(renderer.domElement);
@@ -72,15 +72,20 @@ list.onchange=()=>$('loadChar').click();
 refresh();document.querySelector('h1').textContent='Character Studio / Outfit 05';
 
 const anim=document.createElement('section');anim.style.cssText='border-top:1px solid #555;margin-top:24px;padding-top:16px';panel.insertBefore(anim,lib);
-anim.innerHTML='<h2>Animation Studio</h2><label>Animazione <select id="clip"></select></label><button id="playAnim">Riproduci</button><button id="stopAnim">Stop / posa originale</button><label>Velocità <input id="animSpeed" type="range" min=".25" max="2" step=".25" value="1"></label><label>Ripeti <input id="animLoop" type="checkbox" checked></label><label>Timeline <input id="animTime" type="range" min="0" max="3" step=".01" value="0"></label><p id="animStatus" role="status"></p>';
+anim.innerHTML='<h2>Animation Studio</h2><label>Animazione <select id="clip"></select></label><button id="playAnim">Riproduci</button><button id="stopAnim">Stop / posa originale</button><label>Velocità <input id="animSpeed" type="range" min=".25" max="2" step=".25" value="1"></label><label>Ripeti <input id="animLoop" type="checkbox" checked></label><label>Timeline <input id="animTime" type="range" min="0" max="3" step=".01" value="0"></label><label>Intensità <input id="intensity" type="range" min="0" max="1.5" step=".05" value="1"></label><label>Ampiezza <input id="amplitude" type="range" min="0" max="1.5" step=".05" value="1"></label><label>Variazione naturale <input id="natural" type="range" min="0" max="1" step=".05" value=".35"></label><label>Inclinazione testa <input id="headTilt" type="range" min="-.35" max=".35" step=".025" value="0"></label><label>Gesti sovrapposti <input id="gesture" type="checkbox"></label><label>Parlato sovrapposto <input id="talk" type="checkbox"></label><label>Peso gesti <input id="gestureWeight" type="range" min="0" max="1" step=".05" value=".65"></label><label>Transizione (s) <input id="transition" type="range" min="0" max="1" step=".05" value=".3"></label><p id="animStatus" role="status"></p>';
 const ac=id=>anim.querySelector('#'+id),clip=ac('clip'),seek=ac('animTime'),play=ac('playAnim');
 for(const [k,c] of Object.entries(clips))clip.add(new Option(c.label,k));
 let playing=false,elapsed=0,last=0,raf=0;
-function preview(){actor.pose(elapsed,sampleAnimation(clip.value,elapsed,style));seek.value=elapsed;ac('animStatus').textContent=elapsed.toFixed(2)+' / '+clips[clip.value].duration.toFixed(2)+' s';draw()}
+let currentPose=null,fromPose=null,transitionStart=0,clock=0;
+function preview(){const opts={clock};for(const k of ['intensity','amplitude','natural','headTilt','gestureWeight'])opts[k]=Number(ac(k).value);for(const k of ['gesture','talk'])opts[k]=ac(k).checked;
+ let pose=dynamicPose(clip.value,elapsed,style,opts);
+ if(fromPose){const duration=Number(ac('transition').value),w=duration?Math.min(1,(clock-transitionStart)/duration):1;pose=blendPoses(fromPose,pose,w*w*(3-2*w));if(w>=1)fromPose=null}
+ currentPose=pose;actor.pose(clock,pose);seek.value=elapsed;ac('animStatus').textContent=elapsed.toFixed(2)+' / '+clips[clip.value].duration.toFixed(2)+' s';draw()}
 function pause(){playing=false;cancelAnimationFrame(raf);play.textContent='Riproduci'}
-function tick(now){if(!playing)return;elapsed+=Math.min(.05,(now-last)/1000)*Number(ac('animSpeed').value);last=now;const d=clips[clip.value].duration;if(elapsed>=d){if(ac('animLoop').checked)elapsed%=d;else{elapsed=d;pause()}}preview();if(playing)raf=requestAnimationFrame(tick)}
+function tick(now){if(!playing)return;const dt=Math.min(.05,(now-last)/1000)*Number(ac('animSpeed').value);elapsed+=dt;clock+=dt;last=now;const d=clips[clip.value].duration;if(elapsed>=d){if(ac('animLoop').checked)elapsed%=d;else{elapsed=d;pause()}}preview();if(playing)raf=requestAnimationFrame(tick)}
 play.onclick=()=>{if(playing){pause();return}if(elapsed>=clips[clip.value].duration)elapsed=0;playing=true;last=performance.now();play.textContent='Pausa';raf=requestAnimationFrame(tick)};
-ac('stopAnim').onclick=()=>{pause();elapsed=0;seek.value=0;actor.pose(0,{mood:style.mood,look:style.look});ac('animStatus').textContent='Posa originale';draw()};
-clip.onchange=()=>{elapsed=0;seek.max=clips[clip.value].duration;preview()};
-seek.oninput=()=>{pause();elapsed=Number(seek.value);preview()};
-document.querySelector('h1').textContent='Character Studio / Animation 06';
+ac('stopAnim').onclick=()=>{pause();elapsed=0;clock=0;fromPose=null;currentPose=null;seek.value=0;actor.pose(0,{mood:style.mood,look:style.look});ac('animStatus').textContent='Posa originale';draw()};
+clip.onchange=()=>{fromPose=playing?currentPose:null;transitionStart=clock;elapsed=0;seek.max=clips[clip.value].duration;preview()};
+seek.oninput=()=>{pause();fromPose=null;elapsed=Number(seek.value);clock=elapsed;preview()};
+for(const k of ['intensity','amplitude','natural','headTilt','gestureWeight','gesture','talk'])ac(k).oninput=()=>preview();
+document.querySelector('h1').textContent='Character Studio / Dynamic Animation 06.1';
