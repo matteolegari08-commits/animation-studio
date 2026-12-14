@@ -110,18 +110,30 @@ export function stickman(parent, style = {}) {
   box(tail, knit, 0, -0.224, 0, 0.145, 0.49, 0.063, 0.029);
   for (let y of [-0.37, -0.414]) box(tail, gold, 0, y, 0, 0.147, 0.023, 0.065, 0.01);
   for (let i = 0; i < 6; i++) cyl(tail, knit, -0.06 + i * 0.024, -0.48, 0, 0.009, 0.074);
+  const top=style.top??'none',bottom=style.bottom??'none';
+  const topMat=matte(style.topColor??'#416a9e'), bottomMat=matte(style.bottomColor??'#343b50'), shoeMat=style.customShoes?matte(style.shoeColor??'#ffffff'):body;
+  if(top!=='none'){
+    ball(chest,topMat,0,-.22,0,.22*(style.shoulders??1),.29,.135,32);
+    if(top==='hoodie'){torus(chest,topMat,0,.025,-.09,.15,.055).rotation.x=.9;box(chest,topMat,0,-.32,.12,.19,.09,.04,.025)}
+    if(top==='jacket'){box(chest,matte('#e7e7e7'),0,-.22,.136,.025,.40,.018,.006)}
+  }
+  const skirt=bottom==='skirt'?cyl(root,bottomMat,0,0,0,.27,.34,.15,40):null;
   function limb(sign, arm) {
     const r = (arm ? 0.048 : 0.056) * thickness;
     const upper = cyl(root, body, 0, 0, 0, r, 1),
       lower = cyl(root, body, 0, 0, 0, r, 1),
       joint = ball(root, body, 0, 0, 0, r);
     const end = group(root);
+    const sleeve=arm&&top!=='none'?cyl(root,topMat,0,0,0,r+.045,1):null;
+    const sleeveLower=arm&&['hoodie','jacket'].includes(top)?cyl(root,topMat,0,0,0,r+.032,1):null;
+    const trouserUpper=!arm&&bottom==='pants'?cyl(root,bottomMat,0,0,0,r+.045,1):null;
+    const trouserLower=!arm&&bottom==='pants'?cyl(root,bottomMat,0,0,0,r+.035,1):null;
     if (arm) {
       sockets[sign > 0 ? 'right' : 'left'] = end;
       ball(end, body, 0, 0, 0, 0.094, 0.104, 0.082);
       ball(end, body, -sign * 0.068, 0.025, 0.023, 0.043, 0.063, 0.044).rotation.z = sign * 0.55;
     } else {
-      ball(end, body, 0, -0.018, 0.046, 0.109, 0.089, 0.176);
+      ball(end, shoeMat, 0, -0.018, 0.046, 0.109, 0.089, 0.176);
       ball(end, style.sole ?? 0xffe6bc, 0, -0.069, 0.046, 0.108, 0.032, 0.17);
       end.rotation.y = sign * 0.21;
     }
@@ -136,6 +148,10 @@ export function stickman(parent, style = {}) {
         .addScaledVector(pole, Math.sqrt(Math.max(0.0005, L * L - half * half)));
       link(upper, a, joint.position);
       link(lower, joint.position, b);
+      if(sleeve)link(sleeve,a,top==='shirt'?a.clone().lerp(joint.position,.58):joint.position);
+      if(sleeveLower)link(sleeveLower,joint.position,b.clone().lerp(joint.position,.13));
+      if(trouserUpper)link(trouserUpper,a,joint.position);
+      if(trouserLower)link(trouserLower,joint.position,b);
       end.position.copy(b);
     };
   }
@@ -161,6 +177,7 @@ export function stickman(parent, style = {}) {
     const hip = V(sway * 0.28, 0.89 + bob * 0.6, 0),
       shoulder = V(sway, 1.338 + bob, 0);
     link(spine, hip, shoulder);
+    if(skirt)skirt.position.copy(hip).add(V(0,-.12,0));
     chest.position.copy(shoulder);
     chest.rotation.z = -sway;
     head.position.set(sway, 1.925 + bob + (headSize * shapeY - 1) * 0.47, 0.016);
