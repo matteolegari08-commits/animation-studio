@@ -1,5 +1,5 @@
 import * as T from 'three';
-import {stickman} from './src/actors/stickman.js?v=22';
+import {stickman} from './src/actors/stickman.js?v=40';
 const view=document.querySelector('#view');
 const renderer=new T.WebGLRenderer({antialias:true}); renderer.setPixelRatio(Math.min(devicePixelRatio,1.5)); renderer.shadowMap.enabled=true; renderer.shadowMap.type=T.PCFSoftShadowMap; renderer.toneMapping=T.ACESFilmicToneMapping; renderer.toneMappingExposure=1; view.append(renderer.domElement);
 const scene=new T.Scene(); scene.background=new T.Color('#292d39');
@@ -14,7 +14,7 @@ function draw(){camera.position.set(distance*Math.sin(angle)*Math.cos(elevation)
 function resize(){const w=view.clientWidth,h=view.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();draw();}new ResizeObserver(resize).observe(view);
 const canvas=renderer.domElement;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;angle-=(e.clientX-drag[0])*.009;elevation=T.MathUtils.clamp(elevation+(e.clientY-drag[1])*.007,-.15,1.2);drag=[e.clientX,e.clientY];draw()});for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,()=>drag=null);canvas.addEventListener('wheel',e=>{e.preventDefault();distance=T.MathUtils.clamp(distance*Math.exp(e.deltaY*.001),2.5,12);draw()},{passive:false});document.querySelector('#reset').onclick=()=>{angle=0;elevation=.08;distance=5.8;draw()};resize();window.viewerReady=true;
 
-const defaults={skin:'#ffefd7',ink:'#161328',cap:'#ff4821',scarf:'#ed3021',accent:'#ffc036',hat:true,showScarf:true,showNeck:false,headSize:1,thickness:1,sole:'#ffe6bc',look:0,scale:1,mood:'smile'};
+const defaults={skin:'#ffefd7',ink:'#161328',cap:'#ff4821',scarf:'#ed3021',accent:'#ffc036',hat:true,showScarf:true,showNeck:false,hair:'none',hairColor:'#493023',eyeColor:'#141022',blush:true,headSize:1,thickness:1,sole:'#ffe6bc',look:0,scale:1,mood:'smile'};
 let style={...defaults};
 const panel=document.createElement('aside');panel.id='customizer';panel.innerHTML='<h2>Personalizza</h2>';
 document.body.append(panel);
@@ -23,8 +23,10 @@ function rebuild(){const old=actor.root;const next=stickman(scene,style);next.po
 for(const m of mats)if(!liveM.has(m)){for(const v of Object.values(m))if(v?.isTexture)textures.add(v);m.dispose()}for(const t of textures)if(!liveT.has(t))t.dispose();actor=next;target.y=1.35*style.scale;draw()}
 const controls={};
 function field(key,label,type){const row=document.createElement('label');row.textContent=label;const el=document.createElement('input');el.type=type;if(type==='checkbox')el.checked=style[key];else el.value=style[key];row.append(el);panel.append(row);controls[key]=el;return el}
-for(const [k,l] of Object.entries({skin:'Testa',ink:'Corpo',cap:'Cappello',scarf:'Sciarpa',accent:'Dettagli',sole:'Suole scarpe'})){const el=field(k,l,'color');el.addEventListener('change',()=>{style[k]=el.value;rebuild()})}
+for(const [k,l] of Object.entries({skin:'Testa',ink:'Corpo',cap:'Cappello',scarf:'Sciarpa',accent:'Dettagli',sole:'Suole scarpe',hairColor:'Colore capelli',eyeColor:'Colore occhi'})){const el=field(k,l,'color');el.addEventListener('change',()=>{style[k]=el.value;rebuild()})}
 const hat=field('hat','Mostra cappello','checkbox');hat.onchange=()=>{style.hat=hat.checked;rebuild()};
+const hairRow=document.createElement('label');hairRow.textContent='Acconciatura';const hairSelect=document.createElement('select');for(const [k,l] of Object.entries({none:'Calvo',fringe:'Frangia',curly:'Riccio',part:'Riga centrale',messy:'Spettinato',slick:'All’indietro'}))hairSelect.add(new Option(l,k));hairRow.append(hairSelect);panel.append(hairRow);controls.hair=hairSelect;hairSelect.onchange=()=>{style.hair=hairSelect.value;if(style.hair!=='none'){style.hat=false;hat.checked=false}rebuild()};
+const blush=field('blush','Mostra guanciotte','checkbox');blush.onchange=()=>{style.blush=blush.checked;rebuild()};
 const scarfToggle=field('showScarf','Mostra sciarpa','checkbox');scarfToggle.onchange=()=>{style.showScarf=scarfToggle.checked;rebuild()};
 const neckToggle=field('showNeck','Mostra collo','checkbox');neckToggle.onchange=()=>{style.showNeck=neckToggle.checked;rebuild()};
 for(const [k,l,min,max,step] of [['headSize','Dimensione testa',.75,1.25,.05],['thickness','Spessore corpo e arti',.65,1.5,.05]]){const el=field(k,l,'range');el.min=min;el.max=max;el.step=step;el.value=style[k];el.onchange=()=>{style[k]=Number(el.value);rebuild()}}
@@ -41,7 +43,7 @@ const lib=document.createElement('section');lib.style.cssText='border-top:1px so
 lib.innerHTML='<h2>Libreria personaggi</h2><input id="charName" placeholder="Nome personaggio" maxlength="80" style="box-sizing:border-box;width:100%;padding:8px"><button id="saveChar">Salva nuovo personaggio</button><select id="charList" size="5" style="width:100%;max-width:none;margin-top:12px"></select><button id="loadChar">Carica</button><button id="updateChar">Aggiorna selezionato</button><button id="duplicateChar">Duplica</button><button id="renameChar">Rinomina</button><button id="deleteChar">Elimina</button><button id="exportChars">Esporta libreria JSON</button><button id="importChars">Importa libreria JSON</button><input id="charFile" type="file" accept=".json,application/json" hidden><p id="libStatus" role="status" style="font-size:13px;color:#b9bfce"></p>';
 const $=id=>lib.querySelector('#'+id), list=$('charList'), nameInput=$('charName');
 function notice(msg){$('libStatus').textContent=msg}
-function normalize(raw){const result={...defaults};for(const [k,v] of Object.entries(defaults)){const x=raw?.[k];if(typeof v==='boolean'&&typeof x==='boolean')result[k]=x;else if(typeof v==='number'&&Number.isFinite(x)){const el=controls[k];result[k]=Math.max(Number(el.min),Math.min(Number(el.max),x))}else if(typeof v==='string'&&typeof x==='string'&&(k==='mood'?Array.from(controls.mood.options).some(o=>o.value===x):/^#[0-9a-f]{6}$/i.test(x)))result[k]=x}return result}
+function normalize(raw){const result={...defaults};for(const [k,v] of Object.entries(defaults)){const x=raw?.[k];if(typeof v==='boolean'&&typeof x==='boolean')result[k]=x;else if(typeof v==='number'&&Number.isFinite(x)){const el=controls[k];result[k]=Math.max(Number(el.min),Math.min(Number(el.max),x))}else if(typeof v==='string'&&typeof x==='string'&&((k==='mood'||k==='hair')?Array.from(controls[k].options).some(o=>o.value===x):/^#[0-9a-f]{6}$/i.test(x)))result[k]=x}return result}
 function refresh(id){list.replaceChildren();for(const c of library)list.add(new Option(c.name,c.id));if(id)list.value=id}
 function persist(next,id,msg){try{localStorage.setItem(libraryKey,JSON.stringify(next));library=next;refresh(id);notice(msg)}catch(e){notice('Salvataggio non riuscito: '+e.message)}}
 function selected(){const c=library.find(c=>c.id===list.value);if(!c)notice('Seleziona un personaggio.');return c}
@@ -55,4 +57,5 @@ $('deleteChar').onclick=()=>{const c=selected();if(c&&confirm('Eliminare '+c.nam
 $('exportChars').onclick=()=>{const url=URL.createObjectURL(new Blob([JSON.stringify({version:1,characters:library},null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='character-library.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);notice('Backup esportato.')};
 $('importChars').onclick=()=>$('charFile').click();
 $('charFile').onchange=async()=>{const f=$('charFile').files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(data.version!==1||!Array.isArray(data.characters)||!data.characters.every(c=>c&&typeof c.name==='string'&&c.name.trim()&&c.style&&typeof c.style==='object'))throw Error('Formato non valido');const imported=data.characters.map(c=>({id:newId(),name:c.name.trim().slice(0,80),style:normalize(c.style)}));persist([...library,...imported],imported[0]?.id,'Importati '+imported.length+' personaggi.')}catch(e){notice('Importazione fallita: '+e.message)}finally{$('charFile').value=''}};
-refresh();document.querySelector('h1').textContent='Character Studio / Library 03';
+list.onchange=()=>$('loadChar').click();
+refresh();document.querySelector('h1').textContent='Character Studio / Identity 04';
