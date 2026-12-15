@@ -1,0 +1,13 @@
+{
+  "kenney-race-v1": {
+    "label": "Auto da corsa",
+    "category": "Veicoli",
+    "author": "Kenney",
+    "license": "CC0-1.0",
+    "source": "https://kenney.nl/assets/car-kit",
+    "file": "kenney-race-v1.glb.b64",
+    "encoding": "base64",
+    "bytes": 179604,
+    "sha256": "46e7d5e943c32d96bcb49d619e3a85971426ed3bdac866a210cfe218300980a1"
+  }
+}
