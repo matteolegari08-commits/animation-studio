@@ -33,11 +33,12 @@ def run(
     start=0,
     end=None,
     library=None,
+    preflight=False,
 ):
     if not 180 <= width <= 2160 or start < 0 or (end is not None and end <= start):
         raise ValueError("Invalid size or range")
     html = pack(False, episode, library)
-    folder = C / "proof" if stills else cache(width, html, gpu)
+    folder = C / "proof" if stills or preflight else cache(width, html, gpu)
     folder.mkdir(exist_ok=True)
     file = folder / "scene.html"
     file.write_text(html, encoding="utf-8")
@@ -83,12 +84,14 @@ def run(
         )
         info.update(browser=browser.version, fps=30, frames=count, width=width)
         meta = folder / "render.json"
-        if meta.exists() and not stills and json.loads(meta.read_text()) != info:
+        if meta.exists() and not stills and not preflight and json.loads(meta.read_text()) != info:
             raise RuntimeError(
                 f"Renderer changed. Move the old frame directory: {folder}"
             )
         meta.write_text(json.dumps(info, indent=2))
         print(info, flush=True)
+        if preflight:
+            stills = sorted(set([0, seconds*.2, seconds*.5, seconds*.8, (count-1)/30]))
         if stills:
             for t in stills:
                 (folder / f"{t:g}.png").write_bytes(frame(t, True))
@@ -120,4 +123,5 @@ if __name__ == "__main__":
     p.add_argument("--gpu", action="store_true")
     p.add_argument("--episode", default="ciambella")
     p.add_argument("--library")
+    p.add_argument("--preflight", action="store_true")
     run(**vars(p.parse_args()))
