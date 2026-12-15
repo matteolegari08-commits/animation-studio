@@ -2,6 +2,7 @@ import { stage } from 'cinema/stage';
 import film from 'episode';
 const q = new URLSearchParams(location.search);
 await document.fonts.load('90px Lilita');
+await film.preload?.();
 const api = stage(document.querySelector('canvas'), film, Math.max(180, Math.min(2160, +q.get('w') || 360)));
 const audio = document.querySelector('audio');
 let id = 0;
