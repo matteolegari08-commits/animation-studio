@@ -10,3 +10,5 @@ Read only the relevant group and its factory documentation. IDs are stable.
 - Materials: material-{wood,stone,sand,snow,concrete,metal,glass,fabric,grass,brick,plaster,asphalt}.
 - Custom: custom-pedestal-v1.
 Base factory options: library.js and relevant sets module. New resources: update this index and resource-extensions.js together. Never read every episode or packed HTML merely to discover assets.
+
+- Imported vehicles: kenney-race-v1 (Kenney CC0; imported.js). Await film.preload() before setup, or preloadResources(['kenney-race-v1']). Browser loader currently needs internet; offline rendering and rigged models not yet verified.
