@@ -12,3 +12,6 @@ Original cinematic Shorts, 1080x1920, 30 fps. Do not rebuild the engine.
 
 ## Whatiffly production defaults
 English original cinematic 3D stories. Liam TX3LPaxmHKxFdv7VOQHJ narrator/male, Libby ONj3VvKVfYlrWHLOjfGl female; no paid generation without approval. Use 1080x1920 30fps, duration as requested (do not assume 25s), no intro/outro. Prefer existing assets and palette variants; read ASSET-INDEX selectively. Preview all distinct shots and transitions at low resolution before full rendering. Record initial render and correction render separately, reused vs new assets, and measured allowance. Never claim savings without evidence. For episodes longer than 60s check compiler limits before choosing bespoke stage or extending compiler. No new dependencies without SECURITY.md approval.
+
+## Project skills
+Before producing or revising a Whatiffly episode, read `.agents/skills/whatiffly-production/SKILL.md` and `.agents/skills/render-optimization/SKILL.md` from repository root. If automatic skill discovery is unavailable, read these files explicitly. SECURITY.md and owner approval remain mandatory. These instructions do not guarantee performance improvements.
