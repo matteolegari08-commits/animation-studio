@@ -3,11 +3,11 @@ import {createAudio,recordCanvas,download} from './src/core/production.js?v=120'
 import {importAsset} from './src/core/assets.js?v=120';
 import {createAtmosphere} from './src/core/atmosphere.js?v=110';
 import {shots,cameraPose} from './src/core/camera.js?v=110';
-import {createArchitecture} from './src/sets/architecture.js?v=102';
-import {scatterObjects} from './src/sets/objects.js?v=90';
+import {createArchitecture} from './src/sets/architecture.js?v=130';
+import {scatterObjects} from './src/sets/objects.js?v=130';
 import {terrains,createTerrain} from './src/sets/terrain.js?v=81';
 import {materials,makeMaterial,registerPBR} from './src/core/materials.js?v=102';
-import {lightingPresets,applyLighting} from './src/core/lighting.js?v=70';
+import {lightingPresets,applyLighting} from './src/core/lighting.js?v=130';
 import {clips,sampleAnimation,dynamicPose,blendPoses} from './src/actors/animations.js?v=61';
 import {stickman} from './src/actors/stickman.js?v=50';
 const view=document.querySelector('#view');
@@ -20,7 +20,7 @@ const key=light(0xffefe0,1.92,3.7,3.8,4.3);key.castShadow=true;key.shadow.mapSiz
 const floor=new T.Mesh(new T.PlaneGeometry(200,200),new T.MeshStandardMaterial({color:0x343947,roughness:1}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
 let actor=stickman(scene);actor.pose(0,{mood:'smile'});
 let angle=0,elevation=.08,distance=5.8,drag=null;const target=new T.Vector3(0,1.35,0);
-function draw(){camera.position.set(target.x+distance*Math.sin(angle)*Math.cos(elevation),target.y+distance*Math.sin(elevation),target.z+distance*Math.cos(angle)*Math.cos(elevation));camera.lookAt(target);renderer.render(scene,camera);}
+function draw(){if(window.contactUpdate)window.contactUpdate();camera.position.set(target.x+distance*Math.sin(angle)*Math.cos(elevation),target.y+distance*Math.sin(elevation),target.z+distance*Math.cos(angle)*Math.cos(elevation));camera.lookAt(target);renderer.render(scene,camera);}
 function resize(){if(window.studioRecording)return;const w=view.clientWidth,h=view.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix();draw();}new ResizeObserver(resize).observe(view);
 const canvas=renderer.domElement;canvas.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)});canvas.addEventListener('pointermove',e=>{if(!drag)return;angle-=(e.clientX-drag[0])*.009;elevation=T.MathUtils.clamp(elevation+(e.clientY-drag[1])*.007,-.15,1.2);drag=[e.clientX,e.clientY];draw()});for(const event of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(event,()=>drag=null);canvas.addEventListener('wheel',e=>{e.preventDefault();distance=T.MathUtils.clamp(distance*Math.exp(e.deltaY*.001),2.5,12);draw()},{passive:false});document.querySelector('#reset').onclick=()=>{angle=0;elevation=.08;distance=5.8;target.set(0,1.35,0);camera.fov=38;camera.updateProjectionMatrix();draw()};resize();window.viewerReady=true;
 
@@ -195,4 +195,13 @@ async function renderVideo(options={}){if(recording)throw Error('Rendering già 
  try{audio=await createAudio(files);renderer.setPixelRatio(1);renderer.setSize(1080,1920,false);camera.aspect=9/16;camera.updateProjectionMatrix();rec=recordCanvas(canvas,audio);rec.start();await audio.play();const start=performance.now();let last=start;await new Promise((resolve,reject)=>{function frame(now){try{const t=Math.min(duration,(now-start)/1000);weather?.update(Math.min(.05,(now-last)/1000));last=now;actor.pose(t,dynamicPose(clip.value,t%clips[clip.value].duration,style,{clock:t,voice:audio.voice(),talk:files.some(f=>f.dialogue)}));if(camA&&camB)applyCam(cameraPose(camA,camB,t/duration));else draw();au('renderStatus').textContent=t.toFixed(1)+' / '+duration+' s';if(t<duration)requestAnimationFrame(frame);else resolve()}catch(e){reject(e)}}requestAnimationFrame(frame)});return await rec.stop()}finally{if(rec)await rec.stop().catch(()=>{});await audio?.close();renderer.setPixelRatio(oldRatio);recording=false;window.studioRecording=false;resize();changeWeather()}}
 au('renderVideo').onclick=async()=>{try{au('renderVideo').disabled=true;download(await renderVideo({duration:au('duration').value}),'animation.webm');au('renderStatus').textContent='Video esportato'}catch(e){au('renderStatus').textContent=e.message}finally{au('renderVideo').disabled=false}};
 window.animationStudio={snapshot,loadScene,renderVideo,addCatalog,addExtra,characters:()=>JSON.parse(JSON.stringify(library))};
-document.querySelector('h1').textContent='Animation Studio / Production 12.1';
+document.querySelector('h1').textContent='Animation Studio / Production 13 · Visual Quality';
+
+const quality=extraSection('Visual Quality','<label>Ombre <select id="shadowQuality"><option value="1024">Leggere</option><option value="2048">Cinematic</option></select></label><label>Contatto al suolo <input id="contactShadow" type="checkbox" checked></label>');
+const shadowCanvas=document.createElement('canvas');shadowCanvas.width=shadowCanvas.height=128;const ctx=shadowCanvas.getContext('2d'),gradient=ctx.createRadialGradient(64,64,5,64,64,64);gradient.addColorStop(0,'rgba(0,0,0,.40)');gradient.addColorStop(.45,'rgba(0,0,0,.18)');gradient.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=gradient;ctx.fillRect(0,0,128,128);
+const contact=new T.Mesh(new T.PlaneGeometry(1.7,1.3),new T.MeshBasicMaterial({map:new T.CanvasTexture(shadowCanvas),transparent:true,depthWrite:false,polygonOffset:true,polygonOffsetFactor:-2}));contact.rotation.x=-Math.PI/2;contact.position.y=.018;scene.add(contact);
+quality('contactShadow').onchange=()=>{contact.visible=quality('contactShadow').checked;draw()};
+quality('shadowQuality').onchange=()=>{const n=Number(quality('shadowQuality').value);key.shadow.map?.dispose();key.shadow.map=null;key.shadow.mapSize.set(n,n);key.shadow.needsUpdate=true;draw()};
+updateLighting();
+
+window.contactUpdate=()=>{contact.position.set(actor.root.position.x,(terrain?.heightAt(actor.root.position.x,actor.root.position.z)??0)+.018,actor.root.position.z);contact.scale.setScalar(style.scale)};draw();
