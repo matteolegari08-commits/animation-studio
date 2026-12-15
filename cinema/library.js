@@ -9,9 +9,10 @@ import {createArchitecture} from 'sets/architecture';
 import {makeMaterial,materials} from 'core/materials';
 import {extensions} from 'cinema/resource-extensions';
 const base = {
+ ...Object.fromEntries(objectTypes.map(id=>['scatter-'+id,{label:id+' (gruppo)',category:'Vegetazione e gruppi',create:(p,o)=>{const a=scatterObjects(id,{size:10,...o,count:Math.min(200,o.count??20),position:[0,0,0],rotation:0,scale:o.objectScale??1});p.add(a.root);return a}}])),
  ...Object.fromEntries(Object.keys(terrains).map(id=>['terrain-'+id,{label:id,category:'Terreni base',create:(p,o)=>{const a=createTerrain(id,{size:12,...o,materialOptions:{maps:{},...o.materialOptions}});p.add(a.root);return a}}])),
  ...Object.fromEntries(objectTypes.map(id=>['object-'+id,{label:id,category:'Natura base',create:(p,o)=>{const a=createObject(id,{...o,position:[0,0,0],rotation:0,scale:1});p.add(a);return {root:a}}}])),
- ...Object.fromEntries(['house','room','building','wall','floor','road'].map(id=>['arch-'+id,{label:id,category:'Architettura base',create:(p,o)=>{const a=createArchitecture(id,{...o,position:[0,0,0],rotation:0,wallMaps:{},floorMaps:{},roofMaps:{},roadMaps:{}});p.add(a.root);return a}}])),
+ ...Object.fromEntries(['house','room','building','wall','floor','road'].map(id=>['arch-'+id,{label:id,category:'Architettura base',create:(p,o)=>{const a=createArchitecture(id,{...o,position:[0,0,0],rotation:0,wallMaps:o.wallMaps??{},floorMaps:o.floorMaps??{},roofMaps:o.roofMaps??{},roadMaps:o.roadMaps??{}});p.add(a.root);return a}}])),
  ...Object.fromEntries(Object.keys(materials).map(id=>['material-'+id,{label:id,category:'Materiali base',create:(p,o)=>{const a=new T.Mesh(new T.SphereGeometry(.5,32,24),makeMaterial(id,{maps:{},...o.materialOptions}));p.add(a);return {root:a}}}])),
  donut:{label:'Ciambella',category:'Oggetti',create:(p,o)=>({root:pastry(p,o.seed??8)})},
  saucer:{label:'Piattino',category:'Oggetti',create:p=>({root:saucer(p,0,0,0)})},
