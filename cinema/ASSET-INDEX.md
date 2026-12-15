@@ -25,3 +25,6 @@ Base factory options: library.js and relevant sets module. New resources: update
 - Seated characters `whatiffly-jake-v1` (option chef for the pastry cameo) and `whatiffly-mia-v1`. Forward +Z. tick(seconds, {dropY, yaw, tilt, nod, lean, roll, gaze, down, blink, raise, doubt, smile, open, round, sweat, gesture, flail, kick}). Rotations in radians.
 - `whatiffly-chair-v1` (option fragile for taped joints). tick(seconds,{strain, broken, age}) returns seat drop in scene units. Both controls 0–1, age in seconds since fracture.
 - `whatiffly-trattoria-v1` city dining room, camera faces -Z. `whatiffly-dinner-v1` dinner for two with candle, tumblers and plates. tick(seconds,{shake,jump}) takes shake amplitude and elapsed seconds from impact.
+
+### Whatiffly character variants
+Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColor (CSS hex colors), scale (0.5–2). Existing defaults preserved. Seated rig; no standing/walking support yet. Reuse these factories rather than duplicating geometry.
