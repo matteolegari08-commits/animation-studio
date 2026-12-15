@@ -8,7 +8,10 @@ import {createObject,objectTypes,scatterObjects} from 'sets/objects';
 import {createArchitecture} from 'sets/architecture';
 import {makeMaterial,materials} from 'core/materials';
 import {extensions} from 'cinema/resource-extensions';
+import {preloadCatalog,importedResource} from 'cinema/imported';
+export async function preloadResources(ids){await Promise.all([...new Set(ids)].filter(id=>id==='kenney-race-v1').map(preloadCatalog))}
 const base = {
+ 'kenney-race-v1':{label:'Auto da corsa Kenney',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-race-v1',{clip:o.clip})},
  ...Object.fromEntries(objectTypes.map(id=>['scatter-'+id,{label:id+' (gruppo)',category:'Vegetazione e gruppi',create:(p,o)=>{const a=scatterObjects(id,{size:10,...o,count:Math.min(200,o.count??20),position:[0,0,0],rotation:0,scale:o.objectScale??1});p.add(a.root);return a}}])),
  ...Object.fromEntries(Object.keys(terrains).map(id=>['terrain-'+id,{label:id,category:'Terreni base',create:(p,o)=>{const a=createTerrain(id,{size:12,...o,materialOptions:{maps:{},...o.materialOptions}});p.add(a.root);return a}}])),
  ...Object.fromEntries(objectTypes.map(id=>['object-'+id,{label:id,category:'Natura base',create:(p,o)=>{const a=createObject(id,{...o,position:[0,0,0],rotation:0,scale:1});p.add(a);return {root:a}}}])),
