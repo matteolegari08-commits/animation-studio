@@ -1,5 +1,6 @@
 # Animation Studio V20 — quick start
 Original cinematic Shorts, 1080x1920, 30 fps. Do not rebuild the engine.
+0. Read and obey ../SECURITY.md before any production or installation. Stop and obtain explicit owner approval for new dependencies or updates.
 1. Plan story, shots, actions and sound. Read ASSET-INDEX.md; inspect only relevant factories. For simple scenes use episode-api.js and episodes/library-demo.js; bespoke choreography: stage.js and one relevant episode. Keep deterministic time.
 2. Create missing high-quality assets, register stable IDs per RESOURCE-WORKFLOW.md and update ASSET-INDEX.md. Test both library and production panels. Do not commit credentials, paid audio or renders.
 3. From cinema install requirements per README.md. Run python render.py --episode NAME --width 360 --preflight. Inspect five PNGs in proof/NAME/360-cpu (or 360-gpu). Fix visual defects. For performance experiments see PERFORMANCE.md; keep original quality defaults.
