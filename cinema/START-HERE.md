@@ -15,3 +15,5 @@ English original cinematic 3D stories. Liam TX3LPaxmHKxFdv7VOQHJ narrator/male, 
 
 ## Project skills
 Before producing or revising a Whatiffly episode, read `.agents/skills/whatiffly-production/SKILL.md` and `.agents/skills/render-optimization/SKILL.md` from repository root. If automatic skill discovery is unavailable, read these files explicitly. SECURITY.md and owner approval remain mandatory. These instructions do not guarantee performance improvements.
+
+Apply `.agents/skills/token-optimizer/SKILL.md` throughout production; never omit required verification or security checks to reduce usage.
