@@ -3,7 +3,13 @@ import * as T from 'three';
 import {makeMaterial} from 'core/materials';
 import {probe,angler,beacon,reef} from 'cinema/abyss';
 import {snail,salt,city} from 'cinema/fuga';
+import {jake,mia,chair,trattoria,dinner} from 'cinema/firstdate';
 export const extensions={
+ 'whatiffly-jake-v1':{label:'Jake',category:'Personaggi',create:jake},
+ 'whatiffly-mia-v1':{label:'Mia',category:'Personaggi',create:mia},
+ 'whatiffly-chair-v1':{label:'Sedia pieghevole con rottura',category:'Oggetti',create:chair},
+ 'whatiffly-trattoria-v1':{label:'Ristorante al tramonto',category:'Ambientazioni',create:trattoria},
+ 'whatiffly-dinner-v1':{label:'Tavolo per due',category:'Oggetti',create:dinner},
  'gino-turbo-v1':{label:'Gino • lumaca turbo',category:'Personaggi',create:snail},
  'salt-shaker-v1':{label:'Saliera inferocita',category:'Personaggi',create:salt},
  'neon-viaduct-v1':{label:'Viadotto al neon',category:'Ambientazioni',create:city},
