@@ -34,6 +34,28 @@ def score(name):
         cue(3.47,.38,156,62,.42,1600)
         for i,n in enumerate([784,988,1175,1568]):
             cue(3.68+.151*i,.61,n,n,.18)
+    elif name == 'cinema2':
+        for at in [.02,.54,1.08,1.62,2.18]:
+            cue(at,.21,131,43,.27,710)
+        cue(.29,3.37,48,207,.67,435,-.13,.696)
+        for hz in [371,457]:
+            cue(1.11,.76,hz,hz-17,.19)
+        cue(2.14,1.47,233,42,.79,2480,-.32,.391)
+        for at in [2.968,3.085,3.166]:
+            cue(at,.31,133,44,.39,861,.23)
+        cue(3.21,.56,89,46,.31,2600)
+        for at in [3.71,3.89,4.46,4.64]:
+            cue(at,.24,88,41,.39)
+    elif name == 'stick2':
+        for i in range(10):
+            cue(.5*i,.24,125,44,.16)
+        for at in [.63,1.03,1.381,2.04,2.935,3.39]:
+            cue(at,.21,145,54,.24,913)
+        for at in [.78,1.42,2.21,2.692,3.61]:
+            cue(at,.459,274,65,.32,1933,0,.49)
+        for at in [76/30,3.879,4.085]:
+            cue(at,.417,149,32,.65,478,-.17)
+            cue(at,.103,520,126,.314,3810)
     elif name == 'cinema':
         for at in [.09,.62,1.18,3.18,3.35]:
             cue(at,.27,112,47,.42,670)
@@ -64,5 +86,5 @@ def score(name):
 
 
 if __name__ == '__main__':
-    for style in ('cartoon','cinema','retro','stick'):
+    for style in ('cartoon','cinema','retro','stick','stick2','cinema2'):
         score(style)
