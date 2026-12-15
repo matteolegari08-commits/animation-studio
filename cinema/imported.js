@@ -1,6 +1,6 @@
 import * as T from 'three';
 const loaded=new Map();
-export async function preloadCatalog(id){if(id!=='kenney-race-v1')throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const encoded=globalThis.CAE_GLB?.[id]??await fetch('./imported-assets/'+id+'.glb.b64').then(r=>{if(!r.ok)throw Error('Missing model');return r.text()});return preloadGLB(id,Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0)).buffer)}
+export async function preloadCatalog(id){if(!["kenney-race-v1","kenney-police-v1","kenney-truck-v1","kenney-race-future-v1","kenney-debris-tire-v1"].includes(id))throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const encoded=globalThis.CAE_GLB?.[id]??await fetch('./imported-assets/'+id+'.glb.b64').then(r=>{if(!r.ok)throw Error('Missing model');return r.text()});return preloadGLB(id,Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0)).buffer)}
 let cloneRig;
 export async function preloadGLB(id,source){
  if(loaded.has(id))return loaded.get(id);
