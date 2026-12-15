@@ -2,7 +2,11 @@
 import * as T from 'three';
 import {makeMaterial} from 'core/materials';
 import {probe,angler,beacon,reef} from 'cinema/abyss';
+import {snail,salt,city} from 'cinema/fuga';
 export const extensions={
+ 'gino-turbo-v1':{label:'Gino • lumaca turbo',category:'Personaggi',create:snail},
+ 'salt-shaker-v1':{label:'Saliera inferocita',category:'Personaggi',create:salt},
+ 'neon-viaduct-v1':{label:'Viadotto al neon',category:'Ambientazioni',create:city},
  'probe-pip-v1':{label:'Pip • drone abissale',category:'Personaggi',create:probe},
  'angler-v1':{label:'Rana pescatrice',category:'Personaggi',create:angler},
  'lure-v1':{label:'Esca bioluminescente',category:'Oggetti',create:beacon},

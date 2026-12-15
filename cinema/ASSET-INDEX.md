@@ -11,7 +11,12 @@ Read only the relevant group and its factory documentation. IDs are stable.
 - Custom: custom-pedestal-v1.
 Base factory options: library.js and relevant sets module. New resources: update this index and resource-extensions.js together. Never read every episode or packed HTML merely to discover assets.
 
-- Imported vehicles: kenney-race-v1 (Kenney CC0; imported.js). Await film.preload() before setup, or preloadResources(['kenney-race-v1']). Browser loader currently needs internet; offline rendering and rigged models not yet verified.
+- Imported vehicles: kenney-race-v1 (Kenney CC0; imported.js). Await film.preload() before setup, or preloadResources(['kenney-race-v1']). A live panel fetches the local asset file. The standalone player uses CAE_GLB for embedded models. See offline test below.
 
 ## Additional CC0 GLB vehicles
 `kenney-police-v1`, `kenney-truck-v1`, `kenney-race-future-v1`, `kenney-debris-tire-v1`. Source: https://kenney.nl/assets/car-kit. Preload before setup. Use literal IDs in episode source for offline packing.
+
+## Fuga al sale • fuga.js
+- Characters: `gino-turbo-v1` (option `cop`, tick controls fear, look, turn, blink, boost, talk), `salt-shaker-v1` (jump and salt crystals).
+- Environment: `neon-viaduct-v1` (motion along +Z, tick accepts time, distance, carX, carZ, flash).
+- Offline packed rendering of `kenney-police-v1` tested with this episode. No rigged import tested.
