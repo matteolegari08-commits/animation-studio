@@ -1,0 +1,74 @@
+{
+  "duration": 40,
+  "voices": {
+    "Liam": "TX3LPaxmHKxFdv7VOQHJ"
+  },
+  "dialogue": [
+    {
+      "start": 0,
+      "end": 3.8,
+      "text": "In this town, your shadow has a life of its own.",
+      "actor": "Liam"
+    },
+    {
+      "start": 5.82,
+      "end": 7.36,
+      "text": "Hey! We're late!",
+      "actor": "Liam"
+    },
+    {
+      "start": 7.81,
+      "end": 9.42,
+      "text": "You can't just quit.",
+      "actor": "Liam"
+    },
+    {
+      "start": 10.84,
+      "end": 11.98,
+      "text": "Come on!",
+      "actor": "Liam"
+    },
+    {
+      "start": 13.55,
+      "end": 15.03,
+      "text": "What do you mean, no?",
+      "actor": "Liam"
+    },
+    {
+      "start": 18.83,
+      "end": 20.56,
+      "text": "Why are you standing up?",
+      "actor": "Liam"
+    },
+    {
+      "start": 23.96,
+      "end": 26.35,
+      "text": "I take it back! You can quit!",
+      "actor": "Liam"
+    },
+    {
+      "start": 29.16,
+      "end": 31.81,
+      "text": "Every light. Every single light.",
+      "actor": "Liam"
+    },
+    {
+      "start": 32.44,
+      "end": 33.91,
+      "text": "You forgot one.",
+      "actor": "Liam"
+    },
+    {
+      "start": 36.31,
+      "end": 37.83,
+      "text": "Hey! We're late!",
+      "actor": "Liam"
+    },
+    {
+      "start": 38.81,
+      "end": 40,
+      "text": "Let me out!",
+      "actor": "Liam"
+    }
+  ]
+}
