@@ -1,0 +1,12 @@
+# Compact resource index — V20
+Read only the relevant group and its factory documentation. IDs are stable.
+- Characters: stickman, duck (cast.js), probe-pip-v1, angler-v1 (abyss.js; SOS.md).
+- Food/interior: donut, saucer, cup, cafe (bakery.js).
+- Underwater: lure-v1, reef-v1 (abyss.js; SOS.md).
+- Effects: parasol, splash (effects.js).
+- Terrain: terrain-{plain,hills,dunes,mountains,snow,island}.
+- Nature: object-{tree,pine,palm,cactus,rock,bush,grass}; scatter- uses the same suffixes.
+- Architecture: arch-{house,room,building,wall,floor,road}.
+- Materials: material-{wood,stone,sand,snow,concrete,metal,glass,fabric,grass,brick,plaster,asphalt}.
+- Custom: custom-pedestal-v1.
+Base factory options: library.js and relevant sets module. New resources: update this index and resource-extensions.js together. Never read every episode or packed HTML merely to discover assets.
