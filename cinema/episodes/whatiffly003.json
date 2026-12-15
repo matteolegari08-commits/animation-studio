@@ -1,0 +1,4 @@
+{"approved":true,"id":"whatiffly003","title":"Everyone Has a Death Timer","production":"40 s · 1080 × 1920 · 30 fps","stats":"29 inquadrature · Whatiffly EP003","modules":["umbra","dusk","hourglass"],"assets":[
+{"id":"death-timer-v1","module":"hourglass","factory":"clock","label":"Death Timer","category":"Oggetti","notes":"Local +Z. tick(seconds,{value,color}) accepts years or a formatted countdown."},
+{"id":"dusk-junction-v1","module":"dusk","factory":"junction","label":"Incrocio al tramonto con vicolo","category":"Ambientazioni","notes":"Crossing at origin. Alley on x=8 from z=5.3 to 13."},
+{"id":"metro-taxi-v1","module":"dusk","factory":"cab","label":"Taxi urbano","category":"Oggetti","notes":"4.52 units long. Forward +X."}]}

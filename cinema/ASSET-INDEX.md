@@ -28,3 +28,9 @@ Base factory options: library.js and relevant sets module. New resources: update
 
 ### Whatiffly character variants
 Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColor (CSS hex colors), scale (0.5–2). Existing defaults preserved. Seated rig; no standing/walking support yet. Reuse these factories rather than duplicating geometry.
+
+- death-timer-v1 (hourglass.js): Death Timer. Local +Z. tick(seconds,{value,color}) accepts years or a formatted countdown.
+
+- dusk-junction-v1 (dusk.js): Incrocio al tramonto con vicolo. Crossing at origin. Alley on x=8 from z=5.3 to 13.
+
+- metro-taxi-v1 (dusk.js): Taxi urbano. 4.52 units long. Forward +X.
