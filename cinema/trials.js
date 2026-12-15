@@ -113,7 +113,7 @@ export function coupe(parent){
   }
   return {root,tick(t,{z=0}={}){root.position.z=z;for(const wheel of wheels)wheel.rotation.x=z/.322}};
 }
-function road(scene,p){
+export function road(scene,p,direct){
   backdrop(scene,0x456087,.055);
   skyline(scene,true);
   box(scene,matte(0x30374a,{roughness:.39}),0,-.08,0,19,.16,40);
@@ -131,6 +131,7 @@ function road(scene,p){
   }
   const man=actor(scene,{style:'cinema',color:0xce6d26}),car=coupe(scene);
   car.root.position.x=-.707;
+  if(direct)return direct(man,car);
   return (t,{keys,ramp,hold})=>{
     const time=Math.min(t,1.95),walk=stride(time,.431,.55,p);
     const jump=phase(t,2.04,3.14),land=ramp(2.69,3.24),recover=ramp(3.47,4.99);
@@ -232,7 +233,7 @@ function hall(scene,p){
     return {vig:.54,bloom:.39,exposure:1.26};
   };
 }
-function roof(scene,p){
+export function roof(scene,p,direct){
   backdrop(scene,0xf39275,.052);
   skyline(scene,false);
   ball(scene,lit(0xffc364,3),.4,4,-10,2.1);
@@ -250,6 +251,7 @@ function roof(scene,p){
     for(let j=0;j<5;j++)box(scene,0x261e36,2.6*s,.18+j*.096,-2.186,1,.045,.02);
   }
   const a=actor(scene,{style:'stick',color:0xbe203b}),b=actor(scene,{style:'stick',color:0x123859});
+  if(direct)return direct(a,b);
   a.root.rotation.y=1.571;b.root.rotation.y=-1.571;
   return (t,{keys,ramp,hold})=>{
     const step=ramp(.23,1.02),strike=hold(.79,1.22,1.35,1.99);
