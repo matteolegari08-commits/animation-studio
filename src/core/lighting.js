@@ -8,7 +8,8 @@ export const lightingPresets={
 };
 export function applyLighting(scene,rig,name,options={}){
  const p={...(lightingPresets[name]??lightingPresets.studio),...options};
- scene.background=new T.Color(p.sky);rig.hemi.color.set(p.ambient);rig.hemi.groundColor.set(p.ground);rig.hemi.intensity=p.fill;
+ scene.background=new T.Color(p.sky);
+ rig.key.shadow.camera.left=-12;rig.key.shadow.camera.right=12;rig.key.shadow.camera.top=12;rig.key.shadow.camera.bottom=-12;rig.key.shadow.camera.far=45;rig.key.shadow.camera.updateProjectionMatrix();rig.key.shadow.radius=3;rig.key.shadow.normalBias=.025;rig.key.shadow.bias=-.00015;rig.hemi.color.set(p.ambient);rig.hemi.groundColor.set(p.ground);rig.hemi.intensity=p.fill;
  rig.key.color.set(p.key);rig.key.intensity=p.power;rig.key.position.set(...p.position);
  rig.rim.color.set(p.rim);rig.rim.intensity=p.rimPower;
  scene.fog=p.fog>0?new T.FogExp2(p.fogColor??p.sky,p.fog):null;
