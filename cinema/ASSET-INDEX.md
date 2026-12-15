@@ -12,3 +12,6 @@ Read only the relevant group and its factory documentation. IDs are stable.
 Base factory options: library.js and relevant sets module. New resources: update this index and resource-extensions.js together. Never read every episode or packed HTML merely to discover assets.
 
 - Imported vehicles: kenney-race-v1 (Kenney CC0; imported.js). Await film.preload() before setup, or preloadResources(['kenney-race-v1']). Browser loader currently needs internet; offline rendering and rigged models not yet verified.
+
+## Additional CC0 GLB vehicles
+`kenney-police-v1`, `kenney-truck-v1`, `kenney-race-future-v1`, `kenney-debris-tire-v1`. Source: https://kenney.nl/assets/car-kit. Preload before setup. Use literal IDs in episode source for offline packing.
