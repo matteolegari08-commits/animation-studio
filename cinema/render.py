@@ -38,8 +38,8 @@ def run(
     if not 180 <= width <= 2160 or start < 0 or (end is not None and end <= start):
         raise ValueError("Invalid size or range")
     html = pack(False, episode, library)
-    folder = C / "proof" if stills or preflight else cache(width, html, gpu)
-    folder.mkdir(exist_ok=True)
+    folder = C / "proof" / episode / f"{width}-{'gpu' if gpu else 'cpu'}" if stills or preflight else cache(width, html, gpu)
+    folder.mkdir(exist_ok=True, parents=True)
     file = folder / "scene.html"
     file.write_text(html, encoding="utf-8")
     begin = time.monotonic()
@@ -93,22 +93,30 @@ def run(
         if preflight:
             stills = sorted(set([0, seconds*.2, seconds*.5, seconds*.8, (count-1)/30]))
         if stills:
+            samples = []
             for t in stills:
+                sample_start = time.monotonic()
                 (folder / f"{t:g}.png").write_bytes(frame(t, True))
+                samples.append({"time": t, "seconds": time.monotonic()-sample_start})
                 print(t, round(time.monotonic() - begin, 2), flush=True)
             if frame(stills[0], True) != (folder / f"{stills[0]:g}.png").read_bytes():
                 raise RuntimeError("Non-deterministic seek")
+            (folder / "samples.json").write_text(json.dumps(samples, indent=2))
             print("Seek OK")
         else:
             print(folder, count, flush=True)
+            reused = generated = 0
             for i in range(start, min(count, count if end is None else end)):
                 f = folder / f"{i:04d}.jpg"
                 if check_frame(f, width):
+                    reused += 1
                     continue
                 f.with_suffix(".tmp").write_bytes(frame(i / 30))
                 f.with_suffix(".tmp").replace(f)
+                generated += 1
                 if i % 10 == 0 or i == count - 1:
                     print(i, round(time.monotonic() - begin, 2), flush=True)
+            (folder / "performance.json").write_text(json.dumps({"reused":reused,"generated":generated,"seconds":time.monotonic()-begin},indent=2))
         browser.close()
     print("Elapsed", round(time.monotonic() - begin, 3))
     return folder, count
