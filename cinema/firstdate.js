@@ -8,8 +8,8 @@ function arc(p,m,points,r){
  return mesh(p,new T.TubeGeometry(new T.CatmullRomCurve3(points.map(a=>V(...a))),16,r,9),m)
 }
 // Canvas mapped on the cheek surface. The nose, lashes, eyes and brows are separate meshes.
-function complexion(girl,chef){
- const tone=girl?'#bc6040':'#f1996c', canvas=tex(1024,512,()=>{}), c=canvas.image.getContext('2d');
+function complexion(girl,chef,skinTone){
+ const tone=skinTone??(girl?'#bc6040':'#f1996c'), canvas=tex(1024,512,()=>{}), c=canvas.image.getContext('2d');
  function draw(smile,open,round){
   c.fillStyle=tone;c.fillRect(0,0,1024,512);
   c.save();c.translate(256,256);c.scale(163,163);
@@ -35,10 +35,10 @@ function complexion(girl,chef){
 }
 export const jake=(p,o)=>diner(p,false,o);
 export const mia=(p,o)=>diner(p,true,o);
-function diner(p,girl,{chef=false}={}){
+function diner(p,girl,{chef=false,skinTone,hairColor,shirtColor,pantsColor,eyeColor,scale=1}={}){
  const root=group(p),hips=group(root),chest=group(hips),head=group(chest,0,1.14,0);
- const face=complexion(girl,chef), skin=matte(face.tone), hair=matte(girl?0x321427:0x432028,{roughness:.46}),
- cloth=fabric(girl?'#f89918':chef?'#ec5143':'#057d82'),pants=matte(girl?0x842544:0x192743);
+ const face=complexion(girl,chef,skinTone), skin=matte(face.tone), hair=matte(hairColor??(girl?0x321427:0x432028),{roughness:.46}),
+ cloth=fabric(shirtColor??(girl?'#f89918':chef?'#ec5143':'#057d82')),pants=matte(pantsColor??(girl?0x842544:0x192743));
  const dark=matte(girl?0x51182d:0x32151b),shoe=matte(0x361b29,{roughness:.28});
  ball(head,face.mat,0,0,0,.423,.465,.408,64);
  ball(head,girl?0xc55942:0xf18a64,0,-.068,.402,.067,.053,.063);
@@ -53,7 +53,7 @@ function diner(p,girl,{chef=false}={}){
   if(girl)arc(socket,ink,[[.06*s,.122,0],[.119*s,.085,.012],[.153*s,.103,0]],.012);
   const pupil=group(socket);
   ball(pupil,ink,0,0,0,.076,.094,.035);
-  ball(pupil,girl?0x9a4716:0x147e82,0,-.004,.01,.068,.084,.032);
+  ball(pupil,eyeColor??(girl?0x9a4716:0x147e82),0,-.004,.01,.068,.084,.032);
   ball(pupil,ink,0,.006,.02,.055,.073,.03);
   ball(pupil,lit(0xffffff,1.6),-.024,.042,.049,.022);
   ball(pupil,lit(0xffffff),.027,-.023,.049,.009);
@@ -140,7 +140,7 @@ function diner(p,girl,{chef=false}={}){
   }
   for(const {leg,s} of legs)leg.rotation.set(-kick*(.99+.14*s),s*(.12+kick*.39),0)
  }
- tick(0);return {root,head,tick}
+ root.scale.setScalar(Number.isFinite(scale)?Math.max(.5,Math.min(2,scale)):1);tick(0);return {root,head,tick}
 }
 
 export function chair(parent,{fragile=false}={}){
