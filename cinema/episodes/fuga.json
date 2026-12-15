@@ -1,0 +1,12 @@
+{
+  "duration": 25,
+  "dialogue": [
+    {
+      "start": 0,
+      "end": 25,
+      "text": "A duecento all’ora, la polizia inseguiva... una lumaca! Gino spalancò il gas. Il turbo diventò rovente. Ma la sirena era sempre più vicina. Poi, la volante lo superò. E dal finestrino qualcuno urlò: «Gino, corri!» [whispering] Non inseguivano lui. [dramatic] Scappavano anche loro... dal sale!",
+      "model_id": "eleven_v4",
+      "voice_id": "EUB39iBkSWvtMTIGWmNE"
+    }
+  ]
+}
