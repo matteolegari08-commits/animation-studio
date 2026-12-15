@@ -41,6 +41,17 @@ const lines=[
  [14.03,14.95,"And I drive"],[14.95,15.94,"a Lamborghini."],
  [18.78,19.65,"Don't worry."],[19.75,20.98,"I never lie."]
 ];
+// Contact pass for the full-body shots. Solve the rear edge of the sole
+// against the floor, then let the larger animated forward kick take over.
+// The less extended leg rotates by 0.85 times the kick parameter.
+function footContact(t, dropY, kick) {
+ const visible=(t>=1.43&&t<2.14)||(t>=8.65&&t<9.67)||(t>=11.95&&t<13.13)||
+    (t>=15.95&&t<16.85)||(t>=21.03&&t<22.32)||(t>=24.28&&t<24.84);
+ if(!visible)return kick;
+ const heel=.303,shin=.700,hip=.715-dropY;
+ const angle=Math.acos(hip/Math.hypot(shin,heel))-Math.atan2(heel,shin);
+ return Math.max(kick,angle/.85);
+}
 let camera,people;
 function setup({scene,hemi,rim,key,fill}){
  scene.background=new T.Color(0x424784);scene.fog=new T.FogExp2(0x783259,.062);
@@ -66,7 +77,7 @@ function setup({scene,hemi,rim,key,fill}){
   }
   if(intro.visible){
    let u=R(1.43,1.65),age=t-1.83,f=R(1.83,2.14),y=stool.tick(t,{strain:u,broken:f,age});
-   guy.tick(t,{dropY:y,open:t<1.38?.52+.27*Math.sin(t*23):.83,smile:1-u,round:u,raise:u,flail:.86*u,kick:f,lean:-.21*u,blink:blink(1.37,2.1),tilt:.14-.29*u,gesture:.85})
+   guy.tick(t,{dropY:y,open:t<1.38?.52+.27*Math.sin(t*23):.83,smile:1-u,round:u,raise:u,flail:.86*u,kick:footContact(t,y,f),lean:-.21*u,blink:blink(1.37,2.1),tilt:.14-.29*u,gesture:.85})
   }else{
    const first=R(8.65,8.85),second=R(11.95,12.35),last=R(15.95,16.21),fall=R(16.38,16.85),crash=P(16.79,.335);
    const her=R(21.03,21.46),snap=R(24.44,24.84);
@@ -81,7 +92,7 @@ function setup({scene,hemi,rim,key,fill}){
     blink:blink(3.47,4.65,5.2,6.74,7.24,8.81,9.84,11.99,13.68,16.71,17.17,18.27,19.63,22.48),
     raise:.27+.76*h+.62*proud+.57*her,doubt:.59*proud+.77*her,smile:.5+.5*proud-1.15*h-1.22*embarrassed-.69*her,
     sweat:H(4.26,5.28,5.29,5.46)+H(9.75,10.63,10.68,10.99)+H(17.41,18.57,18.72,19.13),
-    gesture:.83*H(4.46,4.86,5.26,5.67)+.81*proud,flail:H(16.04,16.42,16.95,17.53),kick:fall+.22*crash,
+    gesture:.83*H(4.46,4.86,5.26,5.67)+.81*proud,flail:H(16.04,16.42,16.95,17.53),kick:footContact(t,dy,fall+.22*crash),
     open:.08+.52*h+.73*H(16.1,16.31,16.95,17.54),round:h,...say(6,10)});
    const curious=H(5.8,6.16,7.17,7.44),wary=H(9.18,10,15.8,16.26),shock=H(16.09,16.51,17.69,18.64),nice=H(18.45,18.96,21,21.32),fake=H(22.9,23.54,24.42,24.55);
    girl.tick(t,{dropY:ey,yaw:.41+.13*curious+.315*her-.16*fake,
@@ -90,7 +101,7 @@ function setup({scene,hemi,rim,key,fill}){
     blink:blink(3.18,4,5.97,7.19,9.11,12.32,13.64,15.86,17.41,18.75,20.13,21.21,23.48,23.68,24.57),
     raise:.32+.43*curious+.87*shock+.54*her,doubt:.88*wary+.51*curious-.65*fake,smile:.59-.98*wary-.83*shock+.35*nice-.84*her+1.25*fake-.73*snap,
     open:.045+.7*shock+.28*fake+.73*snap,round:shock+snap,gesture:.64*curious+.85*nice,
-    sweat:H(23.14,24.19,24.5,24.88),flail:.75*shock+R(24.44,24.64),kick:snap,...say(5,5),...say(11,12)});
+    sweat:H(23.14,24.19,24.5,24.88),flail:.75*shock+R(24.44,24.64),kick:footContact(t,ey,snap),...say(5,5),...say(11,12)});
    food.tick(t,{shake:P(8.74,.51)*.25+P(12.18,.82)+P(16.7,.76)+snap,jump:t-16.77})
   }
   return {heat:.53,sat:1.04,bloom:.23,exposure:.785,vig:.5}
