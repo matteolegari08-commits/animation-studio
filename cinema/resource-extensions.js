@@ -1,7 +1,12 @@
 // Permanent extension registry. Add imports and stable IDs here, without editing base factories.
 import * as T from 'three';
 import {makeMaterial} from 'core/materials';
+import {probe,angler,beacon,reef} from 'cinema/abyss';
 export const extensions={
+ 'probe-pip-v1':{label:'Pip • drone abissale',category:'Personaggi',create:probe},
+ 'angler-v1':{label:'Rana pescatrice',category:'Personaggi',create:angler},
+ 'lure-v1':{label:'Esca bioluminescente',category:'Oggetti',create:beacon},
+ 'reef-v1':{label:'Scogliera abissale',category:'Ambientazioni',create:reef},
  'custom-pedestal-v1':{label:'Piedistallo modulare',category:'Risorse personalizzate',create(p,o){
  const root=new T.Group();p.add(root);
  const m=makeMaterial(o.material??'stone',{maps:{},color:o.color??'#b4a18c'});
