@@ -1,0 +1,40 @@
+name: Security review
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Review changed files without executing project code
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, re, pathlib, sys
+          base = os.environ.get("BASE","")
+          if not re.fullmatch(r"[0-9a-f]{40}",base) or base == "0"*40:
+              sys.exit("Cannot establish review baseline")
+          paths = subprocess.check_output(["git","diff","--name-only","--diff-filter=ACMR","-z",base,"HEAD"]).decode().split("\0")
+          blocked = []
+          for name in filter(None,paths):
+              p = pathlib.Path(name)
+              if p.name.startswith(".env") and p.name != ".env.example":
+                  blocked.append(name+": environment file")
+              if re.fullmatch(r"(requirements.*\.txt|package(-lock)?\.json|pyproject\.toml|poetry\.lock|uv\.lock|Pipfile(\.lock)?|yarn\.lock|pnpm-lock\.yaml)",p.name):
+                  blocked.append(name+": dependency change requires separate owner review")
+              if p.is_file() and not p.is_symlink() and p.stat().st_size < 2000000:
+                  s=p.read_bytes()
+                  if re.search(rb"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|sk_[a-f0-9]{48}",s):
+                      blocked.append(name+": possible credential")
+          for item in blocked: print(item)
+          if blocked: sys.exit(1)
+          print("Basic review passed; not a full security audit")
+          PY
