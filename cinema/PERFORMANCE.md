@@ -1,0 +1,3 @@
+# V19 performance protocol
+Run python benchmark.py sos --duration 25 --width 1080 to compare 12 identical poses with CPU and GPU requested. Inspect actual renderer and proof images; GPU request does not guarantee hardware acceleration. Sample times include PNG readback and are not full JPEG render timings. Proofs are isolated by episode, width and mode. Full renders record generated/reused frame counts in performance.json.
+Keep original rendering settings by default. Batch repeated static geometry only when material, transforms, shadow flags and visibility are equivalent; never batch animated or transparent meshes blindly. Compare proof images before accepting changes. One render process on low RAM. No speedup is claimed until measured.
