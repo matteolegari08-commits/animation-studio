@@ -49,6 +49,8 @@ def pack(audio=False, episode="ciambella", library=None):
     add("episode", C / "episodes" / (episode + ".js"))
     if library:
         imports["studio/characters"] = cast_module(library)
+    episode_source = (C / "episodes" / (episode + ".js")).read_text(encoding="utf-8")
+    embedded = {p.name.removesuffix(".glb.b64"): p.read_text().strip() for p in (C / "imported-assets").glob("*.glb.b64") if p.name.removesuffix(".glb.b64") in episode_source}
     font = (C / "lilita.woff2.b64").read_text().strip()
     player = ""
     if audio:
@@ -63,7 +65,7 @@ def pack(audio=False, episode="ciambella", library=None):
     return f"""<!doctype html><html lang="it"><meta charset="utf-8"><title>Animation Studio • Cinema</title>
 <style>@font-face{{font-family:Lilita;src:url(data:font/woff2;base64,{font})}}body{{margin:0;display:grid;place-items:center;height:100dvh;background:#160e1b}}canvas{{height:100dvh;max-width:100vw;object-fit:contain;cursor:pointer}}</style>
 <body><canvas title="Play / pausa"></canvas>{player}
-<script type="importmap">{json.dumps({'imports':imports})}</script><script type="module">import 'cinema/main'</script>
+<script>globalThis.CAE_GLB={json.dumps(embedded)}</script><script type="importmap">{json.dumps({'imports':imports})}</script><script type="module">import 'cinema/main'</script>
 <!--{licenses}--></body></html>"""
 
 
