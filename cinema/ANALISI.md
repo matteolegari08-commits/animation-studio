@@ -2,6 +2,46 @@
 
 **Base verificata** · [e5716e9](https://github.com/matteolegari08-commits/animation-studio/tree/e5716e908cead1b1bb3c13f33bbd5cf124c6cfae) · 21 file versionati, compresi viewer, sorgenti, dipendenze, workflow e script di acquisizione. Il confronto usa l'MP4 allegato di 25,2 secondi, l'episodio e i moduli dell'archivio originale.
 
+## Misure del 15 dicembre 2026
+
+**Il tempo medio per campione è sceso del 14,45% in questa prova.** Sono state renderizzate direttamente le due scene 3D agli stessi 12 istanti, senza usare gli MP4. I soggetti, il set e la complessità delle inquadrature cambiano. La riduzione vale per i due film in prova. Per attribuirla al renderer servirebbe la stessa scena con le due implementazioni.
+
+| Misura | La guerra del termostato | L’ultima ciambella |
+| --- | ---: | ---: |
+| Durata | 25,2 s | 25,0 s |
+| Inquadrature | 15 | 15 |
+| Media di 12 frame con lettura JPEG | 1,460 s | 1,249 s |
+| Mediana | 1,464 s | 1,264 s |
+
+Hardware del test dichiarato dal sistema AMD EPYC 9V74, 9 processori logici disponibili. Chromium 143.0.7499.0, SwiftShader e buffer HDR. FFmpeg 7.1.6. I due tempi qui sotto provengono dal lavoro completo, separato dal confronto sui campioni.
+
+- Generazione ex novo dei 750 JPEG con avvio e chiusura del browser in **877,487 s**. Occupazione temporanea circa 422 MiB. Durante il render si sono sovrapposti lavoro sul codice e test.
+- Codifica e validazione del master in **27,79 s**. Il file pesa 38.622.330 byte. H.264 BT.709, 1080 × 1920, 30 fps costanti, AAC stereo a 48 kHz. Livello integrato del file finale −15,4 LUFS, picco reale −1,3 dBFS.
+- Dal primo rilevamento dell'ambiente al master validato sono trascorsi circa **24 min 46 s**. La misura esclude il confronto campionato e la consegna successivi. I 28 minuti del precedente lavoro sono una stima riferita dall'autore, senza strumentazione comune.
+- Decodificati 750 frame. Nessuna coppia consecutiva con uguale luminanza ridotta a 108 × 192, nessuna media sotto 3/255. Lo scarto fra WAV e AAC è di 0 campioni nei sette segmenti controllati. Questo verifica la sincronizzazione del contenitore, non la fonetica.
+- Il render completo ha usato il ciclo idle di 3 s. Nei sorgenti finali lo stesso periodo viene letto dalla durata della clip per permettere anche cicli di lunghezza diversa. Verificata l'identità binaria dei primi due JPEG 1080p dopo questa generalizzazione.
+- SHA-256 del master consegnato `1890c9030f08234047908d4e61951979cf4e01b9db5d009863e597a8f47cd778`.
+
+<details>
+<summary>Tempi per singolo campione, in secondi</summary>
+
+| Istante | Termostato | Ciambella |
+| ---: | ---: | ---: |
+| 1.0333 | 1.53539 | 1.27475 |
+| 3.1333 | 1.46743 | 1.34508 |
+| 5.2000 | 1.81947 | 1.32008 |
+| 7.3000 | 1.61599 | 1.23447 |
+| 9.3667 | 1.60340 | 1.37391 |
+| 11.4667 | 1.47281 | 1.34748 |
+| 13.5333 | 1.40087 | 1.25288 |
+| 15.6333 | 1.46016 | 1.09092 |
+| 17.7000 | 1.14585 | 1.00824 |
+| 19.8000 | 1.32401 | 1.21683 |
+| 21.8667 | 1.32568 | 1.22405 |
+| 23.9667 | 1.34570 | 1.29615 |
+
+</details>
+
 ## La differenza decisiva
 
 Three.js e `core/kit.js` sono identici nei due progetti. Il riferimento usa un set costruito apposta, 15 inquadrature, due interpretazioni coordinate e una catena di rendering separata dall'anteprima. Nello Studio il pannello principale lega composizione, input, orologi, registrazione e gestione degli oggetti a un'unica pagina. La leva più utile è portare la regia per episodio sopra il rig più evoluto di Production 13.
