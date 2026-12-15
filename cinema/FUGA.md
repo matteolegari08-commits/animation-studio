@@ -2,6 +2,8 @@
 
 Cortometraggio originale di 25 secondi con Gino, due turbine e una volante della polizia. Il film usa il palco, la regia, la lente, il sistema dei sottotitoli, il caricatore GLB e la pipeline di Animation Studio V20. Il tempo è assoluto e il montaggio comprende 16 inquadrature.
 
+[Benchmark di produzione](FUGA-BENCHMARK.md) · [Sottotitoli italiani](episodes/fuga.srt)
+
 ## Riproduzione
 
 Apri il file consegnato `Fuga-al-sale.html` in Chrome o Edge con WebGL 2 attivo. Clic o barra spaziatrice per avviare e mettere in pausa. L'audio determina il tempo e il film riparte alla fine. L'anteprima predefinita è larga 360 px per facilitare la visione su portatili. Si può aggiungere `?w=1080&t=3.3` all'indirizzo per vedere una posa a risoluzione piena. Su hardware lento il player può saltare fotogrammi. Il master MP4 è a 30 fps costanti.
@@ -19,7 +21,7 @@ python produce.py fuga --width 1080
 python verify_fuga.py outputs/fuga/preview.html
 ```
 
-L'audio a pagamento rimane privato e si recupera dall'HTML consegnato. Per rifare il mix partendo dalla seconda lettura originale di Nenneri (21,28 s), sostituisci il comando di estrazione con `python fuga_score.py "/percorso/take2.mp3"`. Il testo e la voce sono in `episodes/fuga.json`. La traccia musicale e gli effetti sono sintetizzati in Python con seme fisso. I tag di recitazione restano esclusi dai sottotitoli. Le battute usano le pause e gli intervalli della seconda lettura. Una nuova registrazione richiede di riallineare i tagli nel mixer e le didascalie in `episodes/fuga.js`.
+L'audio a pagamento rimane privato e si recupera dall'HTML consegnato. Per rifare il mix partendo dalla seconda lettura originale di Nenneri (21,28 s), sostituisci il comando di estrazione con `python fuga_score.py "/percorso/Nenneri-Fuga.mp3"`. Il testo e la voce sono in `episodes/fuga.json`. La traccia musicale e gli effetti sono sintetizzati in Python con seme fisso. I tag di recitazione restano esclusi dai sottotitoli. Le battute usano le pause e gli intervalli della seconda lettura. Una nuova registrazione richiede di riallineare i tagli nel mixer e le didascalie in `episodes/fuga.js`.
 
 ## Risorse e verifiche
 
