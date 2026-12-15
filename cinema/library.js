@@ -9,9 +9,13 @@ import {createArchitecture} from 'sets/architecture';
 import {makeMaterial,materials} from 'core/materials';
 import {extensions} from 'cinema/resource-extensions';
 import {preloadCatalog,importedResource} from 'cinema/imported';
-export async function preloadResources(ids){await Promise.all([...new Set(ids)].filter(id=>id==='kenney-race-v1').map(preloadCatalog))}
+export async function preloadResources(ids){await Promise.all([...new Set(ids)].filter(id=>["kenney-race-v1","kenney-police-v1","kenney-truck-v1","kenney-race-future-v1","kenney-debris-tire-v1"].includes(id)).map(preloadCatalog))}
 const base = {
- 'kenney-race-v1':{label:'Auto da corsa Kenney',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-race-v1',{clip:o.clip})},
+ 'kenney-race-v1':{label:'Auto da corsa',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-race-v1',{clip:o.clip})},
+ 'kenney-police-v1':{label:'Polizia',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-police-v1',{clip:o.clip})},
+ 'kenney-truck-v1':{label:'Camion',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-truck-v1',{clip:o.clip})},
+ 'kenney-race-future-v1':{label:'Auto futuristica',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-race-future-v1',{clip:o.clip})},
+ 'kenney-debris-tire-v1':{label:'Pneumatico',category:'Veicoli GLB',create:(p,o)=>importedResource(p,'kenney-debris-tire-v1',{clip:o.clip})},
  ...Object.fromEntries(objectTypes.map(id=>['scatter-'+id,{label:id+' (gruppo)',category:'Vegetazione e gruppi',create:(p,o)=>{const a=scatterObjects(id,{size:10,...o,count:Math.min(200,o.count??20),position:[0,0,0],rotation:0,scale:o.objectScale??1});p.add(a.root);return a}}])),
  ...Object.fromEntries(Object.keys(terrains).map(id=>['terrain-'+id,{label:id,category:'Terreni base',create:(p,o)=>{const a=createTerrain(id,{size:12,...o,materialOptions:{maps:{},...o.materialOptions}});p.add(a.root);return a}}])),
  ...Object.fromEntries(objectTypes.map(id=>['object-'+id,{label:id,category:'Natura base',create:(p,o)=>{const a=createObject(id,{...o,position:[0,0,0],rotation:0,scale:1});p.add(a);return {root:a}}}])),
