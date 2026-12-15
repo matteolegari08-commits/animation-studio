@@ -9,6 +9,43 @@ export const acting={
   anger:[.69,-.45,.09,.14,.02], joy:[.78,.09,.25,-.06,0],
   tension:[.86,-.2,.06,.08,.04]
 };
+// Fixed-length two-link chain. Flexion is measured from full extension.
+// A lateral component in the pole prevents flips near a straight limb.
+export function solveChain(a,b,pole,upper,lower,minFlex,maxFlex,minY=0,side=1){
+  const reach=angle=>Math.sqrt(upper**2+lower**2+2*upper*lower*Math.cos(angle));
+  const axis=b.clone().sub(a);
+  const distance=axis.length();
+  if(distance<1e-8)axis.set(0,-1,0);
+  else axis.multiplyScalar(1/distance);
+  const d=T.MathUtils.clamp(distance,reach(maxFlex),reach(minFlex));
+  b.copy(a).addScaledVector(axis,d);
+  pole.addScaledVector(axis,-pole.dot(axis));
+  if(pole.lengthSq()<1e-9){
+    pole.set(Math.abs(axis.x)<.8?1:0,Math.abs(axis.x)<.8?0:1,0);
+    pole.addScaledVector(axis,-pole.dot(axis));
+  }
+  const along=(upper**2-lower**2+d*d)/(2*d);
+  const center=a.clone().addScaledVector(axis,along);
+  const radius=Math.sqrt(Math.max(0,upper**2-along**2));
+  pole.normalize();
+  // Rotate around the endpoint axis on the solution circle when a knee
+  // would pass below the floor. Keep the bend on its anatomical side.
+  if(center.y+radius*pole.y<minY){
+    const up=V(0,1,0).addScaledVector(axis,-axis.y);
+    const vertical=up.length();
+    if(vertical>1e-6){
+      up.normalize();
+      const f=T.MathUtils.clamp((minY-center.y)/(radius*vertical),-1,1);
+      const lateral=axis.clone().cross(up);
+      const sign=Math.abs(lateral.x)>.4?Math.sign(lateral.x)*side:Math.sign(lateral.dot(pole))||1;
+      pole.copy(up).multiplyScalar(f).addScaledVector(lateral,sign*Math.sqrt(1-f*f));
+    }
+  }
+  return center.addScaledVector(pole,radius);
+}
+
+const rigs=new WeakMap();
+export const rigFor=root=>rigs.get(root);
 export function actor(parent,{style='cinema',color=0x345570,skin=0xc37d5a}={}){
   const p=styles[style], stick=style==='stick', toon=style==='cartoon', retro=style==='retro';
   const root=group(parent), body=group(root), head=group(body);
@@ -19,8 +56,8 @@ export function actor(parent,{style='cinema',color=0x345570,skin=0xc37d5a}={}){
   const oval=(a,m,x,y,z,b,c=b,d=b)=>ball(a,m,x,y,z,b,c,d,n);
   const trunk=cyl(body,coat,0,h*.5,0,stick?.061:w*.79,h,stick?.064:w*1.1,n);
   trunk.scale.z=stick?1:.66;
-  oval(body,pants,0,0,0,stick?.09:w*.84,.107,stick?.08:.123);
-  oval(body,coat,0,h-.039,0,stick?.16:w*1.18,.102,stick?.065:.148);
+  const pelvis=oval(body,pants,0,0,0,stick?.09:w*.84,.107,stick?.08:.123);
+  const shoulders=oval(body,coat,0,h-.039,0,stick?.16:w*1.18,.102,stick?.065:.148);
   cyl(body,stick?coat:flesh,0,h+.067,0,.07,.2);
   head.position.y=h+r*1.12+(toon?.023:.089);
   head.scale.setScalar(r);
@@ -70,12 +107,17 @@ export function actor(parent,{style='cinema',color=0x345570,skin=0xc37d5a}={}){
     limbs.push({s,leg,end,upper:bone(1,stick?1:1.16),lower:bone(stick?1:.74,1),joint:oval(root,fabric,0,0,0,radius*1.05)});
   }
   // Targets are actor-local. Solve each two-link chain from the transformed torso.
-  function tick(t,{hip=[0,p.hip,0],roll=0,lean=0,yaw=0,nod=0,mood='neutral',amount=1,feet,hands,blink=0}={}){
+  function tick(t,{hip=[0,p.hip,0],roll=0,lean=0,yaw=0,nod=0,mood='neutral',amount=1,feet,hands,blink=0,
+    fixed=false,pelvisYaw=0,twist=0,shoulderRoll=0,headRoll=0,footPitch=[0,0],armPoles}={}){
     const [open,tilt,gap,pitch,lift]=acting[mood].map((x,i)=>mix(acting.neutral[i],x,amount));
     body.position.set(...hip);
-    body.rotation.set(lean,0,roll);
+    body.rotation.set(lean,twist,roll,fixed?'ZXY':'XYZ');
+    pelvis.quaternion.copy(body.quaternion).invert().multiply(new T.Quaternion().setFromAxisAngle(V(0,1,0),pelvisYaw));
+    if(!fixed)pelvis.quaternion.identity();
+    shoulders.rotation.z=shoulderRoll;
+    shoulders.position.y=h-.039+(fixed?lift:0);
     body.updateMatrix();
-    head.rotation.set(pitch+nod,yaw,-roll*.32);
+    head.rotation.set(pitch+nod,yaw,-roll*.32+headRoll);
     for(const {eye,brow,s} of eyes){
       eye.scale.y=Math.max(.035,open*(1-blink));
       brow.position.y=(toon?.46:.27)+.24*(open-1);
@@ -84,8 +126,29 @@ export function actor(parent,{style='cinema',color=0x345570,skin=0xc37d5a}={}){
     mouth.scale.y=gap*(toon?.76:.59);
     mouth.scale.x=mood==="joy"?.34:.2;
     for(const {s,leg,end,upper,lower,joint} of limbs){
+      if(leg&&!stick)lower.scale.x=lower.scale.z=fixed?.8:1;
       const a=V(s*w*(leg?.51:1),leg?0:h+lift,0).applyMatrix4(body.matrix);
       const b=end.position.fromArray((leg?feet:hands)?.[s<0?0:1]??(leg?[s*.155,.068,0]:[s*(w+.07),p.hip-.019,.11]));
+      if(fixed){
+        const index=s<0?0:1;
+        if(leg){
+          a.set(s*w*.51,0,0).applyAxisAngle(V(0,1,0),pelvisYaw).add(body.position);
+          end.rotation.x=footPitch[index];
+        }else{
+          a.set(s*w,0,0).applyAxisAngle(V(0,0,1),shoulderRoll);
+          a.y+=h+lift;
+          a.applyMatrix4(body.matrix);
+        }
+        const axis=b.clone().sub(a);
+        const pole=leg?V(.07*s,axis.z,-axis.y):
+          V(...(armPoles?.[index]??[s*.76,-1,-.38]));
+        const mid=leg?solveChain(a,b,pole,p.hip*.5,p.hip*.48,.075,2.52,l*(stick?1.06:1.49),s):
+          solveChain(a,b,pole,h*.66,h*.62,.082,2.62,l*1.06,s);
+        joint.position.copy(mid);
+        link(upper,a,mid);
+        link(lower,mid,b);
+        continue;
+      }
       const dir=b.clone().sub(a),len=dir.length();
       dir.normalize();
       const pole=leg?V(s*.24,0,1):V(s*.54,-.74,-.69);
@@ -97,7 +160,9 @@ export function actor(parent,{style='cinema',color=0x345570,skin=0xc37d5a}={}){
     }
   }
   tick(0);
-  return {root,head,tick,limbs};
+  const rig={root,body,head,tick,limbs};
+  rigs.set(root,rig);
+  return rig;
 }
 
 // Alternating stance and swing. Each foot stays planted during its stance.
