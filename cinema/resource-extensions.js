@@ -1,0 +1,11 @@
+// Permanent extension registry. Add imports and stable IDs here, without editing base factories.
+import * as T from 'three';
+import {makeMaterial} from 'core/materials';
+export const extensions={
+ 'custom-pedestal-v1':{label:'Piedistallo modulare',category:'Risorse personalizzate',create(p,o){
+ const root=new T.Group();p.add(root);
+ const m=makeMaterial(o.material??'stone',{maps:{},color:o.color??'#b4a18c'});
+ for(const [r,h,y] of [[.55,.12,.06],[.4,.65,.445],[.5,.1,.82]]){const mesh=new T.Mesh(new T.CylinderGeometry(r,r,h,48),m);mesh.position.y=y;mesh.castShadow=mesh.receiveShadow=true;root.add(mesh)}
+ return {root};
+ }}
+};
