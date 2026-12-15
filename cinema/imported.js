@@ -1,12 +1,12 @@
 import * as T from 'three';
 const loaded=new Map();
-export async function preloadCatalog(id){if(id!=='kenney-race-v1')throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const r=await fetch('./imported-assets/'+id+'.glb.b64');if(!r.ok)throw Error('Missing model');return preloadGLB(id,Uint8Array.from(atob((await r.text()).trim()),c=>c.charCodeAt(0)).buffer)}
+export async function preloadCatalog(id){if(id!=='kenney-race-v1')throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const encoded=globalThis.CAE_GLB?.[id]??await fetch('./imported-assets/'+id+'.glb.b64').then(r=>{if(!r.ok)throw Error('Missing model');return r.text()});return preloadGLB(id,Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0)).buffer)}
 let cloneRig;
 export async function preloadGLB(id,source){
  if(loaded.has(id))return loaded.get(id);
  const task=(async()=>{
-  const {GLTFLoader}=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/loaders/GLTFLoader.js');
-  const {clone}=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/utils/SkeletonUtils.js');cloneRig=clone;
+  const {GLTFLoader}=await import('cinema/GLTFLoader');
+  const {clone}=await import('cinema/SkeletonUtils');cloneRig=clone;
   const bytes=source instanceof ArrayBuffer?source:await fetch(source).then(r=>{if(!r.ok)throw Error('GLB download failed: '+id);return r.arrayBuffer()});
   return new GLTFLoader().parseAsync(bytes,'');
  })();
