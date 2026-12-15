@@ -4,3 +4,8 @@ preview.html
 *.wav
 *.mp4
 proof/
+*.json
+*.html
+*.srt
+.venv/
+outputs/

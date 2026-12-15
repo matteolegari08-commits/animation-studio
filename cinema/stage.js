@@ -1,7 +1,7 @@
 import * as T from 'three';
 import { V, put, mix, ease } from 'core/kit';
 import { stickman } from 'actors/stickman';
-import { dynamicPose } from 'actors/animations';
+import { dynamicPose, clips } from 'actors/animations';
 import { lens, director } from 'cinema/lens';
 import { captions } from 'cinema/captions';
 
@@ -22,12 +22,12 @@ export function beat(t) {
   };
   return { ramp, hold, pulse, step, keys };
 }
-export function player(parent, style, seed = 0) {
+export function player(parent, style = {}, seed = 0) {
   const rig = stickman(parent, style);
   return {
     ...rig,
     act(t, overrides, clip = 'idle') {
-      const pose = dynamicPose(clip, t % 3, style, { clock: t, natural: 0.32, seed, override: overrides });
+      const pose = dynamicPose(clip, t % (clips[clip]?.duration ?? 3), style, { clock: t, natural: 0.32, seed, override: overrides });
       rig.pose(t, pose);
     },
   };
