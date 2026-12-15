@@ -1,0 +1,9 @@
+<!doctype html><html lang="it"><meta charset="utf-8"><title>GLB Asset Preview</title><style>body{background:#171923;color:white;font:16px system-ui;padding:20px}canvas{width:min(360px,90vw);display:block}a{color:#acd8ff}</style><script type="importmap">{"imports":{"three":"../vendor/three.module.min.js"}}</script><a href="./library.html">Universal Library</a><h1>Anteprima GLB</h1><input type="file" id="file" accept=".glb"><p id="status">Scegli un modello locale.</p><canvas></canvas><script type="module">
+import * as T from 'three';
+import {preloadGLB,importedResource} from './imported.js';
+const renderer=new T.WebGLRenderer({canvas:document.querySelector('canvas'),antialias:true});renderer.setSize(360,480,false);
+const scene=new T.Scene();scene.background=new T.Color(0x263344);scene.add(new T.HemisphereLight(0xffffff,0x777777,2));const light=new T.DirectionalLight(0xffffff,3);light.position.set(3,5,4);scene.add(light);
+const camera=new T.PerspectiveCamera(40,.75,.01,100);let asset,serial=0;const status=document.querySelector('#status'),input=document.querySelector('#file');
+input.onchange=async()=>{const f=input.files[0];if(!f)return;input.disabled=true;try{if(f.size>20*1024*1024)throw Error('Massimo 20 MiB');const id='local-'+(++serial);await preloadGLB(id,await f.arrayBuffer());const next=importedResource(scene,id);asset?.dispose();asset=next;const b=new T.Box3().setFromObject(asset.root),c=b.getCenter(new T.Vector3()),d=Math.max(.1,b.getSize(new T.Vector3()).length());camera.position.copy(c).add(new T.Vector3(d,d*.6,d*1.6));camera.far=d*20+100;camera.updateProjectionMatrix();camera.lookAt(c);status.textContent=f.name+' — '+asset.animations.join(', ')}catch(e){status.textContent=e.message}finally{input.disabled=false}};
+renderer.setAnimationLoop(()=>{if(asset)asset.root.rotation.y+=.008;renderer.render(scene,camera)});
+</script></html>
