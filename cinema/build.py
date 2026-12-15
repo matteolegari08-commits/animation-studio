@@ -32,11 +32,15 @@ def pack(audio=False, episode="ciambella", library=None):
         source = p.read_text(encoding="utf-8")
         if key == "actors/stickman":
             source = re.sub(r"\./face\.js(\?v=\d+)?", "actors/face", source)
+        if key.startswith("sets/"):
+            source = re.sub(r"\.\./core/materials\.js(\?v=\d+)?", "core/materials", source)
+        if key == "core/materials":
+            source = re.sub(r"export const pbrLibrary=.*?;\n", "export const pbrLibrary={};\n", source)
         imports[key] = (
             "data:text/javascript;base64," + base64.b64encode(source.encode()).decode()
         )
 
-    for key in ["core/kit", "actors/face", "actors/stickman", "actors/animations"]:
+    for key in ["core/kit", "actors/face", "actors/stickman", "actors/animations", "core/materials", "sets/terrain", "sets/objects", "sets/architecture"]:
         add(key, R / "src" / (key + ".js"))
     add("three", R / "vendor/three.module.min.js")
     add("rounded", R / "vendor/RoundedBoxGeometry.js")
