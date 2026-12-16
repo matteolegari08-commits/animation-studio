@@ -137,7 +137,7 @@ export function stickman(parent, style = {}) {
       ball(end, style.sole ?? 0xffe6bc, 0, -0.069, 0.046, 0.108, 0.032, 0.17);
       end.rotation.y = sign * 0.21;
     }
-    return (a, b, bend) => {
+    return (a, b, bend, pivot, foot) => {
       const axis = b.clone().sub(a).normalize(),
         pole = V(...bend);
       pole.addScaledVector(axis, -pole.dot(axis)).normalize();
@@ -146,6 +146,8 @@ export function stickman(parent, style = {}) {
       joint.position
         .lerpVectors(a, b, 0.5)
         .addScaledVector(pole, Math.sqrt(Math.max(0.0005, L * L - half * half)));
+      if (pivot) joint.position.copy(pivot);
+      if (!arm) end.rotation.set(foot?.pitch ?? 0, foot?.yaw ?? sign*.21, 0, foot ? 'YXZ' : 'XYZ');
       link(upper, a, joint.position);
       link(lower, joint.position, b);
       if(sleeve)link(sleeve,a,top==='shirt'?a.clone().lerp(joint.position,.58):joint.position);
@@ -174,19 +176,46 @@ export function stickman(parent, style = {}) {
       voice = 0,
     } = state;
     root.position.set(x, y, z);
-    const hip = V(sway * 0.28, 0.89 + bob * 0.6, 0),
-      shoulder = V(sway, 1.338 + bob, 0);
+    // Optional rig-local joints. Legacy poses retain the IK path.
+    const motion = state.joints;
+    const hip = motion?.hip ?? V(sway * 0.28, 0.89 + bob * 0.6, 0),
+      shoulder = motion?.chest ?? V(sway, 1.338 + bob, 0);
     link(spine, hip, shoulder);
     if(skirt)skirt.position.copy(hip).add(V(0,-.12,0));
     chest.position.copy(shoulder);
-    chest.rotation.z = -sway;
+    if (motion) chest.quaternion.copy(motion.body);
+    else chest.rotation.set(0,0,-sway);
     head.position.set(sway, 1.925 + bob + (headSize * shapeY - 1) * 0.47, 0.016);
+    if (motion) {
+      head.position.set(0,.587+(headSize*shapeY-1)*.47,.016)
+        .applyQuaternion(motion.body.clone().slerp(motion.head,.65)).add(shoulder);
+      head.quaternion.copy(motion.head);
+      if (!motion.swimming) {
+        // Keep the head above the stage during low poses and rolls.
+        const up = V(0,1,0).applyQuaternion(head.quaternion.clone().invert());
+        const radius = .47 * up.clone().multiply(head.scale).length();
+        const hatClearance = pom ? Math.max(0,-up.y)*.45*headSize : 0;
+        root.position.y += Math.max(0,radius+hatClearance-head.position.y);
+      }
+    }
     link(neck, shoulder.clone().add(V(0,-0.025,0)), head.position.clone().add(V(0,-0.40 * headSize * shapeY,0)));
-    head.rotation.set(pitch, yaw, tilt, 'YXZ');
+    if (!motion) head.rotation.set(pitch, yaw, tilt, 'YXZ');
     if (pom) pom.rotation.z = 0.3 * Math.sin(t * 5) + tilt;
     tail.rotation.z = -0.28 - wind * 0.97 + 0.07 * Math.sin(t * 7);
     tail.rotation.x = -0.2;
     [-1, 1].forEach((sign, i) => {
+      if (motion) {
+        const arm = motion.arms[i], leg = motion.legs[i];
+        // Keep the enlarged character head clear of the wrist. The source
+        // mannequin has a much smaller head than the studio characters.
+        const delta = arm.hand.clone().sub(head.position);
+        const limit = headSize * .47 * Math.max(1,shapeY) + .09;
+        const palm = delta.length() < limit
+          ? delta.setLength(limit).add(head.position) : arm.hand;
+        arms[i](arm.start,palm,[sign,-1,0],arm.elbow);
+        legs[i](hip,leg.ankle,[0,0,1],leg.knee,leg);
+        return;
+      }
       const palm = V(...(state.hands?.[i] ?? [sign * 0.36 * (style.shoulders??1), 1.338 - .578*(style.armLength??1) + bob, 0.09]));
       arms[i](shoulder.clone().add(V(sign * 0.06 * (style.shoulders??1), 0, 0)), palm, [sign, -1, -0.28]);
       legs[i](hip, V(...(state.feet?.[i] ?? [sign * 0.215, 0.128, 0])), [sign * 0.4, 0, 1]);

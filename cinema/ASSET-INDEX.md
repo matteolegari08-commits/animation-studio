@@ -1,5 +1,12 @@
 # Compact resource index — V20
 Read only the relevant group and its factory documentation. IDs are stable.
+
+## Motion (not model IDs)
+- [UAL](UAL.md) lists the 43 clip IDs for Stickman. Use them in actions[].clip, never as resource types.
+- [Motion guide](MOTION.md) covers ensemble.js, blending, planted feet, coordinated contacts and the JSON example. Compare in [motions.html](motions.html). The 297 imported models remain in imported.js.
+- [Blue Hour](episodes/blue-hour.js) demonstrates a custom Downtown scene. The gallery manifest is independent of this example.
+
+## Resources
 - Characters: stickman, duck (cast.js), probe-pip-v1, angler-v1 (abyss.js; SOS.md).
 - Food/interior: donut, saucer, cup, cafe (bakery.js).
 - Underwater: lure-v1, reef-v1 (abyss.js; SOS.md).
@@ -131,3 +138,201 @@ Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColo
 - kenney-nature-kit-cliff-cave-stone-v1 — Cliff Cave Stone Kenney — https://kenney.nl/assets/nature-kit
 - kenney-nature-kit-cliff-cornerinnerlarge-rock-v1 — Cliff Cornerinnerlarge Rock Kenney — https://kenney.nl/assets/nature-kit
 - kenney-nature-kit-cliff-cornerinnerlarge-stone-v1 — Cliff Cornerinnerlarge Stone Kenney — https://kenney.nl/assets/nature-kit
+
+## Kenney City Kit Suburban 2.0 (CC0)
+[Preview](suburban.html) · [Manifest](IMPORT-SUBURBAN.json) · building-type-a = kenney-house-v1
+- kenney-city-kit-suburban-building-type-b-v1 — Casa B · Suburban
+- kenney-city-kit-suburban-building-type-c-v1 — Casa C · Suburban
+- kenney-city-kit-suburban-building-type-d-v1 — Casa D · Suburban
+- kenney-city-kit-suburban-building-type-e-v1 — Casa E · Suburban
+- kenney-city-kit-suburban-building-type-f-v1 — Casa F · Suburban
+- kenney-city-kit-suburban-building-type-g-v1 — Casa G · Suburban
+- kenney-city-kit-suburban-building-type-h-v1 — Casa H · Suburban
+- kenney-city-kit-suburban-building-type-i-v1 — Casa I · Suburban
+- kenney-city-kit-suburban-building-type-j-v1 — Casa J · Suburban
+- kenney-city-kit-suburban-building-type-k-v1 — Casa K · Suburban
+- kenney-city-kit-suburban-building-type-l-v1 — Casa L · Suburban
+- kenney-city-kit-suburban-building-type-m-v1 — Casa M · Suburban
+- kenney-city-kit-suburban-building-type-n-v1 — Casa N · Suburban
+- kenney-city-kit-suburban-building-type-o-v1 — Casa O · Suburban
+- kenney-city-kit-suburban-building-type-p-v1 — Casa P · Suburban
+- kenney-city-kit-suburban-building-type-q-v1 — Casa Q · Suburban
+- kenney-city-kit-suburban-building-type-r-v1 — Casa R · Suburban
+- kenney-city-kit-suburban-building-type-s-v1 — Casa S · Suburban
+- kenney-city-kit-suburban-building-type-t-v1 — Casa T · Suburban
+- kenney-city-kit-suburban-building-type-u-v1 — Casa U · Suburban
+- kenney-city-kit-suburban-driveway-long-v1 — Vialetto lungo · Suburban
+- kenney-city-kit-suburban-driveway-short-v1 — Vialetto corto · Suburban
+- kenney-city-kit-suburban-fence-1x2-v1 — Recinzione 1x2 · Suburban
+- kenney-city-kit-suburban-fence-1x3-v1 — Recinzione 1x3 · Suburban
+- kenney-city-kit-suburban-fence-1x4-v1 — Recinzione 1x4 · Suburban
+- kenney-city-kit-suburban-fence-2x2-v1 — Recinzione 2x2 · Suburban
+- kenney-city-kit-suburban-fence-2x3-v1 — Recinzione 2x3 · Suburban
+- kenney-city-kit-suburban-fence-3x2-v1 — Recinzione 3x2 · Suburban
+- kenney-city-kit-suburban-fence-3x3-v1 — Recinzione 3x3 · Suburban
+- kenney-city-kit-suburban-fence-low-v1 — Recinzione bassa · Suburban
+- kenney-city-kit-suburban-fence-v1 — Recinzione · Suburban
+- kenney-city-kit-suburban-path-long-v1 — Sentiero lungo · Suburban
+- kenney-city-kit-suburban-path-short-v1 — Sentiero corto · Suburban
+- kenney-city-kit-suburban-path-stones-long-v1 — Sentiero in pietra lungo · Suburban
+- kenney-city-kit-suburban-path-stones-messy-v1 — Sentiero in pietra irregolare · Suburban
+- kenney-city-kit-suburban-path-stones-short-v1 — Sentiero in pietra corto · Suburban
+- kenney-city-kit-suburban-planter-v1 — Fioriera · Suburban
+- kenney-city-kit-suburban-tree-large-v1 — Albero grande · Suburban
+- kenney-city-kit-suburban-tree-small-v1 — Albero piccolo · Suburban
+
+## Quaternius Downtown City MegaKit Standard (CC0)
+[Preview](downtown.html) · [Manifest](IMPORT-DOWNTOWN.json). Shared PNGs in imported-assets/downtown/. Preload literal IDs before setup for offline packing.
+- quaternius-downtown-brick-90angle-l-v1 — Mattoni — Brick 90Angle L · Downtown
+- quaternius-downtown-brick-90angle-r-v1 — Mattoni — Brick 90Angle R · Downtown
+- quaternius-downtown-brick-bottomtrim-v1 — Mattoni — Brick Bottom Trim · Downtown
+- quaternius-downtown-brick-column-redbricks-v1 — Mattoni — Brick Column Red Bricks · Downtown
+- quaternius-downtown-brick-column-small-v1 — Mattoni — Brick Column Small · Downtown
+- quaternius-downtown-brick-column-trimbricks-v1 — Mattoni — Brick Column Trim Bricks · Downtown
+- quaternius-downtown-brick-cornercolumn-bottom-v1 — Mattoni — Brick Corner Column Bottom · Downtown
+- quaternius-downtown-brick-cornercolumn-cap-v1 — Mattoni — Brick Corner Column Cap · Downtown
+- quaternius-downtown-brick-cornercolumn-capshort-v1 — Mattoni — Brick Corner Column Cap Short · Downtown
+- quaternius-downtown-brick-cornercolumn-center-v1 — Mattoni — Brick Corner Column Center · Downtown
+- quaternius-downtown-brick-cornercolumn-center-half-v1 — Mattoni — Brick Corner Column Center Half · Downtown
+- quaternius-downtown-brick-cornercolumn-top-v1 — Mattoni — Brick Corner Column Top · Downtown
+- quaternius-downtown-brick-corner-plain-v1 — Mattoni — Brick Corner Plain · Downtown
+- quaternius-downtown-brick-halfcolumn-bottom-v1 — Mattoni — Brick Half Column Bottom · Downtown
+- quaternius-downtown-brick-halfcolumn-center-v1 — Mattoni — Brick Half Column Center · Downtown
+- quaternius-downtown-brick-halfcolumn-top-v1 — Mattoni — Brick Half Column Top · Downtown
+- quaternius-downtown-brick-halftrim-v1 — Mattoni — Brick Half Trim · Downtown
+- quaternius-downtown-brick-inset-v1 — Mattoni — Brick Inset · Downtown
+- quaternius-downtown-brick-inset-window-v1 — Mattoni — Brick Inset Window · Downtown
+- quaternius-downtown-brick-inset-window-curved-v1 — Mattoni — Brick Inset Window Curved · Downtown
+- quaternius-downtown-brick-inset-window-curved-small-v1 — Mattoni — Brick Inset Window Curved Small · Downtown
+- quaternius-downtown-brick-interiorwall-1-v1 — Mattoni — Brick Interior Wall 1 · Downtown
+- quaternius-downtown-brick-interiorwall-3-v1 — Mattoni — Brick Interior Wall 3 · Downtown
+- quaternius-downtown-brick-interiorwall-4-v1 — Mattoni — Brick Interior Wall 4 · Downtown
+- quaternius-downtown-brick-ornament-horizontal-v1 — Mattoni — Brick Ornament Horizontal · Downtown
+- quaternius-downtown-brick-plain-1-v1 — Mattoni — Brick Plain 1 · Downtown
+- quaternius-downtown-brick-plain-3-v1 — Mattoni — Brick Plain 3 · Downtown
+- quaternius-downtown-brick-plain-3-nowear-v1 — Mattoni — Brick Plain 3 no Wear · Downtown
+- quaternius-downtown-brick-plain-4-v1 — Mattoni — Brick Plain 4 · Downtown
+- quaternius-downtown-brick-redwhite-doublewindow-v1 — Mattoni — Brick Red White Double Window · Downtown
+- quaternius-downtown-brick-toptrim-v1 — Mattoni — Brick Top Trim · Downtown
+- quaternius-downtown-brick-toptrim-90angle-l-v1 — Mattoni — Brick Top Trim 90Angle L · Downtown
+- quaternius-downtown-brick-toptrim-90angle-r-v1 — Mattoni — Brick Top Trim 90Angle R · Downtown
+- quaternius-downtown-brick-toptrim-corner-v1 — Mattoni — Brick Top Trim Corner · Downtown
+- quaternius-downtown-brick-window-curveddouble-v1 — Mattoni — Brick Window Curved Double · Downtown
+- quaternius-downtown-brick-window-square-single-v1 — Mattoni — Brick Window Square Single · Downtown
+- quaternius-downtown-brick-window-trim-v1 — Mattoni — Brick Window Trim · Downtown
+- quaternius-downtown-brick-window-trim-single-v1 — Mattoni — Brick Window Trim Single · Downtown
+- quaternius-downtown-building-large-2-v1 — Edifici — Building Large 2 · Downtown
+- quaternius-downtown-building-medium-2-001-v1 — Edifici — Building Medium 2 001 · Downtown
+- quaternius-downtown-building-small-1-v1 — Edifici — Building Small 1 · Downtown
+- quaternius-downtown-cornice-brick-90angle-l-v1 — Cornici — Cornice Brick 90Angle L · Downtown
+- quaternius-downtown-cornice-brick-90angle-r-v1 — Cornici — Cornice Brick 90Angle R · Downtown
+- quaternius-downtown-cornice-brick-center-v1 — Cornici — Cornice Brick Center · Downtown
+- quaternius-downtown-cornice-brick-l-v1 — Cornici — Cornice Brick L · Downtown
+- quaternius-downtown-cornice-brick-r-v1 — Cornici — Cornice Brick R · Downtown
+- quaternius-downtown-cornice-metal-90angle-l-v1 — Cornici — Cornice Metal 90Angle L · Downtown
+- quaternius-downtown-cornice-metal-90angle-r-v1 — Cornici — Cornice Metal 90Angle R · Downtown
+- quaternius-downtown-cornice-metal-center-v1 — Cornici — Cornice Metal Center · Downtown
+- quaternius-downtown-cornice-metal-l-v1 — Cornici — Cornice Metal L · Downtown
+- quaternius-downtown-cornice-metal-r-v1 — Cornici — Cornice Metal R · Downtown
+- quaternius-downtown-cornice-trim-90angle-l-v1 — Cornici — Cornice Trim 90Angle L · Downtown
+- quaternius-downtown-cornice-trim-90angle-r-v1 — Cornici — Cornice Trim 90Angle R · Downtown
+- quaternius-downtown-cornice-trim-center-v1 — Cornici — Cornice Trim Center · Downtown
+- quaternius-downtown-cornice-trim-l-v1 — Cornici — Cornice Trim L · Downtown
+- quaternius-downtown-cornice-trim-r-v1 — Cornici — Cornice Trim R · Downtown
+- quaternius-downtown-decal-arrowforwardleft-v1 — Segnaletica — Decal Arrow Forward Left · Downtown
+- quaternius-downtown-decal-arrowforwardright-v1 — Segnaletica — Decal Arrow Forward Right · Downtown
+- quaternius-downtown-decal-arrowstraight-v1 — Segnaletica — Decal Arrow Straight · Downtown
+- quaternius-downtown-decal-arrowturnleft-v1 — Segnaletica — Decal Arrow Turn Left · Downtown
+- quaternius-downtown-decal-arrowturnright-v1 — Segnaletica — Decal Arrow Turn Right · Downtown
+- quaternius-downtown-decal-bikelane-v1 — Segnaletica — Decal Bikelane · Downtown
+- quaternius-downtown-decal-brokenline-straight-v1 — Segnaletica — Decal Broken Line Straight · Downtown
+- quaternius-downtown-decal-crosswalk-v1 — Segnaletica — Decal Crosswalk · Downtown
+- quaternius-downtown-decal-crosswalk-wide-v1 — Segnaletica — Decal Crosswalk Wide · Downtown
+- quaternius-downtown-decal-curve-2lane-stripe-v1 — Segnaletica — Decal Curve 2Lane Stripe · Downtown
+- quaternius-downtown-decal-curve-4laneshort-v1 — Segnaletica — Decal Curve 4Lane Short · Downtown
+- quaternius-downtown-decal-curve-4laneshort-doubleyellow-v1 — Segnaletica — Decal Curve 4Lane Short Double Yellow · Downtown
+- quaternius-downtown-decal-curve-4laneshort-stripe-v1 — Segnaletica — Decal Curve 4Lane Short Stripe · Downtown
+- quaternius-downtown-decal-doubleyellow-straight-v1 — Segnaletica — Decal Double Yellow Straight · Downtown
+- quaternius-downtown-decal-only-v1 — Segnaletica — Decal Only · Downtown
+- quaternius-downtown-decal-slow-v1 — Segnaletica — Decal Slow · Downtown
+- quaternius-downtown-decal-stop-v1 — Segnaletica — Decal Stop · Downtown
+- quaternius-downtown-doorframe-metal-single-v1 — Ingressi — Door Frame Metal Single · Downtown
+- quaternius-downtown-doorframe-trim-v1 — Ingressi — Door Frame Trim · Downtown
+- quaternius-downtown-doorframe-wooden-v1 — Ingressi — Door Frame Wooden · Downtown
+- quaternius-downtown-door-1-v1 — Ingressi — Door 1 · Downtown
+- quaternius-downtown-door-2-v1 — Ingressi — Door 2 · Downtown
+- quaternius-downtown-door-3-v1 — Ingressi — Door 3 · Downtown
+- quaternius-downtown-entrance-concrete-2x1-v1 — Ingressi — Entrance Concrete 2x1 · Downtown
+- quaternius-downtown-entrance-concrete-2x2-v1 — Ingressi — Entrance Concrete 2x2 · Downtown
+- quaternius-downtown-floor-2x2-v1 — Pavimenti — Floor 2x2 · Downtown
+- quaternius-downtown-floor-4x4-v1 — Pavimenti — Floor 4x4 · Downtown
+- quaternius-downtown-floor-inset-v1 — Pavimenti — Floor Inset · Downtown
+- quaternius-downtown-metal-column-bottom-v1 — Facciate metalliche — Metal Column Bottom · Downtown
+- quaternius-downtown-metal-column-center-v1 — Facciate metalliche — Metal Column Center · Downtown
+- quaternius-downtown-metal-column-small-bottom-v1 — Facciate metalliche — Metal Column Small Bottom · Downtown
+- quaternius-downtown-metal-column-small-center-v1 — Facciate metalliche — Metal Column Small Center · Downtown
+- quaternius-downtown-metal-column-small-top-v1 — Facciate metalliche — Metal Column Small Top · Downtown
+- quaternius-downtown-metal-column-top-v1 — Facciate metalliche — Metal Column Top · Downtown
+- quaternius-downtown-metal-firstfloor-wall-v1 — Facciate metalliche — Metal First Floor Wall · Downtown
+- quaternius-downtown-metal-firstfloor-wall-1-v1 — Facciate metalliche — Metal First Floor Wall 1 · Downtown
+- quaternius-downtown-metal-firstfloor-window-v1 — Facciate metalliche — Metal First Floor Window · Downtown
+- quaternius-downtown-metal-fullwindow-v1 — Facciate metalliche — Metal Full Window · Downtown
+- quaternius-downtown-metal-plain-1-v1 — Facciate metalliche — Metal Plain 1 · Downtown
+- quaternius-downtown-metal-plain-3-v1 — Facciate metalliche — Metal Plain 3 · Downtown
+- quaternius-downtown-metal-window-v1 — Facciate metalliche — Metal Window · Downtown
+- quaternius-downtown-metal-window-half-v1 — Facciate metalliche — Metal Window Half · Downtown
+- quaternius-downtown-prop-acunit-v1 — Arredo urbano — Prop ACUnit · Downtown
+- quaternius-downtown-prop-bollard-v1 — Arredo urbano — Prop Bollard · Downtown
+- quaternius-downtown-prop-drain-v1 — Arredo urbano — Prop Drain · Downtown
+- quaternius-downtown-prop-manholecover-v1 — Arredo urbano — Prop Manhole Cover · Downtown
+- quaternius-downtown-prop-planter-single-v1 — Arredo urbano — Prop Planter Single · Downtown
+- quaternius-downtown-roof-2x2-v1 — Tetti — Roof 2x2 · Downtown
+- quaternius-downtown-roof-2x2-90angle-center-v1 — Tetti — Roof 2x2 90Angle Center · Downtown
+- quaternius-downtown-roof-2x2-90angle-l-v1 — Tetti — Roof 2x2 90Angle L · Downtown
+- quaternius-downtown-roof-2x2-90angle-r-v1 — Tetti — Roof 2x2 90Angle R · Downtown
+- quaternius-downtown-roof-4x4-v1 — Tetti — Roof 4x4 · Downtown
+- quaternius-downtown-roof-slatecornice-center-v1 — Tetti — Roof Slate Cornice Center · Downtown
+- quaternius-downtown-roof-slatecornice-corner-v1 — Tetti — Roof Slate Cornice Corner · Downtown
+- quaternius-downtown-roof-slatecornice-innercorner-v1 — Tetti — Roof Slate Cornice Inner Corner · Downtown
+- quaternius-downtown-roof-slatecornice-window-1-v1 — Tetti — Roof Slate Cornice Window 1 · Downtown
+- quaternius-downtown-roof-slate-center-v1 — Tetti — Roof Slate Center · Downtown
+- quaternius-downtown-roof-slate-corner-v1 — Tetti — Roof Slate Corner · Downtown
+- quaternius-downtown-roof-slate-innercorner-v1 — Tetti — Roof Slate Inner Corner · Downtown
+- quaternius-downtown-roof-slate-window-1-v1 — Tetti — Roof Slate Window 1 · Downtown
+- quaternius-downtown-sidewalk-corner-flat-3m-v1 — Marciapiedi — Sidewalk Corner Flat 3m · Downtown
+- quaternius-downtown-sidewalk-corner-flat-3m-stripe-v1 — Marciapiedi — Sidewalk Corner Flat 3m Stripe · Downtown
+- quaternius-downtown-sidewalk-corner-round-3m-v1 — Marciapiedi — Sidewalk Corner Round 3m · Downtown
+- quaternius-downtown-sidewalk-corner-round-3m-stripe-v1 — Marciapiedi — Sidewalk Corner Round 3m Stripe · Downtown
+- quaternius-downtown-sidewalk-nocurb-3m-v1 — Marciapiedi — Sidewalk No Curb 3m · Downtown
+- quaternius-downtown-sidewalk-planter-v1 — Marciapiedi — Sidewalk Planter · Downtown
+- quaternius-downtown-sidewalk-straight-3m-v1 — Marciapiedi — Sidewalk Straight 3m · Downtown
+- quaternius-downtown-sidewalk-straight-3m-stripe-v1 — Marciapiedi — Sidewalk Straight 3m Stripe · Downtown
+- quaternius-downtown-stairs-entrance-concrete-v1 — Scale — Stairs Entrance Concrete · Downtown
+- quaternius-downtown-stairs-rails-metal-v1 — Scale — Stairs Rails Metal · Downtown
+- quaternius-downtown-stairs-rails-metal-straight-1-v1 — Scale — Stairs Rails Metal Straight 1 · Downtown
+- quaternius-downtown-stairs-rails-metal-straight-2-v1 — Scale — Stairs Rails Metal Straight 2 · Downtown
+- quaternius-downtown-street-2lane-v1 — Strade — Street 2Lane · Downtown
+- quaternius-downtown-street-2lane-nosidewalk-v1 — Strade — Street 2Lane no Sidewalk · Downtown
+- quaternius-downtown-street-4lane-v1 — Strade — Street 4Lane · Downtown
+- quaternius-downtown-street-4lane-nosidewalk-v1 — Strade — Street 4Lane no Sidewalk · Downtown
+- quaternius-downtown-street-4wayintersection-v1 — Strade — Street 4Way Intersection · Downtown
+- quaternius-downtown-street-asphalt-6x6-v1 — Strade — Street Asphalt 6x6 · Downtown
+- quaternius-downtown-street-asphalt-9x9-v1 — Strade — Street Asphalt 9x9 · Downtown
+- quaternius-downtown-street-asphalt-curve-2lane-v1 — Strade — Street Asphalt Curve 2Lane · Downtown
+- quaternius-downtown-street-asphalt-curve-4lane-short-v1 — Strade — Street Asphalt Curve 4Lane Short · Downtown
+- quaternius-downtown-street-curve-2lane-v1 — Strade — Street Curve 2Lane · Downtown
+- quaternius-downtown-street-curve-2lane-curb-v1 — Strade — Street Curve 2Lane Curb · Downtown
+- quaternius-downtown-street-curve-4laneshort-v1 — Strade — Street Curve 4Lane Short · Downtown
+- quaternius-downtown-street-curve-4lane-short-curb-v1 — Strade — Street Curve 4Lane Short Curb · Downtown
+- quaternius-downtown-street-tintersection-v1 — Strade — Street TIntersection · Downtown
+- quaternius-downtown-trim-90angle-topcover-v1 — Finiture — Trim 90Angle Top Cover · Downtown
+- quaternius-downtown-trim-column-bottom-v1 — Finiture — Trim Column Bottom · Downtown
+- quaternius-downtown-trim-column-center-v1 — Finiture — Trim Column Center · Downtown
+- quaternius-downtown-trim-column-top-v1 — Finiture — Trim Column Top · Downtown
+- quaternius-downtown-trim-corner-v1 — Finiture — Trim Corner · Downtown
+- quaternius-downtown-trim-firstfloor-wall-v1 — Finiture — Trim First Floor Wall · Downtown
+- quaternius-downtown-trim-firstfloor-window-001-v1 — Finiture — Trim First Floor Window 001 · Downtown
+- quaternius-downtown-trim-firstfloor-window-columns-v1 — Finiture — Trim First Floor Window Columns · Downtown
+- quaternius-downtown-trim-plain-3-v1 — Finiture — Trim Plain 3 · Downtown
+- quaternius-downtown-trim-wall-guard-v1 — Finiture — Trim Wall Guard · Downtown
+- quaternius-downtown-trim-window-v1 — Finiture — Trim Window · Downtown

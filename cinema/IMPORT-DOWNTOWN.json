@@ -1,0 +1,2065 @@
+{
+  "source": "https://quaternius.com/packs/downtowncitymegakit.html",
+  "license": "CC0-1.0",
+  "archive_sha256": "4aa3b796e9d9489f91a723cacf6e3b7d3a988c9463cc85fdf1bac07171499e1b",
+  "textures": {
+    "147f14d7f665d2598d0d.png": "147f14d7f665d2598d0d796bd02a227f6b8b0fbc790c3e0737b1b90128101c93",
+    "ea85bfc02c4c807265a8.png": "ea85bfc02c4c807265a85f7ab50656f7eaa19f6567301d362d78c1d06da161ab",
+    "dfba8a1da5ca7dcff1b7.png": "dfba8a1da5ca7dcff1b707a051e82717e93013c2ad36c93b7a41b0f331414b70",
+    "95fa43093067956fa6e2.png": "95fa43093067956fa6e206408f3e2f2302c18c7453b75a02f6e29fe57e2cd041",
+    "c3334902f8315783477e.png": "c3334902f8315783477eec63e2d462f8cefedf9c55b41ef452d8374b5603f08e",
+    "52449f201ad3cf606a2e.png": "52449f201ad3cf606a2eb2972702b10051c369cdc67b6fadd109502b4735d7fb",
+    "93f95a96c32b27820c59.png": "93f95a96c32b27820c590301f00f5ba1d23d4054046d92bf6d58adbf23007419",
+    "adae656323f15cd2c3f1.png": "adae656323f15cd2c3f1a6453685cb1ca104b700dc114076137cb3a4c253d3d0",
+    "c4d35f684d20c47f199b.png": "c4d35f684d20c47f199bea2fbe098d60a000fa7d1489df0f00a4c3c1ace4fcb7",
+    "52ba88ccfd35f072a51d.png": "52ba88ccfd35f072a51d11c31cdfb6e6ea8cde641ab4521115994d2c3216b451",
+    "a01f57e2976d3af21a59.png": "a01f57e2976d3af21a59f1ae18e12be84d2acae7ba3e93d184d2874224f737c0",
+    "95008e79cdba191b525a.png": "95008e79cdba191b525afce2a95452fe28934efd5546d35919c24ea6cbcc0c22",
+    "83c3f1b2ad84b65aab88.png": "83c3f1b2ad84b65aab88d5744e6997730a04140e41d230e2cecfe9bfb2ae0559",
+    "d20aa9f249a506eb145d.png": "d20aa9f249a506eb145d76e264e59667cec4bef66c07e4baace6583a28cc3be4",
+    "59e5c77292953d93c3cd.png": "59e5c77292953d93c3cd239c2f06d4e80e393761195da66d886d3887ad59f1dc",
+    "e4de917d2506bff4b17d.png": "e4de917d2506bff4b17d44380a136336cf16e5ea828edfdb8981f4f27e30a86a",
+    "a37ca932c4287a67d9cf.png": "a37ca932c4287a67d9cf7f78997b5cc4b026ca7319a4c8454132d076307ca5cf",
+    "be17636c061a7c6c4f4b.png": "be17636c061a7c6c4f4bf23c3887a3f894da0e88394e233926e816c735a49244",
+    "697276f680b34d6321e6.png": "697276f680b34d6321e6b06da208a0fc3516db372d4a7de543fc2c33e895f482",
+    "90eca7571c910f713952.png": "90eca7571c910f713952d7568674e231fd21bc6f6693de5514a563c19c91148e",
+    "c1aa6b307d47386b63e7.png": "c1aa6b307d47386b63e775ba88d82992dd0aaf34f1e4c2b7824002e3cc0a795a",
+    "528cbe672c62384aa3ba.png": "528cbe672c62384aa3bac703f574b60509bd69b4d492291cb2915022a12a449c",
+    "c65b673f871e6b4b2fa6.png": "c65b673f871e6b4b2fa61fd110286a096d05d9a311e71ca71804cea46811885d",
+    "88958149742c2ebf8447.png": "88958149742c2ebf8447079edd80ac1133f7b72a5fce0c118206b2f742a350ea",
+    "bcb7b1d7bb9801aae257.png": "bcb7b1d7bb9801aae25720f495af76306d11cce7654f52763e3cb6b273845302",
+    "a2803d1ce2d6ccfdd089.png": "a2803d1ce2d6ccfdd0896de05a96e3c6aec898000c5897e1669c000faf2b2060",
+    "cd5cb711b2cc4f59a846.png": "cd5cb711b2cc4f59a846604309cb0d312596b0e178b3aa2cd56e3a2f84d9471b",
+    "2057fecd5f405c56adfc.png": "2057fecd5f405c56adfc94df056d3f0bcfe7cd3e444779bcabc85db389761503",
+    "7e8bafdd2a33af3d5ae9.png": "7e8bafdd2a33af3d5ae9493305b48ed40c6ea8f7354808da6d6e40ec42a1e01b"
+  },
+  "models": [
+    {
+      "id": "quaternius-downtown-brick-90angle-l-v1",
+      "member": "models/Brick_90Angle_L.gltf",
+      "source_sha256": "3ae235433239c2422218ab144b8860d33e4a8a1396603a7fe5c4f673c533ce64",
+      "buffer_sha256": "416bc83c75c60cd5d654afa2551d2c21b8c4dda671e749c2a6041367db1f08fd",
+      "sha256": "dcd45530e7f996e2515eb78fc7d4e4bcd4a6094847e45e7fbf5db9909dc3b8ae",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-90angle-r-v1",
+      "member": "models/Brick_90Angle_R.gltf",
+      "source_sha256": "664b79af2890f8e9a7aa7d4287b6ccc3d2a10e19f0b1d94930be18be0e9835b7",
+      "buffer_sha256": "84caea809434b67980cd52f0303d38fa6b42222a25e7faf7ad917771483d914e",
+      "sha256": "6ce759332fdcd3eab5dc30a5f69f54f65860b34ff88bd8b6548ac481619234ed",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-bottomtrim-v1",
+      "member": "models/Brick_BottomTrim.gltf",
+      "source_sha256": "2c26170527dcc2a9974194adefea14d9eec6854af314c189776a9877b32b8069",
+      "buffer_sha256": "e251a3eb1ae85c757e385acf519f771c48495625855b59d39f5490af6be7c8fa",
+      "sha256": "297bbef99e502662f0bc55bc88c1f457f864d1efa027efb6244628dff971949d",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-column-redbricks-v1",
+      "member": "models/Brick_Column_RedBricks.gltf",
+      "source_sha256": "471073bb63b6a5aa29314ff0542a926b531c7f7664e9a86e9c2a1d1a7f57c858",
+      "buffer_sha256": "e5d1572c38d3110a9963d1cc28674d1566f42eb2f9fe36a97693e37e51dfcba5",
+      "sha256": "a19b94a736bdcbb4f9497841093c668e5ec088a67aa6992ad85b938ad902db2f",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-column-small-v1",
+      "member": "models/Brick_Column_Small.gltf",
+      "source_sha256": "9e114862c4422545a2fadf87942a1fddfebbff1cc41734769e725255713fab42",
+      "buffer_sha256": "2564153a3597bde42996da5f5a404603a98889309cc49efe84e604317c123021",
+      "sha256": "1d32f7c5f3336cbe15339e1d76c3e7612ac27a565f669154fec03b10d3f0d7e3",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-column-trimbricks-v1",
+      "member": "models/Brick_Column_TrimBricks.gltf",
+      "source_sha256": "c0e0ae50336d548eca2a653d8f1791a4c9ac9e3209a3055f2f4c7179a4d4f719",
+      "buffer_sha256": "c83c4a12e1a35343fa6a44d1d809c6437cfa60fb91b9d8e9e688117dc9f35b2f",
+      "sha256": "e134e9b5a588960503b9d4489482c04438c77fb8a1c1e9fc9a4efa84ae23c24d",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-cornercolumn-bottom-v1",
+      "member": "models/Brick_CornerColumn_Bottom.gltf",
+      "source_sha256": "fe9eac0644b6b72cf4be8d502241c2ec03010afbfa3bc9b1e745f5a063990911",
+      "buffer_sha256": "65f8e0f75eacdf88bf30977d170ff479742d37795c7a981e229732ae33a1dde9",
+      "sha256": "515028d2fc589b0d91265be05152239092909d2254c0b83d14f2cf1be52aedd9",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-cornercolumn-cap-v1",
+      "member": "models/Brick_CornerColumn_Cap.gltf",
+      "source_sha256": "c11598bf0062222b1c50a9218dd4e35d9df36e17e15ee0abad1e84fd0034d9f8",
+      "buffer_sha256": "2f086fb062029493f71be9f7906f76b465131ae188cb9cb30ab7e296d0f3254c",
+      "sha256": "6f0ac811a5082263c202016c82f0dc5c4eb5536dbbf36e3f57a2b354d87af0dc",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-cornercolumn-capshort-v1",
+      "member": "models/Brick_CornerColumn_CapShort.gltf",
+      "source_sha256": "2603376000f6ea6ca503ff927e2fc2758398c256b74010774eb9665625953607",
+      "buffer_sha256": "4a301bf5d4a5f8b47eb3b75621b702f5f9ac33324dc188a85254b480b1be2133",
+      "sha256": "883221aa2c1fb296ec0fedb1a62db52f725415db1ba1560f053be84a1225771d",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-cornercolumn-center-v1",
+      "member": "models/Brick_CornerColumn_Center.gltf",
+      "source_sha256": "5d2029e39dfb1d9ab0af1b8b3d9b16f5e0f40c5fa542d46c8429a083e101175d",
+      "buffer_sha256": "579da09c2b8ce693c9f2ff95a7ef2abd8194cba74c28eb2ab952304545511f87",
+      "sha256": "2621b70e13de2fcb88aa13c9df3bd1342b9b6785e4ba8100b1f6d5ef026240c2",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-cornercolumn-center-half-v1",
+      "member": "models/Brick_CornerColumn_Center_Half.gltf",
+      "source_sha256": "a25c7fc4b72ab8b66bdd920ce30600b522a4e8bccd989490e716460f539ec723",
+      "buffer_sha256": "65a021d0f069c9d482c12a92f7e174615ecd7bd54a7b2c7c85896404c1071f2f",
+      "sha256": "70f26bb743374ae74b972d299bd3b5cf894785979db40c211be55173df3ee261",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-cornercolumn-top-v1",
+      "member": "models/Brick_CornerColumn_Top.gltf",
+      "source_sha256": "4eb24e514ba865d480ddae632f8fb254e8b2e9fd4b5df13a4ae8a04f18b4b2c6",
+      "buffer_sha256": "304bcbc390af90a58b8376949c6ddbb71efbf0ee4dd2d7cc2dc26c805b1e2755",
+      "sha256": "ab87039d440b6bac209b4df88a0b1293c8b061b24f9308f02c550bda1254068e",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-corner-plain-v1",
+      "member": "models/Brick_Corner_Plain.gltf",
+      "source_sha256": "fa7644b7474cdd4970918f4589075df368bbf39bb21b274858335fc0e8e378a4",
+      "buffer_sha256": "d69862b5da35a3bc3b45aa54e61ff471e46a7b50d9f2805a193d5d6059443cdf",
+      "sha256": "32f00d588924ab0aefd7c700361a70f22ea57f337621011dbf2d6370fdf0ac2c",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-halfcolumn-bottom-v1",
+      "member": "models/Brick_HalfColumn_Bottom.gltf",
+      "source_sha256": "a9a6d928309acca5f32297908ae510ef7875e7db2b4d9fcdd7c62d0710c1120b",
+      "buffer_sha256": "c414d1ee2a530750454572cf492cf88d89dde44d6c4baa73ff20ae9b4b9ce540",
+      "sha256": "996a2a7308121f1b8fa007dc08ee1adacd6ce7f1b99663b99e7f8c3c6e30fb5f",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-halfcolumn-center-v1",
+      "member": "models/Brick_HalfColumn_Center.gltf",
+      "source_sha256": "7313afda1c4d4a946926558270cd4decb3dec5babab9dcc7ed33f6fc3d0ee859",
+      "buffer_sha256": "a28cdfbf78600105eee0bb1f68db30e50f3e12dfd1db886b008bc9fc4dc916ec",
+      "sha256": "2cc68923b97dc3de6996e5bafc7a6f67ee38e0a8e9840571ac931520e39e1acf",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-halfcolumn-top-v1",
+      "member": "models/Brick_HalfColumn_Top.gltf",
+      "source_sha256": "cf6b018d201e3bae1dda14db4fe38f534a52bc3428c2328919d1fa303bbd881b",
+      "buffer_sha256": "9d3ad49841d73a535615516cdc82d4feb1ec90d225aecb3f13daf663ea5a18e8",
+      "sha256": "60928203ea5089f2159a16b904186681b1bd839860ed971ee842869740cd488c",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-halftrim-v1",
+      "member": "models/Brick_HalfTrim.gltf",
+      "source_sha256": "c7c9e2436e709d993e1e9b51cbae63c3836a811bf15ad1b19aaae43b5abd70e8",
+      "buffer_sha256": "8be766fc0e0072649b4dba52acccb91b238b5fd6b1a308a76d58c20564067cb8",
+      "sha256": "3f75ce1b4365d26c0fb8df3d80b02352d51b305112fbd04fe3828f2364fa8ee4",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-inset-v1",
+      "member": "models/Brick_Inset.gltf",
+      "source_sha256": "508f0c6845f4d443d8a22cb30c393945effcfeaf0304b9ec3f8e6ff7a0ce68ff",
+      "buffer_sha256": "472582b2314b0dc9a4ab0aeda4e1cbb5f5185dae6a077ef1fa0b97d70554f6c7",
+      "sha256": "06e57f4b85afae067d245e12cacf4d31bf4f16464e7b51a63f7d6407292f88e8",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-inset-window-v1",
+      "member": "models/Brick_Inset_Window.gltf",
+      "source_sha256": "3aeaa664cfb3d37db38ef37389a77352336bdd20d858c48e66e0b19d0e51ae6d",
+      "buffer_sha256": "e795de38c8771076907e01a84863e52823fde5bc7fd0d8e53f1462c0695c94ef",
+      "sha256": "5700252f7d01657c96f89b474390c666bf46f5667ff524b07e39ef799f2c79a8",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-inset-window-curved-v1",
+      "member": "models/Brick_Inset_Window_Curved.gltf",
+      "source_sha256": "aaa258da329d28f1638bec789e51660122b4fb8fc290854cda25eaa5f84eaaa1",
+      "buffer_sha256": "d992fe75a6e4038d5bf02fab07de11a0023bb7b6c58a7fc340ce72a4ba4ed3da",
+      "sha256": "afb38aadccfa3f9ee8cc1255f3067bef5b0838928f2517b1f6aac12e74fe1a58",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-inset-window-curved-small-v1",
+      "member": "models/Brick_Inset_Window_Curved_Small.gltf",
+      "source_sha256": "a63fe3d68c4002c41cca34dedbc394632129142a015af403fbf38b46365dca32",
+      "buffer_sha256": "921a9dcff066adddf25ba2336037f1881c71e7542fd9c4e3640cd5425d8539eb",
+      "sha256": "a7551a56005213b8e1fff3ecd45b5bd92b8551e1d3d69f2095eec8dbc578a065",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-interiorwall-1-v1",
+      "member": "models/Brick_InteriorWall_1.gltf",
+      "source_sha256": "89cb8e21ae7b1e835c4beb79828d1a96a02e8c3754f2265ec2ec1270a5597b9b",
+      "buffer_sha256": "a6651fb8b9723e1a85a6c55998eeafb713cfbdde699586bf5e4c3b752d5d1fc5",
+      "sha256": "3b9c7faa569d5aa812879ddffe7fd2096a2b7c1242c47e0d7d1637c63e5a41ae",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-interiorwall-3-v1",
+      "member": "models/Brick_InteriorWall_3.gltf",
+      "source_sha256": "61b8097851e87b9af9c6afe611a76ac9a5d1f3ada083ab9788bc2821b33b4bb3",
+      "buffer_sha256": "f6721652f63854841c4ab327957aaeeace18c15e255d55a341399e36ab9adc73",
+      "sha256": "19a7589060143fcd790861f5f8ecb591c4fa9c7c522fa30477d17760c8469da8",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-interiorwall-4-v1",
+      "member": "models/Brick_InteriorWall_4.gltf",
+      "source_sha256": "daaa9ab2a465be85ff9bce609fc2099e1ac1481f4aada3b795b43a360b6c995f",
+      "buffer_sha256": "87caac2246b2096624a550afac051032d7c9b9f9af5f5ab2580208eb519bd754",
+      "sha256": "09dadecdd747b8c1955fba8d78f03c4aa3913e241b023bb6a29da409d227c1d9",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-ornament-horizontal-v1",
+      "member": "models/Brick_Ornament_Horizontal.gltf",
+      "source_sha256": "62b5023b8d3ad7db9207226bf51051b3a7d9a72f2816a6eebb6158d5d7a0c6d1",
+      "buffer_sha256": "99e9e11c5ed0a778416d22adcec01478d328dd0e6aca54b85737fd29dae3593d",
+      "sha256": "2f376b7f5c5c51215b6a3ff9d8e4d1c836849e9e35353c0dd2eacbd5833777de",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-plain-1-v1",
+      "member": "models/Brick_Plain_1.gltf",
+      "source_sha256": "88658586cdfc9b8dba794aaa4f6b99147f9fd5ccafb5ef967a1af7e84b8e9770",
+      "buffer_sha256": "99b927a3175d6a9612803298f61d9e9ce9f463430cad9b0ae1c4af1ee3404729",
+      "sha256": "15cfcb18ca41f4043bae81f87df655c0f0efd81d6ccf31d69b2a61c47199c20f",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-plain-3-v1",
+      "member": "models/Brick_Plain_3.gltf",
+      "source_sha256": "f99c46236fc5219f810524fceac591c9ceb9aa4124e20506be23bc08961dd71f",
+      "buffer_sha256": "7abf0a393a650bae471d2c1df7527dd4448663483cb97312a64e3ae0ec9c4dec",
+      "sha256": "4e4ef7ea04a0ce4bdf94c55f290b9a1cca0c1b6686a6253bebd75c778ede621a",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-plain-3-nowear-v1",
+      "member": "models/Brick_Plain_3_noWear.gltf",
+      "source_sha256": "786c079bd9a673ed3d605ce378f5880d1be160e7621ff57dad924ed0462c664a",
+      "buffer_sha256": "e88f8f4a2a880f2e3d4aa715d7a468d5ceb052aa7d442057dbaea1e458614593",
+      "sha256": "f88815561136006a53737536b7ba59e5d233529d3b58887e81f4074635fbe71d",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-plain-4-v1",
+      "member": "models/Brick_Plain_4.gltf",
+      "source_sha256": "802a04391ba66476c1a14d8431a6e3cae8f3e37cffa9649e12b2a98451042e67",
+      "buffer_sha256": "857fa4e7122af4a143c734322af2e5a01bc068dbba9d4c1887b8c01195dc5f1a",
+      "sha256": "d54b21834c676e852b60cbe5620badbe41f92363ced0b4397e47203392ae2815",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-redwhite-doublewindow-v1",
+      "member": "models/Brick_RedWhite_DoubleWindow.gltf",
+      "source_sha256": "4177cbe079b066f70dbad46ef55eb6a4c03d73baf264ef148595f50af34bc977",
+      "buffer_sha256": "3494ee7f685037f1cc6a78e6e7dafecba5b1068ac83ecb3c2556012765f67b58",
+      "sha256": "b336b8d3eceab782743d6eed04ca1d3b69611edebb2462b002f93dfed3a3fd71",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-toptrim-v1",
+      "member": "models/Brick_TopTrim.gltf",
+      "source_sha256": "5177eefc7ba1544097d6d18d3bab8d75368b026bb664226320421a9589167f03",
+      "buffer_sha256": "3cd7e0fa30917047ad257efbf9eb0d975bd52798dc00f8cc8768c4eefd798cea",
+      "sha256": "62a0a686139f054eea6b2c9284ccc1f8fe8369c63753aaa3b1bc04b6cf4ec59c",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-toptrim-90angle-l-v1",
+      "member": "models/Brick_TopTrim_90Angle_L.gltf",
+      "source_sha256": "e80dcbe4cbe6749b5f56784b4d4d8a0bca71411ee46e2ba7fd0e7a40e231c75e",
+      "buffer_sha256": "8d44b3e94c008900d25598d7b79fcb5c4ba331bd91254a0dbde8dcf60bfe7958",
+      "sha256": "5fa6a940819eca57172a0587f5c5eb35a2200cc02caee201b82e0da3270d6338",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-toptrim-90angle-r-v1",
+      "member": "models/Brick_TopTrim_90Angle_R.gltf",
+      "source_sha256": "fabac4dcb031eeaf2261f158c311fdf780f4097c28c06717232567ffeb2a5790",
+      "buffer_sha256": "53a77238092e251eb053dffa23fbea3f99fafd1f878985d61601195cfeaa32e3",
+      "sha256": "9074a2580f5f8d137c443dbdb612e643a9886f0d534a4a8a271d733cf1276763",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-toptrim-corner-v1",
+      "member": "models/Brick_TopTrim_Corner.gltf",
+      "source_sha256": "ce5d885c23316e144b8779ce6d0783b24b22008561e87b1eeaf291f7d41f4a29",
+      "buffer_sha256": "c87b4ad7582059f73677a088fb38453bd2dc407b58c913701913676df65b7b3f",
+      "sha256": "3f9d2af44e5d65ce1de99ab4cb8396d01db07eaae24c4e550377289ba1f65d49",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-window-curveddouble-v1",
+      "member": "models/Brick_Window_CurvedDouble.gltf",
+      "source_sha256": "b863e95204b2397fe8d3c55c79392c556f9682c4ffd3eb49ef959a376a6ac486",
+      "buffer_sha256": "ded4f3a0aab515b6ec6b0e779c98db2cc657ba693458dbba8dc62e74cde1b873",
+      "sha256": "93345074fe234abd7dbf22e771394039f284aa3a841bdcd534b822268c73f154",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-window-square-single-v1",
+      "member": "models/Brick_Window_Square_Single.gltf",
+      "source_sha256": "0a8b8d64aa894760aad351d10ece820825b356d20fbd1cba88ca990329cd4eb7",
+      "buffer_sha256": "49a6023bb41aa66c9bbd4161fc216c5d903ff3b9f8b5c76e862661176ea85644",
+      "sha256": "2b44527ff9c702d7aedad000cae780f1a6137450d7b8a35bbd6fc6dfc2ff9e19",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-window-trim-v1",
+      "member": "models/Brick_Window_Trim.gltf",
+      "source_sha256": "77a2d806ce3e61e666c9686c911369e010cf050f096a71880de6447e6cc9942c",
+      "buffer_sha256": "518f90310c4358621e3898ad58a7ddec6898e7b08281409f46865cfe32a2c257",
+      "sha256": "c2f44f89af0ba14e0436b3f3501e47846b513fbca3611f63cffb17d3f1de28d5",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-brick-window-trim-single-v1",
+      "member": "models/Brick_Window_Trim_Single.gltf",
+      "source_sha256": "ab65823a25cd962fc2b670f1bcb885f28308ce2907a996706610067c14412548",
+      "buffer_sha256": "ef540db1d55ace3f0f02d6bc267afb53e7d4215bff9ddf75eb523e0d0872bd32",
+      "sha256": "55d67f76221b0e9481822b45552404971e898fb4e9397406fdf694c5a029c243",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-building-large-2-v1",
+      "member": "models/Building_Large_2.gltf",
+      "source_sha256": "113ca264af28a822827201a7cdc91b5fea8dd59ce75ba6c0684fcabee5d86936",
+      "buffer_sha256": "e25636464da7b96a346f89314e498099ce33d3b0e9b1f8d9cba3eee94b63fac3",
+      "sha256": "69c7503ec5f864885b922d3426051001b7c908029a427a26137f4b4790b9a167",
+      "textures": [
+        "52ba88ccfd35f072a51d.png",
+        "a01f57e2976d3af21a59.png",
+        "95008e79cdba191b525a.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "83c3f1b2ad84b65aab88.png",
+        "d20aa9f249a506eb145d.png",
+        "59e5c77292953d93c3cd.png",
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-building-medium-2-001-v1",
+      "member": "models/Building_Medium_2_001.gltf",
+      "source_sha256": "76588ca41a8507de2a22cf4dad1c8627bf40af897f654719dbe3a64494e6e892",
+      "buffer_sha256": "8a8bd4462ff5f784e0ea7fbe753b009713f4017192c9d82b467f445eae88a35d",
+      "sha256": "9316c07dcf9155176e31d2e1c68b4c925da36f788b0a310393651356e690667e",
+      "textures": [
+        "52ba88ccfd35f072a51d.png",
+        "a01f57e2976d3af21a59.png",
+        "95008e79cdba191b525a.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "d20aa9f249a506eb145d.png",
+        "83c3f1b2ad84b65aab88.png",
+        "59e5c77292953d93c3cd.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-building-small-1-v1",
+      "member": "models/Building_Small_1.gltf",
+      "source_sha256": "83044cadf0bd9d38b87de4996e36c16b043bc49c33510f7937ffe017fb027fe8",
+      "buffer_sha256": "a5fb691fe7ab0d93d5d47eef51af576f2d65bd78103c92c9e714215b26d679a2",
+      "sha256": "38e2d8776a04ba1cf39085cf6f12082d8541895f6cccaf8f6f43c0111f07ab0e",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "83c3f1b2ad84b65aab88.png",
+        "d20aa9f249a506eb145d.png",
+        "e4de917d2506bff4b17d.png",
+        "697276f680b34d6321e6.png",
+        "be17636c061a7c6c4f4b.png",
+        "59e5c77292953d93c3cd.png",
+        "a37ca932c4287a67d9cf.png",
+        "52ba88ccfd35f072a51d.png",
+        "a01f57e2976d3af21a59.png",
+        "95008e79cdba191b525a.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-brick-90angle-l-v1",
+      "member": "models/Cornice_Brick_90Angle_L.gltf",
+      "source_sha256": "d3fa88dbaca565cfa550f845a4ef7609427ff7e783e157f52733d2fdd49e7a4e",
+      "buffer_sha256": "8c6a6ad8885f3f69faf9951708482531a07f4ec8be91ea4efbc020aa92695906",
+      "sha256": "fd82e6c635f928dc34a5b55adab3748bb64d996086ad5d601560a3f82711f92d",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-brick-90angle-r-v1",
+      "member": "models/Cornice_Brick_90Angle_R.gltf",
+      "source_sha256": "4f62b496ec2d8ce48158affd7e83f70d3db12d41ed54714afe08fd6b415b4c18",
+      "buffer_sha256": "bb34ce16d7f208cd5c2116ae6ca2a162504493f5cbbc310aa5df93875b911a76",
+      "sha256": "2f74a26883f04824a921fff5bbe74519abd722c3b87a8c2632abc0409bbb7927",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-brick-center-v1",
+      "member": "models/Cornice_Brick_Center.gltf",
+      "source_sha256": "f8cedba4713a7a4aa8edd437c2e9e2d8c6fa47f1e0a0bb309633eb4a82ce4bda",
+      "buffer_sha256": "2759ad2718aa0116d1e6a15d06bd9fafc49141c0252e3072b1de12271fb4fb2e",
+      "sha256": "880be84f1c2a51d7211bc6bdc822e26037151cfb20f2acb1d3b23daa79c87207",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-brick-l-v1",
+      "member": "models/Cornice_Brick_L.gltf",
+      "source_sha256": "12c77529633e0d85ba23a6d2613e3da7dde649b16315d4012b135fa596fe33a3",
+      "buffer_sha256": "16ad7ca6369237311d718b5c6354549353398415c7bd9f39b8c17638355a4dea",
+      "sha256": "9fbdc55d63a0d08b777ddd28f85e11d18961b1f10930008eee7bd8429fa4b536",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-brick-r-v1",
+      "member": "models/Cornice_Brick_R.gltf",
+      "source_sha256": "191fad1026eb9b71c36fae1cd1b87bf1faa2b32e73e73f3f3e9f9190ee67c633",
+      "buffer_sha256": "14b0b264ea9ba0e703f4de6a3c7085320dd7138cef888e850751fa901996517e",
+      "sha256": "68086e1357b80a19069fff1463e52e04a1494ea925c63718ba37f45f7f84aeb9",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-metal-90angle-l-v1",
+      "member": "models/Cornice_Metal_90Angle_L.gltf",
+      "source_sha256": "630644d85454ba856b33b4043309a5ef209fefeb661fe3a110be228b40eef388",
+      "buffer_sha256": "803e27bbc308e7657faa585584d0c68b707af7d3468776f5fbd127628694cd33",
+      "sha256": "2d3d9bb0eaeee44f0e243d996fa332251717592e1cb81fc66907cd4d87a6cf41",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-metal-90angle-r-v1",
+      "member": "models/Cornice_Metal_90Angle_R.gltf",
+      "source_sha256": "7f378e0c1623f4fd39d3525b306f0cdcbb64e583b0a9becfdcaedb8e55ad0097",
+      "buffer_sha256": "50f3d951cfdf6cfb53f272a0584a6d5c7c05e719b18ddc13947094617acecbab",
+      "sha256": "098db897cb4f8a57feb5ced06d38d2fbe7bd72fd29788318b23a4fe61670cd01",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-metal-center-v1",
+      "member": "models/Cornice_Metal_Center.gltf",
+      "source_sha256": "1236201007c5bc6ccdcdb26dd7f91ecbc1c2649717c9133c5f9d130498ed02f6",
+      "buffer_sha256": "7ef67e718e81968e0ab046a997d5005526d24fc303ae915b9bab841623b3c27b",
+      "sha256": "8bc98b850e782f110333ed984d899df32e119167e565902e77d2cdea622b9671",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-metal-l-v1",
+      "member": "models/Cornice_Metal_L.gltf",
+      "source_sha256": "5918991e5377e88ef685985151462f42e2d7f82dcf0a4d2b128c4bab199feecf",
+      "buffer_sha256": "8f09eec0dbc98fb3c9431420b5f51b0d0df819ce17f171fe4b9389cfba8e8f42",
+      "sha256": "b9a1171199cbb7685a9352e8d16a39f03fb56eccfd7ddd31f74e8871e7722676",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-metal-r-v1",
+      "member": "models/Cornice_Metal_R.gltf",
+      "source_sha256": "b79f169bc1ecf3df3e493bcc190035ef54ee8bdc8990e658b23b37ae6b0a991a",
+      "buffer_sha256": "3510d3804bc07f6f39450eba44fcb07eef8c5f0b16850e37cd5776a2e4ffb008",
+      "sha256": "df62b5d4a5be57fa73821b1cf2ed61a63665d1ebaa7f8a89a722d948b9625536",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-trim-90angle-l-v1",
+      "member": "models/Cornice_Trim_90Angle_L.gltf",
+      "source_sha256": "e65f3ed661893f9f1faa404d05fb2dc8142ac31d8776965f1ebeb99c9d2cb793",
+      "buffer_sha256": "4802ff7c657fdc004bf3c000ad4d2b14227828a67f2e8ea9e07be827cc164457",
+      "sha256": "349bfebcd0c24efd0c019825386f50bd8be32d142e547ad91fd967541c9d1231",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-trim-90angle-r-v1",
+      "member": "models/Cornice_Trim_90Angle_R.gltf",
+      "source_sha256": "31bf4927a639a34ed44861b1cdb07b6b2dec6325a5d7704f0ed3da46f47d54d1",
+      "buffer_sha256": "d2d37e85f2a1ee2cf54176db81fb5f51c7c0bb2f60c762ba032405afa2b8be95",
+      "sha256": "f5b6f86e8fe01f9e7dc0e6a919636f188974799bb3d96c3e053e9570a344a916",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-trim-center-v1",
+      "member": "models/Cornice_Trim_Center.gltf",
+      "source_sha256": "47659e38b63af28e92fca15deedb10d9715ef04a9c572def6ce3f4fe33a0d7a3",
+      "buffer_sha256": "ea818dfa37288175f7e2b9dd8431bc2505144b516e7a72d0481865d6ade81aeb",
+      "sha256": "432b02f19373674784ae7dc991a533cffb1b152c14ef3d9a878baf12a6e27751",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-trim-l-v1",
+      "member": "models/Cornice_Trim_L.gltf",
+      "source_sha256": "e64d8c4ce62b88ce3ad301ed5f0b80dc024de6bfa5334134709270d7e9f66629",
+      "buffer_sha256": "974d25a3d6f29e7851de17db814ea8bcd09e8e4b6dba15141baa33a04984282e",
+      "sha256": "dbc3f11968ed9bac2ec455a3f31fd84e8b192a1e793ce2fbb50ce05e37fb1c56",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-cornice-trim-r-v1",
+      "member": "models/Cornice_Trim_R.gltf",
+      "source_sha256": "bd4ea7c1f9759dc28707285b2c8085db7b771c884b17c081a3aebc8973945a6a",
+      "buffer_sha256": "384f33f7eee0eb7496d513a1da721de6e755016f541215f0a3ad42a042406459",
+      "sha256": "cb3ed67b9a4c983e6e4f175de74819540af68ef7bde4d9e7f158c4146181f4aa",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-arrowforwardleft-v1",
+      "member": "models/Decal_ArrowForwardLeft.gltf",
+      "source_sha256": "f70f9ceb224ee5b36d9ee152446fed55a0b826e8ac095b890805d18516674dcf",
+      "buffer_sha256": "0bd81b0d0c84068e754c3e967a124e17d0bffd95a0fa958eafae4115d52d9a36",
+      "sha256": "c35ecd8dcab41a0b38c9fb7ecd50f30fbf91eebea295c1ec9898a077e0391b52",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-arrowforwardright-v1",
+      "member": "models/Decal_ArrowForwardRight.gltf",
+      "source_sha256": "ca3030c39ac8fd8c7837aa15145ea458074f2757c74206839df328cc198e77c4",
+      "buffer_sha256": "b38e18d68168bab1f9b7da76ea1884613ce959aa09ae220d2b23eccdaf570979",
+      "sha256": "fdc27d71f8b026b087fe97b5b4901f35d183a2efc0e388ab76d057011ec27b17",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-arrowstraight-v1",
+      "member": "models/Decal_ArrowStraight.gltf",
+      "source_sha256": "65c65b2ed6885a2e6a8d4aa7c0a024a6ccd612ecbef8f1045334b96af44a8bc9",
+      "buffer_sha256": "b8483b899291629b843e7921f338e64d0610482e4dcbd916d6d14353f99c93e5",
+      "sha256": "d28b160c60c49a922c812fb0bf298cb166e013dd88d664ebbe0bf74824258dca",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-arrowturnleft-v1",
+      "member": "models/Decal_ArrowTurnLeft.gltf",
+      "source_sha256": "37598b4a62e3c39640b1b9e80fec8fb6614ff9e4aa27a4f8d7ee724734235510",
+      "buffer_sha256": "ab8c5789e11b582b600f65652c8c66546d1faba18af8f464dbf2f18dc13c0e5d",
+      "sha256": "7c731d6ea69ca6734dc1f786398ba05bf1de171533d119c6e30a22c3a14244ff",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-arrowturnright-v1",
+      "member": "models/Decal_ArrowTurnRight.gltf",
+      "source_sha256": "015e2918cc0e8e1300bc266a39bd0cb2b7f13d27d7c7eda59a0f9c25092a3f3d",
+      "buffer_sha256": "e08839f48d8a52b1d9cb2241d2bb3248b3dd398734ab9e8b29b4fb4245711e67",
+      "sha256": "5e0fdd73a8986ca6ef3b83a04ae53229bc3fff7bb05dd7ecb56e6fa0e72ff694",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-bikelane-v1",
+      "member": "models/Decal_Bikelane.gltf",
+      "source_sha256": "bafbd13458174cc8f19adf49d14c06247171a791182733e926f7bcf5fb4195a8",
+      "buffer_sha256": "fb7e93f04dc266887bfdcc9d7e74a7b9faa6e1ad8c07c9e3efe9cda2ff79d458",
+      "sha256": "12d377dd7e118d8f52abf86e0850cbb2a7fa434039b70f40db0f036df1e38305",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-brokenline-straight-v1",
+      "member": "models/Decal_BrokenLine_Straight.gltf",
+      "source_sha256": "290a8713dba9cd0fcead5400453a42244cfbecd48318a0e9c164b7bfe86e44ca",
+      "buffer_sha256": "20881f24ce840570fd59189ab873268fb8eb72414ba53a11ac1f4772d94a841f",
+      "sha256": "b4ca82436b78dd39fcd80cc3e3b37a15aac5f71daf40c4da521c37cb6d9f5802",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-crosswalk-v1",
+      "member": "models/Decal_Crosswalk.gltf",
+      "source_sha256": "a53b089510d2e60968642aef6bfe05ff3a1f5144e95476fd0efe26c5a471e96e",
+      "buffer_sha256": "d2830f63d0487f0d67db64ee0b1c94e718bf4bdbb89285d336b3d57ae3e12a1d",
+      "sha256": "b4797039a1994edaf48922d4cd3f40825e79a1d109bc2191d703e5956bc204ff",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-crosswalk-wide-v1",
+      "member": "models/Decal_Crosswalk_Wide.gltf",
+      "source_sha256": "b6d728805f27604d74b3ac188f72985068a877ce848884f632e25d8a84218f39",
+      "buffer_sha256": "6318f94da7fb5529f9485b06cd7569fb2615870363fc2ab846634fe9ea37ffeb",
+      "sha256": "11a0e1a42a852ed016e611cbb34e81936b67c3a19da4dcdf638ec043d2a78be9",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-curve-2lane-stripe-v1",
+      "member": "models/Decal_Curve_2Lane_Stripe.gltf",
+      "source_sha256": "8ced25e0421592a9739f9d9e657dfc76d15851528c744db51d1c17bbffe8b4ee",
+      "buffer_sha256": "53ac670b3fdeaf6b55e801f9acc3c8e9ca8e24695f2e961ef0c322997acd0b23",
+      "sha256": "e3652d1180f16508c885d7c1e10611d06c328db8a61faaade6f4d1f6f7446cce",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-curve-4laneshort-v1",
+      "member": "models/Decal_Curve_4LaneShort.gltf",
+      "source_sha256": "ab522ea9879e7b19aa721935f2e6d5c0ec62c52fdab0e3c6ac52920d809c6079",
+      "buffer_sha256": "2b7641c7b9a0aa5927e2f5ed9cac9c90ceeb7e27799680965ff3a501a33242f3",
+      "sha256": "07d335e496a9b4214e1b66afcbacc463d5a34ac1bf1386c54c18e22cd13c5a5d",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-curve-4laneshort-doubleyellow-v1",
+      "member": "models/Decal_Curve_4LaneShort_DoubleYellow.gltf",
+      "source_sha256": "8d5e5f5755a69144ab9db9e10914446e74aa69a4db173e6a18387cd7c9c3bddd",
+      "buffer_sha256": "d6d686673647f6ab827c412d92f1284acb42081b989e0c35e2a32bb1937f604c",
+      "sha256": "f06110f5b2372d4c798b7056c28f82e95b9040be73c2fb2a01496dcf112d5d79",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-curve-4laneshort-stripe-v1",
+      "member": "models/Decal_Curve_4LaneShort_Stripe.gltf",
+      "source_sha256": "7a878f987b80bb50277e38749939ef8c5997e82eca14e77a32ef30f4ecd5b58b",
+      "buffer_sha256": "28a1f522866ded3073d89b58f960fde11dcbf1cd8238a16579e9ab320e862fa8",
+      "sha256": "452d5e56c796179479f9e04830cf71768a78c5075c7080e5f61c278a2c8cf087",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-doubleyellow-straight-v1",
+      "member": "models/Decal_DoubleYellow_Straight.gltf",
+      "source_sha256": "9b71a518cbdc61351095736355946000aaf68e4d330cd6ed4f7180d31b435790",
+      "buffer_sha256": "c9712444e0e0d760680b795265127021ce78480e24c457c6a9c2fc1ab9f6dd5d",
+      "sha256": "e7d9a1570ea59a63c9b8208134a1a56fe4191dd4a63bcd24ef60069b62f3b043",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-only-v1",
+      "member": "models/Decal_Only.gltf",
+      "source_sha256": "1455454b57a78da6f9d3f793261e98a6be3f74303ef684ea4c42b1e4dd7fb256",
+      "buffer_sha256": "192750b4b643de4894f09bc3b74af8a63bdfc06f4a7cdf450485c9edeed7c6e0",
+      "sha256": "397251e0022e4fe550e0741fa7348d72c46b28bb9a8cecf553679cac8176bec2",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-slow-v1",
+      "member": "models/Decal_Slow.gltf",
+      "source_sha256": "03f4d05ce21807a0c42b1acab5f0470aa31f966090d5a2eb92a96a9ad93061da",
+      "buffer_sha256": "8f6cd7be5f64dbbfb59bea9880750f6c4cb728da94278239cc7c2f34be40a4e3",
+      "sha256": "4a9b6a54affdb3668e130ae1bffc935ecfea96e83ecc397e2883b5fd2d44f800",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-decal-stop-v1",
+      "member": "models/Decal_Stop.gltf",
+      "source_sha256": "b8f1108b9724989cd86d022709b1eda2da148c83d1a8cd8f2f036e37ce625de2",
+      "buffer_sha256": "7f7e92ab9e250961c0eb93d65a1ee2dd4c6e260bcf414e73fdab42cf1f59a5cd",
+      "sha256": "8314071fd8f0a65f4727c3cabff9448bb1c52e85732d495e1f6eddc33c107521",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-doorframe-metal-single-v1",
+      "member": "models/DoorFrame_Metal_Single.gltf",
+      "source_sha256": "712a57f6361e1d6a7cb5287a81cb79e73db76f183b32014a7209d1c67c0eaf2d",
+      "buffer_sha256": "516af4807c1cf2d85559a6c9815e36c30ce49b4b823151cfacfabc85c1f5d79a",
+      "sha256": "01d847049cace2f8de3e639d21e0672ddee2590dc1fa141011e2dd46777b6e35",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-doorframe-trim-v1",
+      "member": "models/DoorFrame_Trim.gltf",
+      "source_sha256": "ac467c4095dcf2bdb8383589956d40103ebbf65b8519cfb510c4b2c4930a1824",
+      "buffer_sha256": "6226b14e10451f341840e03e890c71074c655a69b73fafcc776c71f4a3d8d6c5",
+      "sha256": "4d86c7a171e624ad224a32ddb399400938a814a6456d6b73dd74b330d4c6567f",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-doorframe-wooden-v1",
+      "member": "models/DoorFrame_Wooden.gltf",
+      "source_sha256": "ea286afd0430a84121406bb1be6d262e79e8dd4970aef5ac357b8d33ecac6f5e",
+      "buffer_sha256": "e6502296fb3e77aa8a0611b4d920cb8128f96676e46f39c7b1b367e280c95084",
+      "sha256": "79f7e3f02340683397b3a0130a4702b793879ae869ffa2246a043bfa1a2cb6b4",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-door-1-v1",
+      "member": "models/Door_1.gltf",
+      "source_sha256": "f3ab5cc52fb0517de51a7c9923ce0079f10d736eab0524a1c2c61952b72b58b1",
+      "buffer_sha256": "c8a8b6fff86908c332600edb91596a3e1135975ef61fb07e861f6be3aff0560a",
+      "sha256": "df3b232d0d08c3cc84ddc09568ec76574e4dc64f09ba8a6339b8da3a3e1127e7",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-door-2-v1",
+      "member": "models/Door_2.gltf",
+      "source_sha256": "ef53a73cb3ba6aeea0412972c9211a5f6524b3957b561c47ca5991f61395e7eb",
+      "buffer_sha256": "d9331e9bc042befeb72ad244deddff7ead2de1a164ff801d79763a396c196342",
+      "sha256": "526e09a38f2d358810dc41121bce842882e7ad2201c06052e38be00f9a52757c",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-door-3-v1",
+      "member": "models/Door_3.gltf",
+      "source_sha256": "90c07e09c83b746f3d2c558a9150daf954ef3ae21754f02b3e53c18ffcc1c5a6",
+      "buffer_sha256": "037d08964c53a761ea685a490144f44ea424407576e4b5bd9ee3c08634e0e76c",
+      "sha256": "095d23e551a6bd77e2af6782ea04b4e97a233c40fdf5bb701f03e8dd91fa435e",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-entrance-concrete-2x1-v1",
+      "member": "models/Entrance_Concrete_2x1.gltf",
+      "source_sha256": "a9eb27549b3df03f189ad2439184cb7a911e9b48e02bce2e293543e6f89a422c",
+      "buffer_sha256": "4cae6cee53e17cd547e52fecbdfb6be69be7fedc8126dc5a15b9ab6c61f95fbb",
+      "sha256": "1292883f8209b0e225c737a651f76d0f018ced09409b891131e633ffa7b10dad",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-entrance-concrete-2x2-v1",
+      "member": "models/Entrance_Concrete_2x2.gltf",
+      "source_sha256": "cabfb16d1a8e1c4aa4cf333b49a40b49680f5bdc755a243164be4e6ae6ac605b",
+      "buffer_sha256": "08fd277d0b98f6566c64460c4f7178506a3d2059de0160cdb3c679eb680b7ab1",
+      "sha256": "1817435e072ecb2bc60d59832db85c2df0eeef2c0946d3904de108ccc7595e25",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-floor-2x2-v1",
+      "member": "models/Floor_2x2.gltf",
+      "source_sha256": "699dd55eb9220f93d3a84888ee900e155134be972c6942e99a2988972ac55f28",
+      "buffer_sha256": "45bec7350e6100257d11e52921a92a0df581d31172c5342b20318b559ca31ecb",
+      "sha256": "ee84d20cac0b5bd1e2d95e4eebb987dd3b95f7de7443103110c4a5443a7e597e",
+      "textures": [
+        "52ba88ccfd35f072a51d.png",
+        "a01f57e2976d3af21a59.png",
+        "95008e79cdba191b525a.png",
+        "e4de917d2506bff4b17d.png",
+        "697276f680b34d6321e6.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-floor-4x4-v1",
+      "member": "models/Floor_4x4.gltf",
+      "source_sha256": "6ec3e6412c286abab1bc4237f4218cf922a46d66ff9d0b336f7b41f5fb07edee",
+      "buffer_sha256": "89716ad7749ffb93c3d3615cfb1ced474ae27c6df3e844fafb2ebe111fcd2892",
+      "sha256": "be6e788a00d1a405d6a7f532ece426b6a457d22467363e15ef42027dad937a78",
+      "textures": [
+        "52ba88ccfd35f072a51d.png",
+        "a01f57e2976d3af21a59.png",
+        "95008e79cdba191b525a.png",
+        "e4de917d2506bff4b17d.png",
+        "697276f680b34d6321e6.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-floor-inset-v1",
+      "member": "models/Floor_Inset.gltf",
+      "source_sha256": "8ba424e3c3024f1b8d9b0c5a52809842ab2278eb5a456282f989abf5d9239615",
+      "buffer_sha256": "cf4f9462fce98e96ecfda01758304105ad00fb31810a9135012b2d2a436d0ab4",
+      "sha256": "57009e421f5e7ab18e2a90925673a4ad5495429361cf6004c3be34fd69f5ac25",
+      "textures": [
+        "52ba88ccfd35f072a51d.png",
+        "a01f57e2976d3af21a59.png",
+        "95008e79cdba191b525a.png",
+        "e4de917d2506bff4b17d.png",
+        "697276f680b34d6321e6.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-column-bottom-v1",
+      "member": "models/Metal_Column_Bottom.gltf",
+      "source_sha256": "c4f0e247f66a76e1217606fccda0fb86c35fc2ca3ac7f26e127f7898e50fabf1",
+      "buffer_sha256": "e6748124610892b08c0184db2a1d667d96cbb3f9e2adbd357ae67200595da187",
+      "sha256": "a78281cc84c1b2280d3ef1ee643c95a1279f377b9c169a914fa41bf498ca9038",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-column-center-v1",
+      "member": "models/Metal_Column_Center.gltf",
+      "source_sha256": "6d1196af9507e19cc00feaf79fe437591d5b06c470a9e0643cdb4623204da80e",
+      "buffer_sha256": "3e0a958b7e527d4304cf14598ef14977528d63963bbf5a68ac46678b73e4fed3",
+      "sha256": "8ba800dfc6a22dd0cb1c74e5909d2d80c0ec629a5760c3f7014ec7cb36928194",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-column-small-bottom-v1",
+      "member": "models/Metal_Column_Small_Bottom.gltf",
+      "source_sha256": "22df4ee76806b4c00ede418e79655d5b5b519705eb05fb1c3b422b6494bbd221",
+      "buffer_sha256": "918e7351c076ab021080346ecc1c78482f7f138b84386fc75aaa8eb64ca7845e",
+      "sha256": "dd2abbf1547540cf8dd2ef0e5758ed7f0a670bd4730db39beac3fc972e164c6f",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-column-small-center-v1",
+      "member": "models/Metal_Column_Small_Center.gltf",
+      "source_sha256": "8cd269db0f45ef45745cb508910e92012fc028c8ce05efd7c493e7e60c5668e5",
+      "buffer_sha256": "8d7d18a89100cfe3c6d2ea853f6e10f9fe13b77e99237fd234c4fc1bd4f9fb65",
+      "sha256": "42b320cb9ed9d95c98d8436395b986b7abadb4c254512a5a6878eb3119280b65",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-column-small-top-v1",
+      "member": "models/Metal_Column_Small_Top.gltf",
+      "source_sha256": "559a2350e79c9e0308b411f82ef3c9b4ad7d27c80b3ead762f20b1bb528039e8",
+      "buffer_sha256": "0743022ed46e581d989dad0dd01eccff3c5151abcefac98650628b211e3dc2ae",
+      "sha256": "306adc1bf1161314e462108aa6d3538692c9d9abae02b7f4755b774de5667f56",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-column-top-v1",
+      "member": "models/Metal_Column_Top.gltf",
+      "source_sha256": "5ab10ea189bda9f9d5271d7a2a7182328a9488591c87ed0302cbcdd1112f2312",
+      "buffer_sha256": "6f0d95ad0378cabbc5b61211e19949caa97668b8bef538f54f7b635a23cd0fa2",
+      "sha256": "66af101691cc7fd2ce3aad530d739d51ef02be495fdaad874b0211e4fa7a751f",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-firstfloor-wall-v1",
+      "member": "models/Metal_FirstFloor_Wall.gltf",
+      "source_sha256": "577397e62a8fb3cca68b07474ab3d0d062769699275ddb9cb81902f3d1f7d15c",
+      "buffer_sha256": "d48f180d3f7ebe16a13db0f3aa196aed40a8a07c1ec36e9e70f1122314571ae1",
+      "sha256": "3acada25f2595764d1ceae2d27073154146a0cc29e0ce8d1f77b9e5f085387a8",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-firstfloor-wall-1-v1",
+      "member": "models/Metal_FirstFloor_Wall_1.gltf",
+      "source_sha256": "f11f1e9413f5f8c19bb33e8aee703d47d3ce02c51674bccb0835f265b4fbef3c",
+      "buffer_sha256": "6dccb78f817f03f921d125848470458050b5da6e0f20b65907bed3a7c543f44f",
+      "sha256": "cdb0c10921a065260e79e6bb9fad18411fab32b7cdbb4446d39a2e9995a894a6",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-firstfloor-window-v1",
+      "member": "models/Metal_FirstFloor_Window.gltf",
+      "source_sha256": "b435c2f760dfca1bcd7a78fc5041fea417ae05ebf010314f1a0ed8f2c06bd2a0",
+      "buffer_sha256": "9bf54a1a568d6c2f2c6965eda5c1830e7376e84c62aff6a4e0e3df4dc0c6572a",
+      "sha256": "74ed1e87bb75f0232521f31711a6dd6ca8c8aac6d0342d23ebbdad54075a7d1e",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-fullwindow-v1",
+      "member": "models/Metal_FullWindow.gltf",
+      "source_sha256": "0383cd1646d3f6024d3c8eea9ee6e190384a322f3641eaae4f4f96eed79e78f3",
+      "buffer_sha256": "5986f859976c39141d3fc99f4ea0956ec89ce67df2c657e02b12cbc2870055b3",
+      "sha256": "f91c2fb876ba2c024d8ee571ccf4618a01ef73c386dd048fafc79694262e0739",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-plain-1-v1",
+      "member": "models/Metal_Plain_1.gltf",
+      "source_sha256": "2d87637d5e821cbf2bf16986bd5a466bec4bc8f82d1caf1a0db03485a8e83b2a",
+      "buffer_sha256": "39fe7fe467d6b17bf6cfe8bc308bf10ae8a64769f7df9690407814a486aab398",
+      "sha256": "b10ba4e4a592ade54dc1535f42fdb628cf9d2e5e2690807b906205ee72f285b8",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-plain-3-v1",
+      "member": "models/Metal_Plain_3.gltf",
+      "source_sha256": "56d3c805fcb14e6b59f90f4a0ff485c5fc22de3c59d226f417c349beceb4efc2",
+      "buffer_sha256": "94a852cc914f7f84a9f1d9d63f1a43294228abe01075233c329143392d7f0425",
+      "sha256": "991dbc3207575898f254e72f8cbe968641b67b5283b28a5d96ad91c7b0d1ce36",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-window-v1",
+      "member": "models/Metal_Window.gltf",
+      "source_sha256": "58429720e0b3be72d22e403fba4c4eb34357cc34ccb95696480ae28181eba49b",
+      "buffer_sha256": "a3214c95ecccbb9604e2eb0ed417148753965c0e4eb4ad1cf93d51326c61158f",
+      "sha256": "d6871c32629abb3b6f6ed3f6873c1eb887fc73527fceabe2e38a1c4082ef45f9",
+      "textures": [
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-metal-window-half-v1",
+      "member": "models/Metal_Window_Half.gltf",
+      "source_sha256": "a8be0cd32cdb6b953a7b37275d24c3a0bc3da2743782846e38cd0f1cc59d10a9",
+      "buffer_sha256": "a5ebf4c237e70d845931c4c6ad2cfe1f7b89eedef3364ba5a7ca2184d05db4a1",
+      "sha256": "909c9189a924230d0b226c1bde3422429a6ba1a295cec7450eab2c61a4332f5d",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-prop-acunit-v1",
+      "member": "models/Prop_ACUnit.gltf",
+      "source_sha256": "39676160d433e0087f8068a9dd8afadcae17daa3147ab8f325e80b42c098f2a2",
+      "buffer_sha256": "71c8dcc458ec8fa31ca7c3f391b1b95dc17864c6bb5c1addbdde899849c3324a",
+      "sha256": "0ca6d55ac7e504b2e1aacc83b4f711f536b2ddf626967ce24e78066d301816ff",
+      "textures": [
+        "c1aa6b307d47386b63e7.png",
+        "528cbe672c62384aa3ba.png",
+        "c65b673f871e6b4b2fa6.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-prop-bollard-v1",
+      "member": "models/Prop_Bollard.gltf",
+      "source_sha256": "cef1bb216554d18064809d9c65ccf88c42e7cf926036a03c91f9fad0600d9664",
+      "buffer_sha256": "53b7227fade437ae5066359170e88fbcb537f9e96773a6c1ad0fb2bcc0f92125",
+      "sha256": "ee6bfcd6789046b271c02fa5c93ee5bc7756445b4a20da45a76507f60abb4a90",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-prop-drain-v1",
+      "member": "models/Prop_Drain.gltf",
+      "source_sha256": "de6bd69eb4fee5950b080bfcf620a2bbae27bfe47eeac3aec84ca23ac99f7ec8",
+      "buffer_sha256": "a5ba2a9331e2ac60f1083d05d9707373f49052362509720943d2dd978b0845bb",
+      "sha256": "412ac7a8fe8255981af0754f9b99661360e6e5d4a825c83108c05e59f3c9c0ae",
+      "textures": [
+        "c1aa6b307d47386b63e7.png",
+        "528cbe672c62384aa3ba.png",
+        "c65b673f871e6b4b2fa6.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-prop-manholecover-v1",
+      "member": "models/Prop_ManholeCover.gltf",
+      "source_sha256": "f47c64b7aa3569b3ee6d6dd4331437bc1a4e03bdf6f9e03553a76a3acafa53d8",
+      "buffer_sha256": "de8edeb728cac5469eea1e6e3fed6fc0f4afe875d7c416ec14dc03886650daa7",
+      "sha256": "ff0c10761f9f6b8d0fac3989f36362440a2e4e67e766d050f862618bc4571281",
+      "textures": [
+        "c1aa6b307d47386b63e7.png",
+        "528cbe672c62384aa3ba.png",
+        "c65b673f871e6b4b2fa6.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-prop-planter-single-v1",
+      "member": "models/Prop_Planter_Single.gltf",
+      "source_sha256": "e43859ee404a9aadacb289ce18c3ca0bca5e804f8d25d7c571f605f12acd093d",
+      "buffer_sha256": "9350eb1b2bf17f057c8d57b9a59de8dc0c4c0bf8ec3580bba13fc7d0f9016e91",
+      "sha256": "faa3890c648fb0d3d10f802eefcae1b77eb40705138c348b2b368a2b5ba1e893",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "88958149742c2ebf8447.png",
+        "bcb7b1d7bb9801aae257.png",
+        "a2803d1ce2d6ccfdd089.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-2x2-v1",
+      "member": "models/Roof_2x2.gltf",
+      "source_sha256": "4845410baa0213a9aa242636ba1f1689bd7267692d9d8e0984393f6e470b2ca1",
+      "buffer_sha256": "286c4a4634d66bb39c7ebd868e8cdcc3d1845a1e92362136e0f4f073f9e3a58f",
+      "sha256": "547c68f83ec293a050833dd977b944958abb55bbe336a8984862b2fc0d1f5353",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-2x2-90angle-center-v1",
+      "member": "models/Roof_2x2_90Angle_Center.gltf",
+      "source_sha256": "d49449084de16e470437ff821b2a39c355be3422626c2b3a457c7d6f8cd7209c",
+      "buffer_sha256": "a3675ce26420c2aac2a89b877f9b7786cbda9ac8f32a6c0c0b80c5343d088d58",
+      "sha256": "c1842e4148e34810abcd0d34c6a39d12a0440838579095f2b089fdc4564380a1",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-2x2-90angle-l-v1",
+      "member": "models/Roof_2x2_90Angle_L.gltf",
+      "source_sha256": "77f74f62e84c515259f3e12cae357fd60ced5c990a0dfde8f60242b5dc120425",
+      "buffer_sha256": "8159865dc12204f5f775fa9eb8a9b9eb5e5d5e4486dc7cdc618f2fd72f93efcb",
+      "sha256": "a8cde3fc75ccdbea4a410e1b4aa7fcf279967a25ee7c6d6cfe55e3fab5465c7d",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-2x2-90angle-r-v1",
+      "member": "models/Roof_2x2_90Angle_R.gltf",
+      "source_sha256": "13394e78c27de50ecb09527626b58293072844c8916269028b0f1d9be65ac95f",
+      "buffer_sha256": "29bf995359e52bd6c20fc297f89e033e10ee13a98d7a399e6cad6989b00292e9",
+      "sha256": "ce6008131599906e3e2c20a97983ce98d961c239a64550ec4efbf885694a4475",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-4x4-v1",
+      "member": "models/Roof_4x4.gltf",
+      "source_sha256": "e5aa5bee61374a0d3e50d667bebd1bfdc9a77454105c88934833ec31b8bd5eda",
+      "buffer_sha256": "2ca354edd1a5fb4959f463fcd7fd29778d5807e9970daef0131994b2e84b93d2",
+      "sha256": "cd776650c1fb585efbbd482a00fd69018e8ed1a2858c8b4db3c3bed6dcfdd224",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slatecornice-center-v1",
+      "member": "models/Roof_SlateCornice_Center.gltf",
+      "source_sha256": "18d61890d0d992878fdc5c85df9f770b413b152b0d212191accebcfcfe46c3e7",
+      "buffer_sha256": "4966df93f83778cd8e0d65228fa4bf8dc35cb221b9bace2c7c6bece4ac5036ff",
+      "sha256": "db0245db7fea846173c234317817477bddf1945bf267626d36f4025ab711daac",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slatecornice-corner-v1",
+      "member": "models/Roof_SlateCornice_Corner.gltf",
+      "source_sha256": "b756b95da755b082fc04a958b1cc133b828cca48e89448be0deb02c0640ed143",
+      "buffer_sha256": "273de7c2b4e55918c40977ea5adee45d465b8e335972f41ef66b1323e6c05cdb",
+      "sha256": "518dfa93c49a012739644feb9b9c629600f84f4d0de566a6bfa37b59ccd0c40f",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slatecornice-innercorner-v1",
+      "member": "models/Roof_SlateCornice_InnerCorner.gltf",
+      "source_sha256": "f830cbe2cc0801edd3ff54d9851914a188c637160b67107e39ec656913a1402f",
+      "buffer_sha256": "04f88264e2ef943dd1aa35482d6d2bcf45fa6ba713740f9453012b148b679f68",
+      "sha256": "57ed795bd9f5820f4e42deeed8c1eb28e141b8ec7ce41e75df6783661e7924cf",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slatecornice-window-1-v1",
+      "member": "models/Roof_SlateCornice_Window_1.gltf",
+      "source_sha256": "4054933520480912f883f8b5cd250446e8a342624bf770f15a8107e301077f90",
+      "buffer_sha256": "41ddd9a5d2836896f58d580ae31743f2714fdafa76ab56a45242c8df9b07fe14",
+      "sha256": "1e34757aa09340d2993362b440849a7934a6e797552bdace4acbd3786f5d34c3",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slate-center-v1",
+      "member": "models/Roof_Slate_Center.gltf",
+      "source_sha256": "54b7ee28c1c3db361dabeb5959536a77d3aa97a2e51c7b5d86fc5391d0a0ec3d",
+      "buffer_sha256": "77d8241fa9bf7233a975618f51035cd204dfec7a46352720d59143fa6e08234a",
+      "sha256": "4e79734bd85305198f132e7b559ef3e38fb644f53806ce5877ae515e804c6b26",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slate-corner-v1",
+      "member": "models/Roof_Slate_Corner.gltf",
+      "source_sha256": "e912d8a7baab7b53530ed5cbd566b7437c4ae78987cc2d04ca33c81ff336ad5a",
+      "buffer_sha256": "8b5f986d0a0af83827a8a84cd9ef189a6d70a20a6256801daecca8ab963f37b5",
+      "sha256": "71dffdd953cd1e5a66026b68a546860daea561f7e9daf0eb5a14671bf44b167d",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slate-innercorner-v1",
+      "member": "models/Roof_Slate_InnerCorner.gltf",
+      "source_sha256": "bac5e1809d70a7f0a861c2a0ebaf79f3eea420313edf385e71443d0969c9c600",
+      "buffer_sha256": "8c863fe4c1cc4b2327f0ccc549380d9a3e9c830eff2e376caf0e3feee7c19d1a",
+      "sha256": "dd50a6860cc33c2e4a4c6dd4e9af65ce4f8a0b178277afb51a431a2041fe5012",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-roof-slate-window-1-v1",
+      "member": "models/Roof_Slate_Window_1.gltf",
+      "source_sha256": "f22b27aa27585847065c1234facfa0f73ef48f6f6d598e36d2d15b94827dc405",
+      "buffer_sha256": "68fe7e781e53937eb59fde40c86265c6241514bf02f587a12c8a1cf65fc65f61",
+      "sha256": "e83de9f4c671e90f775ab7d16cbb5c299894fbb1edbda9e4dc69c341da57714d",
+      "textures": [
+        "cd5cb711b2cc4f59a846.png",
+        "2057fecd5f405c56adfc.png",
+        "7e8bafdd2a33af3d5ae9.png",
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-corner-flat-3m-v1",
+      "member": "models/Sidewalk_Corner_Flat_3m.gltf",
+      "source_sha256": "fa3b54ad53df23e10d7df1479063c62b9b466beb1200547bc28599958a1edd59",
+      "buffer_sha256": "7a35abe9d699556718cd0b49317140231f069ebd893486bcd2f73ba89e9c8ffd",
+      "sha256": "c7285dd86c32acad6f37f39b744b9727e0599a56af64e4cbe4d9e5ed13538b04",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-corner-flat-3m-stripe-v1",
+      "member": "models/Sidewalk_Corner_Flat_3m_Stripe.gltf",
+      "source_sha256": "99f107191b032330693a679e8a18f679666749c27dd10117cfe09e8360f33374",
+      "buffer_sha256": "ab8916db75268964b5b5bcdf14379eabb2dbee7fed0a9ccb1315b51f5c24954d",
+      "sha256": "e08f2628909d330ce0331c56d49d7cf9ae9a9d9e33832b2a3f4092f6a20f819d",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-corner-round-3m-v1",
+      "member": "models/Sidewalk_Corner_Round_3m.gltf",
+      "source_sha256": "fcc980c817478a4b06c7a82b9188e443d791e97959fbc197683a33fd18c78f13",
+      "buffer_sha256": "dae8b8c25500ff0510a4dbd9623fb9f4be153e076d948c7f57eef998127e3eb7",
+      "sha256": "47cc7a40ed3780633c3081c3c1dd516e4f1efbfe50594fdb356469cda6f5369c",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-corner-round-3m-stripe-v1",
+      "member": "models/Sidewalk_Corner_Round_3m_Stripe.gltf",
+      "source_sha256": "ae51d966f4c9ccad2a6f88770c6d0952e48e66b56e2f5647606872719203a5cc",
+      "buffer_sha256": "83806df826ed159d9f627ca58225b4f33e15d1663dacfd46e5d5137ef9f01947",
+      "sha256": "b8d1db7509aac1afdc7df3df06f11bc013f58b00b2192e7825f4c51c26ca01ed",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-nocurb-3m-v1",
+      "member": "models/Sidewalk_NoCurb_3m.gltf",
+      "source_sha256": "03acb1f6439218779b9e8f528062d10ff2768b1a69c3ed7cf12bd6cd144a3a9d",
+      "buffer_sha256": "a9d21b06fbef9f1a588759d5401bc32bc9ffd4e8dcd9fdff34c87a2f87b442a1",
+      "sha256": "f4bb54509bdf53d230776c2023332e98c67dd18ab9936b355e863050af0160fc",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-planter-v1",
+      "member": "models/Sidewalk_Planter.gltf",
+      "source_sha256": "571cd48ff0c40db118c0485c362f35da864a8e716c26542f945e331ef8640142",
+      "buffer_sha256": "43679701cfeaf2d06d0be191c296e01421a099194158b448d186b7662e469c26",
+      "sha256": "d4dc0da4c467babc8775635b757bbf62ca15768f0b98c059ec8f4c1b65c4c5d4",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "88958149742c2ebf8447.png",
+        "bcb7b1d7bb9801aae257.png",
+        "a2803d1ce2d6ccfdd089.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-straight-3m-v1",
+      "member": "models/Sidewalk_Straight_3m.gltf",
+      "source_sha256": "7df115f8250bf1273f3537f7a508558c64fb4dcd57cb4b0bb7ffffaa44203597",
+      "buffer_sha256": "b160eeecdefe135d61edd91391bff8c3f60a40499b555d87b2ae4e1008527649",
+      "sha256": "c932738e37b77deffc799335fe1d5fc5fcff03a8e2a3d67804469ca6bfd1aba4",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-sidewalk-straight-3m-stripe-v1",
+      "member": "models/Sidewalk_Straight_3m_Stripe.gltf",
+      "source_sha256": "2065f39cd49624dc4ffb05c412272b7dd36b2d43d27b4914642ecdde55218ae7",
+      "buffer_sha256": "23ecbed604e255d4dc7c6cec293f388b9d25278fa5a912c771a55b235e4df03d",
+      "sha256": "7377cc77c40e22d766259bab0d4fcfaadfda0e76272b5963211969515af765c6",
+      "textures": [
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-stairs-entrance-concrete-v1",
+      "member": "models/Stairs_Entrance_Concrete.gltf",
+      "source_sha256": "75a750bd5f80faf5c05b0b976e3ed67472d22102b3b39c5fce81f723e7b2ca4b",
+      "buffer_sha256": "324b94af265d614751154bb21d60cdcf6a32b3f9c0d52690a07b71c352875463",
+      "sha256": "cfd5cd2c61ef459949630e7b005b0ddd3ac09d0fe1d7714a5e4ce579a0c31af9",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png",
+        "e4de917d2506bff4b17d.png",
+        "697276f680b34d6321e6.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-stairs-rails-metal-v1",
+      "member": "models/Stairs_Rails_Metal.gltf",
+      "source_sha256": "7c67267d377f3f508f607584065a3e039089b69b93b303024713ae703d6579ea",
+      "buffer_sha256": "fb958970f01b27c795e6d9f44398a6b2abcb9b4cc131d9cb4bada6865b398273",
+      "sha256": "b9faf93587201619c4e3965b7e7542465da5d34dbd79540c11335e49ab971d54",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-stairs-rails-metal-straight-1-v1",
+      "member": "models/Stairs_Rails_Metal_Straight_1.gltf",
+      "source_sha256": "27970ede40d97eceb3d62c2d14ab5f16768fefaf52a3c3e937add8cce94d801a",
+      "buffer_sha256": "808dc9e62c4ab249330838f1a9defe5dd64395f9d70eb8ab6f13bbf39674c6a2",
+      "sha256": "1b0e589072fbf475a9ca70fdc9b7798b795ef994114357e190ab0986e12414ca",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-stairs-rails-metal-straight-2-v1",
+      "member": "models/Stairs_Rails_Metal_Straight_2.gltf",
+      "source_sha256": "1819f54ef8a6bf932048ffb2a10f40fd54963be1992ad8ad6db07e935d4d992a",
+      "buffer_sha256": "d51419c4e483b7aa2a35fcf5b9b76635d11f9af60e5bb3b4dcfd97ba7e777023",
+      "sha256": "a0d5718284aa37e7181d7b3d80880f5049aec32bbe0fca63eb67536aefb4e7c5",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-2lane-v1",
+      "member": "models/Street_2Lane.gltf",
+      "source_sha256": "b14121980de20dee11ace09283c6aa122be04bcc4704ec72d2f729ef50b80f1a",
+      "buffer_sha256": "f01d04eeb99a1bc486703e27f8f05e3976a73c08493b828ed9e680e68c6a6b43",
+      "sha256": "4d84d6721b3e7370ce90b3a9611ea88ab645a38d04283608cf6accf4f08934a0",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-2lane-nosidewalk-v1",
+      "member": "models/Street_2Lane_noSidewalk.gltf",
+      "source_sha256": "f458041dd3c2a16ebd7bdcb9e1e7a11475ab1c9fc6567a7f931ee047d27a1081",
+      "buffer_sha256": "630238dffe8b151f98be6f3a1b7269e2d7ba7e4ecdddfb10e8a81a6aedcf5d65",
+      "sha256": "fe835638391dd3d5d77646cb1634d143955b3bb3dff0f6a92c50f44a1f5e5730",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-4lane-v1",
+      "member": "models/Street_4Lane.gltf",
+      "source_sha256": "9bb314532d775713e4043d31ec2ef01482944ba15786268430662e656d80bc46",
+      "buffer_sha256": "f3ef1b10390061bdcc73902e89f41350401945fe32e3a0336bb65f58c889cc3b",
+      "sha256": "8fbc05484fd9b1b6bea4ebe1ba14dcafc97b69293e2939f50b40ca6a33122a6c",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-4lane-nosidewalk-v1",
+      "member": "models/Street_4Lane_noSidewalk.gltf",
+      "source_sha256": "3b310d72b9e264769a6327b095fe4bf43a9758b192531041c1a54bce50f76be7",
+      "buffer_sha256": "f1a09d1804280cd7af279b7449db697b846da91520b6afad0d63284b6cfb68d3",
+      "sha256": "05882f8308852d6b95b67278115d57ca436b254833050713394d736b3efbb757",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-4wayintersection-v1",
+      "member": "models/Street_4WayIntersection.gltf",
+      "source_sha256": "61d9d26462f5a340b6e05a64d13af2ff07a980067e30a10426aa8629db27809e",
+      "buffer_sha256": "b26844243cf82d51f1106308b0bdbcf4c53ac7e1f093c7187e479c690712b193",
+      "sha256": "8d44fc5cc1071c4d20645c943a2099c342956308c67036971eca9c46eb0be00c",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-asphalt-6x6-v1",
+      "member": "models/Street_Asphalt_6x6.gltf",
+      "source_sha256": "ec6d92cea372359855949e55b15c443142e8512e8d46968d1b8c25613e77f465",
+      "buffer_sha256": "37cb73c307fa6fa6362851213241b960cf3924b8449791320487092eec3c4d11",
+      "sha256": "4bcaa080c300d26330d13465f9fa5693b6db36289fe6487b981e664ea13e0ee3",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-asphalt-9x9-v1",
+      "member": "models/Street_Asphalt_9x9.gltf",
+      "source_sha256": "b3d3e1083be0c2d5700c67196f351bf78fbcd8ebae4da6b322c8a2fe4c76955f",
+      "buffer_sha256": "737147fb2cf691dc7847b794d8f53331f7f53892c2252cf2be7892fe4a19ed12",
+      "sha256": "dace4b9c81d2d4f8e234c16ae5c492c9ed9f73de375efc85d16ab468c8beb4ea",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-asphalt-curve-2lane-v1",
+      "member": "models/Street_Asphalt_Curve_2Lane.gltf",
+      "source_sha256": "e3cf6c7dc841753b385a964fb67d9623c7ae51e41d7d5e308a56e80f1d5f4a9d",
+      "buffer_sha256": "1f77ccbdca57dc5884975dff472df6be6785ef5a34311857258b867209794ab4",
+      "sha256": "3669d444df1d5a3b1ca0d7579e8ef7884ae1bc3fe930e55dcd65458261be5b5d",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-asphalt-curve-4lane-short-v1",
+      "member": "models/Street_Asphalt_Curve_4Lane_Short.gltf",
+      "source_sha256": "b9bd0f1ffc6cd119c46cd0fa57e97928aa2389cc87066fc56644a9e346f8894e",
+      "buffer_sha256": "31adb0618b4e1c468651efcab1ec549ccc49101ce821e01828d879901989173d",
+      "sha256": "3a6969eff44e822a3e315b243c344ba16f41ce25859474bf66565efc46ecaf93",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-curve-2lane-v1",
+      "member": "models/Street_Curve_2Lane.gltf",
+      "source_sha256": "6e9d979d3fd3b2a7e954c714f0eeec8e2dbb97183304909281dbd08963ff89be",
+      "buffer_sha256": "29d029524454ddaade769a0b1f000080d38979c60bb4c25cc479093ec12099a6",
+      "sha256": "4edd8c1e7925151905d071fe5c4b5cf9aafed4ebd45d5c032f126194433c0726",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-curve-2lane-curb-v1",
+      "member": "models/Street_Curve_2Lane_Curb.gltf",
+      "source_sha256": "424322d9ca03ac72a3ad7a2d32e1e6a665d35f2cbe1343975c6fae691a01abd4",
+      "buffer_sha256": "d563b5cb640a41eb8564742af4b65a7217be263d1a7346d72fa6766daf67667c",
+      "sha256": "e51b397a400edfb8d1690d3009e41c719ec3e92e37bc3ed87c1462b51e0c000a",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-curve-4laneshort-v1",
+      "member": "models/Street_Curve_4LaneShort.gltf",
+      "source_sha256": "d010ab49bab03fd3f780c5ec8b15fbc2104ebd53d284130cc983ad17a87bc47b",
+      "buffer_sha256": "23af139eb0734b882c79126694e9e495d92a9354b361ca5b42228cdc9d5f0724",
+      "sha256": "f93303d4f1f6baeb89d311f4d2c56f3e6b426cf2bb4264b5108c827150fb2f78",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-curve-4lane-short-curb-v1",
+      "member": "models/Street_Curve_4Lane_Short_Curb.gltf",
+      "source_sha256": "b3cacca85bf4cc3255a287db8a2e10d33ab3061c8df0eb3831f5b0a1ca034bbf",
+      "buffer_sha256": "8babb9e800f7d97289c1a31e589ac4450a5b03e39f1db17067d38513d8fb890f",
+      "sha256": "f194ea68f867add599d113e858599726c6a1e8e9ef6351a698b7f8b1729649d7",
+      "textures": [
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-street-tintersection-v1",
+      "member": "models/Street_TIntersection.gltf",
+      "source_sha256": "412ef7f3e4e0ca9e2e679fdb3f37028a4ed34b645a06d38a1705426c4205a1c7",
+      "buffer_sha256": "740c56eeda980f416505bdf4010e9d45ad60e314d803c0b238f30680cc3c5304",
+      "sha256": "7f6f3e290eb837b78ab8a66bd4c2707d7e751153e5bcf02610f915b6d53d7e92",
+      "textures": [
+        "e4de917d2506bff4b17d.png",
+        "a37ca932c4287a67d9cf.png",
+        "be17636c061a7c6c4f4b.png",
+        "90eca7571c910f713952.png",
+        "93f95a96c32b27820c59.png",
+        "adae656323f15cd2c3f1.png",
+        "c4d35f684d20c47f199b.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-90angle-topcover-v1",
+      "member": "models/Trim_90Angle_TopCover.gltf",
+      "source_sha256": "f59458f8a51c7d71d3f188c1091873d1057a19493c628489ebe16918d4d1267f",
+      "buffer_sha256": "293df0f97faf6f94b572b0e2690bad236ba3b06e364cffef8df9e80131f05609",
+      "sha256": "4885b6792ca9c8765722ee8113dcf2240839aa9ef82f16f30f78077885cea597",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-column-bottom-v1",
+      "member": "models/Trim_Column_Bottom.gltf",
+      "source_sha256": "c00de80e4df89d3e7e0854b6a3a92991b92e64a27b39f96695abff25d6239b10",
+      "buffer_sha256": "9256ad009d182531b1b77f6740d57f08b036cceebbed82301f714ca5809d4d11",
+      "sha256": "32fd7a282ef5cb00d14c02a481beda9af7547f3af7d203c9775ca65da1c5018a",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-column-center-v1",
+      "member": "models/Trim_Column_Center.gltf",
+      "source_sha256": "668a1cd83f55b743859c98d3ef1a7c0b5e0b608e92af495e11630568714aba88",
+      "buffer_sha256": "823bb979d1eb78647647b8900204e03acc21d034e0c06eda3e69368170486631",
+      "sha256": "d7615c7a544c801d8f9bf8e800f7d0adec3c96969874953c80fbe5a377de8070",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-column-top-v1",
+      "member": "models/Trim_Column_Top.gltf",
+      "source_sha256": "2da28ff420d6886ae03d544ce3d9554da944df72a5be7ebc7e141d67128d2b22",
+      "buffer_sha256": "bfd203a326d45adf646b4d9b63d47a73afc92175d6bb901b86ea49caae6d5788",
+      "sha256": "4c1d5f990735129400d7e4688b0439bb8a4a0e39e1e811f6418504ee1f129d6a",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-corner-v1",
+      "member": "models/Trim_Corner.gltf",
+      "source_sha256": "bff97157ed956285cfdbbbeb6e67c7aadf86905402ce986d5d9c813caaaf2f37",
+      "buffer_sha256": "70437a6a1dec0b2a277fc08362c1bfb4fdb4de66a304e2ddccebdc7c9b45e58b",
+      "sha256": "89d1b87688969b73b650db3d1c7d58afca3f06013082895cf0b8fb5ebc563e67",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-firstfloor-wall-v1",
+      "member": "models/Trim_FirstFloor_Wall.gltf",
+      "source_sha256": "4b962cd5016f061ab2fab21acaab36aca2158f7ef50bdf76d80597220d990b4e",
+      "buffer_sha256": "911ac30b25d7fcdb3990c6db23d932040d53ee390a73c3fe210bf130319adaf1",
+      "sha256": "73dfcc6340e911770f14bdff6b33a883149a2e19dbdfeb407b3429c9a718f99e",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-firstfloor-window-001-v1",
+      "member": "models/Trim_FirstFloor_Window_001.gltf",
+      "source_sha256": "543ab64cb246991f8268e16854e02d50cc3fb9f16a7cdcc2865caaf7b50f6f38",
+      "buffer_sha256": "f399e311565967fda33f8dd010831b71fcc5f143a39ef4d9851d5aae40d25649",
+      "sha256": "eab411f098075baedef5aa284558a2468c069488aa128479cf944fcc64c14069",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-firstfloor-window-columns-v1",
+      "member": "models/Trim_FirstFloor_Window_Columns.gltf",
+      "source_sha256": "20ce4400d0ec4ba75b0bafa5b176a595c98be94a9b07b7feca0fed405888aabc",
+      "buffer_sha256": "aa64ea656cd4d885ec1cce0f7229140d2aaeee7929c9ef5fda09369086186368",
+      "sha256": "baa2e17a78dcbb9170c5f18bc29f8fd75a8b4d54d4d54b712799db5dfeaef13b",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-plain-3-v1",
+      "member": "models/Trim_Plain_3.gltf",
+      "source_sha256": "9de12108f2fcc7450c664293aa9adb8ea92e31f0001e29735b28178b6085b2e7",
+      "buffer_sha256": "46a1aa5467decbc6aede1fec8ead0c609ef7cfdc6b929774d319ee88a2f11bc2",
+      "sha256": "200f8136abecb9ff931957efbc2263dbb4a41aa0a38c8f2bf863833d132f6c2b",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-wall-guard-v1",
+      "member": "models/Trim_Wall_Guard.gltf",
+      "source_sha256": "18475fad009f754eafd6007d5fa38ff13401a6e119f0e2946f5887dc57d5d9dd",
+      "buffer_sha256": "1cc722bb3145bfe261b004d63dd9eea8418ecb35fb07fd4f28382052f1fb2458",
+      "sha256": "d9bdd3df2d9935b115e7d3c0b467c9947e2f2e9347e655b2802ec4aa846a505f",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png"
+      ]
+    },
+    {
+      "id": "quaternius-downtown-trim-window-v1",
+      "member": "models/Trim_Window.gltf",
+      "source_sha256": "b985ce8c960bfd39861063dbd6b30ed19972da70063ce2919e110b6b4e6983b7",
+      "buffer_sha256": "9bbf05ce0ae134ba9b07da45250a5320b33250160507c3b716058b2bf18c0520",
+      "sha256": "762e107c2ae549dde6c3139f9e7937f8b8133ae1c781fd430ed68f13a19af5b7",
+      "textures": [
+        "95fa43093067956fa6e2.png",
+        "c3334902f8315783477e.png",
+        "52449f201ad3cf606a2e.png",
+        "147f14d7f665d2598d0d.png",
+        "ea85bfc02c4c807265a8.png",
+        "dfba8a1da5ca7dcff1b7.png"
+      ]
+    }
+  ]
+}

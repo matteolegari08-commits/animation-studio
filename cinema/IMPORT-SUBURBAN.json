@@ -1,0 +1,247 @@
+{
+  "source": "https://kenney.nl/assets/city-kit-suburban",
+  "archive_sha256": "5869c35cf30b1c87bdb2d197b6d325eebadd2ef08ea27f04797e8e08d77a9a39",
+  "texture_sha256": "9b5de86078c25ef02351a80d35ff3c978693a1044565b73eedd9ae9b5b80665d",
+  "models": [
+    {
+      "member": "Models/GLB format/building-type-a.glb",
+      "original": "49f32e20b9dcd24b1c8f6d6488807b8c8cb684cbb595bfb0bb36ad903e470faa",
+      "sha256": "c9a2751a753d178577580f5ccc62944ad8f9252564e758e31e3fb9e5ed15c72b",
+      "reused": "kenney-house-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-b.glb",
+      "original": "a964a10c51bb334be677657fd8fa483531974dd15b4243575990192818e2300e",
+      "sha256": "f9afd0f5b44f371b08dd515c5a1cdcbfcf8c8b7181feaed040cd8f4f45fbd89c",
+      "id": "kenney-city-kit-suburban-building-type-b-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-c.glb",
+      "original": "86a69f30f1a09461283e158514945ae5cc9d56357b0ddc83a9a3f0eecd113591",
+      "sha256": "554f82156171a20eb17703b5507e9d37c6120d0aa13aa32be1ceb341180b213b",
+      "id": "kenney-city-kit-suburban-building-type-c-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-d.glb",
+      "original": "a41cd28265b2b224e700373c3a8356562619699998b7fa4d70ed41de629a6731",
+      "sha256": "5177ec032795b47bef9c506284265941a55a13906cfd14e681c63e2f2afbee00",
+      "id": "kenney-city-kit-suburban-building-type-d-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-e.glb",
+      "original": "9ec43994c8c332b1ae5b058d8b9646255831fd91047c1a35b1fc1ecae4c082fc",
+      "sha256": "31e6a3c89998e0f4b6f9cacd305cf97b40b8bd68e19adfe07c032306081b64ca",
+      "id": "kenney-city-kit-suburban-building-type-e-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-f.glb",
+      "original": "6f778f50d7f03c86f9a018e428cf8ffdd9e918df09954c0651d1c9559584a22b",
+      "sha256": "489997574f13e06302fc15200f5f208f3f7aad41b085ac6b46a2bd1b9147943c",
+      "id": "kenney-city-kit-suburban-building-type-f-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-g.glb",
+      "original": "f497a7bc3a8e6b6273ba99f090042d1cfb3141da57d3c51998c57a479a0ece11",
+      "sha256": "030ac7d0992a172f97cb831fb7895f624b2b1cf7307b51962917e901f7fa18b5",
+      "id": "kenney-city-kit-suburban-building-type-g-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-h.glb",
+      "original": "b8b8eb7a50f85fa20b4862723e133157f553d69a0daad39b850ddbd2099ebb84",
+      "sha256": "1b2573dd4164efeaa1225fe6b0d563e726e8a2d0b65bc718321602324bfd246e",
+      "id": "kenney-city-kit-suburban-building-type-h-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-i.glb",
+      "original": "798bb0f1eb644b64a19584e6765da23750f04a86c3703704ce56bc63e5512b39",
+      "sha256": "31df9b255d10094a45df26c601f53c6cf77154bbc63d330d0a956cf09d13461c",
+      "id": "kenney-city-kit-suburban-building-type-i-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-j.glb",
+      "original": "fbdce9cb6bb6cf60a861bab36a896403aff604afbf2cb2b86676ae6f49fa2de3",
+      "sha256": "cd0abeb22d22f27fa5a6ac22367d0c83d77dcba24b50654096248de2e64ff841",
+      "id": "kenney-city-kit-suburban-building-type-j-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-k.glb",
+      "original": "c1b819a526bbcf9663bc40c98e22337cded7fff7c50c14679132d5d98d75f583",
+      "sha256": "a6f7e201bb91351b0928cc6e103d21220804ff36f077726b214f1f49c82edaaf",
+      "id": "kenney-city-kit-suburban-building-type-k-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-l.glb",
+      "original": "5f03bf2e65a3a795afc18f7e56a5da891908d59d937e660be8478b66905d2cee",
+      "sha256": "8f0230d1d7e2ac28117fd8e43ded27d23021301a16576581d5ec894e1d5aaca7",
+      "id": "kenney-city-kit-suburban-building-type-l-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-m.glb",
+      "original": "36d31f4e45498f6229805b6a7a1577ef00230daeea4c6a4469481e9d5a0fdb7c",
+      "sha256": "f75d75024794ffbddcc997708e575c7fdab9efe00edf3900de978dfe01cbb52c",
+      "id": "kenney-city-kit-suburban-building-type-m-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-n.glb",
+      "original": "f2a29ececcca4a27bbef187caba0e7bb0e35de7a0de9742a8b8440ce6874c48c",
+      "sha256": "ad736d94c879fd50d98b86622be82cde69e4c6c344567244f270b2a05f50d6d2",
+      "id": "kenney-city-kit-suburban-building-type-n-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-o.glb",
+      "original": "aa256fa55613bb4c5fbdf379123454e4f98cde4d07a68bc826bb143d287ae0c1",
+      "sha256": "1850c754a3ae23484542056436c6bc13a007b7467b11547a6f27cbc76e24ec44",
+      "id": "kenney-city-kit-suburban-building-type-o-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-p.glb",
+      "original": "561b2eff15bd2bfe2799a8a049cafc70a1c7bfb6e35f3b2a4d95c8f4f376458c",
+      "sha256": "6ddc09b4ff9f70e379aaeeb870bb7f41cc17311ca3a21a3c1e03e16112b33f6f",
+      "id": "kenney-city-kit-suburban-building-type-p-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-q.glb",
+      "original": "9b56037cab0de804e308766cc5e69b95b3576ffb444084c9016a0748cbcaca04",
+      "sha256": "6f7e4042f57312cc21e8f90a49a07a09ce0cfa2f7cb88d9b13130ee4f62d6850",
+      "id": "kenney-city-kit-suburban-building-type-q-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-r.glb",
+      "original": "9b76ee3b9061b680ca14fd8cc838d1d5ca91b959e02833254f15d9236b8b20b7",
+      "sha256": "a07305762ec229219a6c872702166c3760f744329ae300d1c527a68cd29807e3",
+      "id": "kenney-city-kit-suburban-building-type-r-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-s.glb",
+      "original": "56dfd278f10bea2546cb0946f48659dde5876bc9ce100ea1fbe37c0cc94bf9e6",
+      "sha256": "3462034ddbc53535f4a73ff3c6a305a9dcd4b0cd61666d922987e6af309e26d7",
+      "id": "kenney-city-kit-suburban-building-type-s-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-t.glb",
+      "original": "3b729b473fc995a632ebc4d96cc8f18ef9d43bdc1a6c26010a02ec0b298c34e7",
+      "sha256": "96ec67836bbbe3f0185635a52630d8b7b0c240ecabcaacb8198ec9c79417c585",
+      "id": "kenney-city-kit-suburban-building-type-t-v1"
+    },
+    {
+      "member": "Models/GLB format/building-type-u.glb",
+      "original": "fb259246fc73bdce626eed8b7167d5e97bd63651890551661ec4507311eba279",
+      "sha256": "92626382f20a7f025ac4688ee6350b9adb1eb9a8bd51efead13965357337e52e",
+      "id": "kenney-city-kit-suburban-building-type-u-v1"
+    },
+    {
+      "member": "Models/GLB format/driveway-long.glb",
+      "original": "d6fc46e8a5363c87b616eaa65c5dbcffa9026b8af47f979dc6c38cfa91f53459",
+      "sha256": "70f85bcf9dbe64bb676cba37a331a88740b214cbf64b38b56bd092d41bf5da9c",
+      "id": "kenney-city-kit-suburban-driveway-long-v1"
+    },
+    {
+      "member": "Models/GLB format/driveway-short.glb",
+      "original": "7c7e81602cd6b1024fc98f3f32803db2e21222a3e30cfc838fb7f2282f593823",
+      "sha256": "64a74893956b698e8c3465d8b9a66297303cd2355d0be3840c9148d419699a37",
+      "id": "kenney-city-kit-suburban-driveway-short-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-1x2.glb",
+      "original": "54dd8d87f4ee0fd4d945b694a10a74eb7b20b1bd7468e09fd21fc32fb2b78397",
+      "sha256": "0562e15c7eae182b345bfb3b03507c35a6b717cf7980f97141e819c09ad7dbff",
+      "id": "kenney-city-kit-suburban-fence-1x2-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-1x3.glb",
+      "original": "b4f1b79a844381c29199df417dc4fe17c2eaa1b8aa719aaaa24a7f61687a3ca9",
+      "sha256": "3f3bb9084f1dc037a506d5a1bcf77ab23e3b8b32f8cb9732acd4356ec09a538f",
+      "id": "kenney-city-kit-suburban-fence-1x3-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-1x4.glb",
+      "original": "f63d17e1bb8f83416cffefdc0a90615ddd5b2cb69d8ea721cebdd663f9b2c4fc",
+      "sha256": "55cedf608905eb5db45a6759ddaa91f290d9a54e684ef22c9437f40b395e5797",
+      "id": "kenney-city-kit-suburban-fence-1x4-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-2x2.glb",
+      "original": "91862d7ee50b70763b45498fc61401cd3a7f150d337b0815d50b9ce2e2dc3612",
+      "sha256": "56acb85eba2358a4e2f5337b881fcd83e302d12f226c17d80dbbdb100abe7fde",
+      "id": "kenney-city-kit-suburban-fence-2x2-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-2x3.glb",
+      "original": "1a8270c40f650c9a2e58785945aad457fd58d42cc979b862b347e05a5f0a2f6f",
+      "sha256": "a17da2c9c980dbdeaf062404652a8da1ab82c4c146f1002dd2981fc4c896dccb",
+      "id": "kenney-city-kit-suburban-fence-2x3-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-3x2.glb",
+      "original": "a14090e53a25bc55bede6197edd39983519d995aa831ff2f640d4d636d090a2b",
+      "sha256": "cbb7237a2131c841572170dd8b7e639198aeda5ecfa2798ce1dee2aa081d457e",
+      "id": "kenney-city-kit-suburban-fence-3x2-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-3x3.glb",
+      "original": "8b4f5c808ea8fdea656bb79171cf489bf469a295cdb737c449ed8d387b5242e4",
+      "sha256": "285b75dea673692da1412fa7fd53bca69fdbd0c5393617762eb9ccf19d764d5e",
+      "id": "kenney-city-kit-suburban-fence-3x3-v1"
+    },
+    {
+      "member": "Models/GLB format/fence-low.glb",
+      "original": "fe0272d73820bb4c8db3bed408a28cbd5c042da1373142bd13122a1ac9d1a168",
+      "sha256": "989a16cd8c1ff842d07e05ac46157279960e0dd33c34ac8d4e8aa5cc782578e5",
+      "id": "kenney-city-kit-suburban-fence-low-v1"
+    },
+    {
+      "member": "Models/GLB format/fence.glb",
+      "original": "073bd2000ac51879516d49f835d5156dac4d5038085380b1232858fc3f562d02",
+      "sha256": "80ad048268c3fb16de80b9adf756e91f937731d0a0e848c3e436d56b64befeb7",
+      "id": "kenney-city-kit-suburban-fence-v1"
+    },
+    {
+      "member": "Models/GLB format/path-long.glb",
+      "original": "af6869e19f9922e84df23a48795618f03565587dc2c397bd84cf1f066cfa39d5",
+      "sha256": "13cd2509e8ae1db1d0c408abcd107709f3256a52673aa538bffa49d961e65490",
+      "id": "kenney-city-kit-suburban-path-long-v1"
+    },
+    {
+      "member": "Models/GLB format/path-short.glb",
+      "original": "0f657ebadf8c56adcd54335b8da2e54120f539918ea50509812731790ef99c2b",
+      "sha256": "57af70789785ee4c7c2817af9da7e2c998ff5d8247a1316de63cbe3995b5cc6c",
+      "id": "kenney-city-kit-suburban-path-short-v1"
+    },
+    {
+      "member": "Models/GLB format/path-stones-long.glb",
+      "original": "cbd73ca5746f2290f44a2e1fc6f0759076c2c5fcdb3cb3f1e3acd74d5751d114",
+      "sha256": "609b34dc6f1d85e7e2bd3d7e82b72c2e995421fec529e3782a91a6608ee15f5d",
+      "id": "kenney-city-kit-suburban-path-stones-long-v1"
+    },
+    {
+      "member": "Models/GLB format/path-stones-messy.glb",
+      "original": "5493589dfac443ecbc0ad5563d9bb98edcefdaa972a0dc65fa65575609fbcd92",
+      "sha256": "be9488110bb0abf946aa6612e6059f52de0c8b0f5596af3c2704d7cacd43127a",
+      "id": "kenney-city-kit-suburban-path-stones-messy-v1"
+    },
+    {
+      "member": "Models/GLB format/path-stones-short.glb",
+      "original": "63148e02c35d4ad249ee1dcbb0c5ee921cd719f501b25eb8b66bc0e1b20ce28c",
+      "sha256": "f2923e3f1f72e94c0b5205a09feebe8cfaafad59970f792a4146c2fe7da1061b",
+      "id": "kenney-city-kit-suburban-path-stones-short-v1"
+    },
+    {
+      "member": "Models/GLB format/planter.glb",
+      "original": "a876e87d908f0397dcaf94b7705835447825c4c5b39195319535415386542c17",
+      "sha256": "eab85fd04e2b8ed0b6fca072dfa621fc337a80ea5397ebd3a39afa660b71ba1d",
+      "id": "kenney-city-kit-suburban-planter-v1"
+    },
+    {
+      "member": "Models/GLB format/tree-large.glb",
+      "original": "16d1f95c149bc727a953a473cf20bf21de9bf1a88747c4f9d2eeb4ac7d43e291",
+      "sha256": "79a3571badd86d9fdc60d77e1be5162c9b6aea285217851e16d7048d0a62f082",
+      "id": "kenney-city-kit-suburban-tree-large-v1"
+    },
+    {
+      "member": "Models/GLB format/tree-small.glb",
+      "original": "5f63359e5f392609d7617cc98070855ca1ffd4f4b4bc3978a5ff56ece88a58d6",
+      "sha256": "7693c25b69980f9ecaa959bddd57e12aea85e7b705bdad29d18fc969b4a2f969",
+      "id": "kenney-city-kit-suburban-tree-small-v1"
+    }
+  ]
+}

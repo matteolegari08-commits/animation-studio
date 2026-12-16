@@ -11,3 +11,6 @@ From repository root, read SECURITY.md and cinema/START-HERE.md first. Security 
 5. Liam TX3LPaxmHKxFdv7VOQHJ narrator/male; Libby ONj3VvKVfYlrWHLOjfGl female. Obtain approval before paid generation; cache identical lines, mix original music/SFX, verify subtitles and sync.
 6. Deliver MP4, offline HTML, source on separate branch and benchmark. Verify duration, frames, audio and offline operation. Record initial and correction render times, reused/new assets, voice calls and user-reported allowance. Never invent savings.
 7. Only after owner approval run registration manifest dry run then apply per START-HERE; test panels and offline build before merging. Never commit paid audio, masters or secrets. No automatic publishing.
+
+## Motion
+For Stickman choreography read cinema/MOTION.md and UAL.md. Keep clip IDs separate from model IDs. Use motion for optional blending, feet and sync with move on flat ground. Begin ordered actions at zero, override blend per action and check guard, turns and contacts on the actual character. Keep the legacy path for existing episodes unless revising their motion. Compare in motions.html and test the exported JSON in Production.

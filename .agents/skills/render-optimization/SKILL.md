@@ -11,3 +11,6 @@ Read SECURITY.md, cinema/PERFORMANCE.md and cinema/BENCHMARKS.md. Inspect curren
 - Use produce.py NAME --width 1080 from cinema. Resume only matching frame caches; audio-only changes may reuse frames. Invalidate affected caches when visual inputs change; do not reuse stale frames.
 - Verify final frame count (duration x 30), duration, resolution, sync and offline HTML. Record actual renderer, generated/reused frames, initial/correction render time, encoding time and total production time. Report measured allowance separately; unknown values remain unknown.
 - Compare like-for-like runs before claiming speedup. If tools unavailable, disclose untested changes; do not install anything without approval.
+
+## Motion
+For motion changes preflight both sides of each transition and contact. Seek the same instants out of order offline and compare frames. Measure horizontal ankle drift over identical support windows and trajectories. Report the detection method and sample count. Separate renderer submission time from GPU readback, encoding and mux time. Do not extrapolate the Blue Hour benchmark to other scenes.
