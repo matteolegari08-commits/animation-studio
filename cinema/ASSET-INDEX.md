@@ -131,3 +131,45 @@ Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColo
 - kenney-nature-kit-cliff-cave-stone-v1 — Cliff Cave Stone Kenney — https://kenney.nl/assets/nature-kit
 - kenney-nature-kit-cliff-cornerinnerlarge-rock-v1 — Cliff Cornerinnerlarge Rock Kenney — https://kenney.nl/assets/nature-kit
 - kenney-nature-kit-cliff-cornerinnerlarge-stone-v1 — Cliff Cornerinnerlarge Stone Kenney — https://kenney.nl/assets/nature-kit
+
+## Kenney City Kit Suburban 2.0 (CC0)
+[Preview](suburban.html) · [Manifest](IMPORT-SUBURBAN.json) · building-type-a = kenney-house-v1
+- kenney-city-kit-suburban-building-type-b-v1 — Casa B · Suburban
+- kenney-city-kit-suburban-building-type-c-v1 — Casa C · Suburban
+- kenney-city-kit-suburban-building-type-d-v1 — Casa D · Suburban
+- kenney-city-kit-suburban-building-type-e-v1 — Casa E · Suburban
+- kenney-city-kit-suburban-building-type-f-v1 — Casa F · Suburban
+- kenney-city-kit-suburban-building-type-g-v1 — Casa G · Suburban
+- kenney-city-kit-suburban-building-type-h-v1 — Casa H · Suburban
+- kenney-city-kit-suburban-building-type-i-v1 — Casa I · Suburban
+- kenney-city-kit-suburban-building-type-j-v1 — Casa J · Suburban
+- kenney-city-kit-suburban-building-type-k-v1 — Casa K · Suburban
+- kenney-city-kit-suburban-building-type-l-v1 — Casa L · Suburban
+- kenney-city-kit-suburban-building-type-m-v1 — Casa M · Suburban
+- kenney-city-kit-suburban-building-type-n-v1 — Casa N · Suburban
+- kenney-city-kit-suburban-building-type-o-v1 — Casa O · Suburban
+- kenney-city-kit-suburban-building-type-p-v1 — Casa P · Suburban
+- kenney-city-kit-suburban-building-type-q-v1 — Casa Q · Suburban
+- kenney-city-kit-suburban-building-type-r-v1 — Casa R · Suburban
+- kenney-city-kit-suburban-building-type-s-v1 — Casa S · Suburban
+- kenney-city-kit-suburban-building-type-t-v1 — Casa T · Suburban
+- kenney-city-kit-suburban-building-type-u-v1 — Casa U · Suburban
+- kenney-city-kit-suburban-driveway-long-v1 — Vialetto lungo · Suburban
+- kenney-city-kit-suburban-driveway-short-v1 — Vialetto corto · Suburban
+- kenney-city-kit-suburban-fence-1x2-v1 — Recinzione 1x2 · Suburban
+- kenney-city-kit-suburban-fence-1x3-v1 — Recinzione 1x3 · Suburban
+- kenney-city-kit-suburban-fence-1x4-v1 — Recinzione 1x4 · Suburban
+- kenney-city-kit-suburban-fence-2x2-v1 — Recinzione 2x2 · Suburban
+- kenney-city-kit-suburban-fence-2x3-v1 — Recinzione 2x3 · Suburban
+- kenney-city-kit-suburban-fence-3x2-v1 — Recinzione 3x2 · Suburban
+- kenney-city-kit-suburban-fence-3x3-v1 — Recinzione 3x3 · Suburban
+- kenney-city-kit-suburban-fence-low-v1 — Recinzione bassa · Suburban
+- kenney-city-kit-suburban-fence-v1 — Recinzione · Suburban
+- kenney-city-kit-suburban-path-long-v1 — Sentiero lungo · Suburban
+- kenney-city-kit-suburban-path-short-v1 — Sentiero corto · Suburban
+- kenney-city-kit-suburban-path-stones-long-v1 — Sentiero in pietra lungo · Suburban
+- kenney-city-kit-suburban-path-stones-messy-v1 — Sentiero in pietra irregolare · Suburban
+- kenney-city-kit-suburban-path-stones-short-v1 — Sentiero in pietra corto · Suburban
+- kenney-city-kit-suburban-planter-v1 — Fioriera · Suburban
+- kenney-city-kit-suburban-tree-large-v1 — Albero grande · Suburban
+- kenney-city-kit-suburban-tree-small-v1 — Albero piccolo · Suburban

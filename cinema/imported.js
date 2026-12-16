@@ -735,6 +735,279 @@ export const importedCatalog=Object.freeze([
     "category": "Natura",
     "license": "CC0",
     "source": "https://kenney.nl/assets/nature-kit"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-b-v1",
+    "label": "Casa B · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-c-v1",
+    "label": "Casa C · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-d-v1",
+    "label": "Casa D · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-e-v1",
+    "label": "Casa E · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-f-v1",
+    "label": "Casa F · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-g-v1",
+    "label": "Casa G · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-h-v1",
+    "label": "Casa H · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-i-v1",
+    "label": "Casa I · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-j-v1",
+    "label": "Casa J · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-k-v1",
+    "label": "Casa K · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-l-v1",
+    "label": "Casa L · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-m-v1",
+    "label": "Casa M · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-n-v1",
+    "label": "Casa N · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-o-v1",
+    "label": "Casa O · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-p-v1",
+    "label": "Casa P · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-q-v1",
+    "label": "Casa Q · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-r-v1",
+    "label": "Casa R · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-s-v1",
+    "label": "Casa S · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-t-v1",
+    "label": "Casa T · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-building-type-u-v1",
+    "label": "Casa U · Suburban",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-driveway-long-v1",
+    "label": "Vialetto lungo · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-driveway-short-v1",
+    "label": "Vialetto corto · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-1x2-v1",
+    "label": "Recinzione 1x2 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-1x3-v1",
+    "label": "Recinzione 1x3 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-1x4-v1",
+    "label": "Recinzione 1x4 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-2x2-v1",
+    "label": "Recinzione 2x2 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-2x3-v1",
+    "label": "Recinzione 2x3 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-3x2-v1",
+    "label": "Recinzione 3x2 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-3x3-v1",
+    "label": "Recinzione 3x3 · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-low-v1",
+    "label": "Recinzione bassa · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-fence-v1",
+    "label": "Recinzione · Suburban",
+    "category": "Recinzioni",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-path-long-v1",
+    "label": "Sentiero lungo · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-path-short-v1",
+    "label": "Sentiero corto · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-path-stones-long-v1",
+    "label": "Sentiero in pietra lungo · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-path-stones-messy-v1",
+    "label": "Sentiero in pietra irregolare · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-path-stones-short-v1",
+    "label": "Sentiero in pietra corto · Suburban",
+    "category": "Percorsi",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-planter-v1",
+    "label": "Fioriera · Suburban",
+    "category": "Arredamento",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-tree-large-v1",
+    "label": "Albero grande · Suburban",
+    "category": "Natura",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "kenney-city-kit-suburban-tree-small-v1",
+    "label": "Albero piccolo · Suburban",
+    "category": "Natura",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban"
   }
 ].map(Object.freeze));
 const catalogIds=new Set(importedCatalog.map(a=>a.id));
