@@ -7,12 +7,36 @@ export function compileEpisode(spec){
  const ids=new Set();
  for(const a of assets){if(!a.id||ids.has(a.id)||!Object.hasOwn(catalog,a.type))throw Error('Invalid asset '+a.id);ids.add(a.id)}
  for(const d of dialogue){if(!ids.has(d.actor)||!Number.isFinite(d.start)||!Number.isFinite(d.end)||d.start<0||d.end<=d.start||d.end>duration||typeof d.text!=='string')throw Error('Invalid dialogue')}
- return {duration,shots,preload:()=>preloadResources(assets.map(a=>a.type)),cues:dialogue.map(d=>[d.start,d.end,d.text]),setup({scene}){
+ const motionActions = assets.flatMap(a => (a.actions ?? [])
+   .filter(action => action.clip?.startsWith('ual-'))
+   .map(action => ({asset:a, action})));
+ let sample;
+ async function preload(){
+   if(motionActions.length){
+     const ual = await import('cinema/ual');
+     for(const {asset, action} of motionActions){
+       if(asset.type!=='stickman' || !ual.motions.some(m=>m.id===action.clip))
+         throw Error('Azione UAL incompatibile: '+asset.id+' / '+action.clip);
+     }
+     sample = ual.motionPose;
+   }
+   await preloadResources(assets.map(a=>a.type));
+ }
+ return {duration,shots,preload,cues:dialogue.map(d=>[d.start,d.end,d.text]),setup({scene}){
  const roster=assets.map(a=>[a,createResource(scene,a.type,a)]);
  return t=>{for(const [a,r] of roster){
  const b=beat(t),pos=a.move?.length?b.keys(...a.move):a.position??[0,0,0];r.root.position.set(...pos);
  const line=dialogue.find(d=>d.actor===a.id&&t>=d.start&&t<d.end);
- if(r.act){const clip=a.actions?.findLast(k=>k.at<=t);r.act(t,{mood:clip?.mood??'smile',voice:line?(.35+.35*Math.abs(Math.sin(t*23))):0},clip?.clip??(line?'talk':'idle'))}
+ if(r.act){
+   const action=a.actions?.findLast(k=>k.at<=t);
+   const face={mood:action?.mood??'smile',voice:line?(.35+.35*Math.abs(Math.sin(t*23))):0};
+   if(action?.clip?.startsWith('ual-')){
+     if(!sample) throw Error('Chiamare film.preload() prima delle clip UAL');
+     const time=t-action.at;
+     const state=sample(action.clip,time,a.style,action.loop);
+     r.pose(time,{...state,mood:face.mood,voice:line?face.voice:state.voice});
+   }else r.act(t,face,action?.clip??(line?'talk':'idle'));
+ }
  else r.tick?.(t-(a.start??0));
  }return spec.grade??{}};
  }};
