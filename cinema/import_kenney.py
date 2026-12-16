@@ -21,7 +21,8 @@ pending={}
 report=[]
 for pack,path,count,category in packs:
  url='https://kenney.nl/media/pages/assets/'+pack+'/'+path
- with opener.open(url,timeout=60) as response: raw=response.read(150_000_001)
+ archive=pathlib.Path(path.split('/')[-1])
+ with archive.open('rb') as response: raw=response.read(150_000_001)
  if len(raw)>150_000_000: raise ValueError('Archive too large')
  with zipfile.ZipFile(io.BytesIO(raw)) as z:
   licenses=[i for i in z.infolist() if pathlib.PurePosixPath(i.filename).name.lower().startswith('license') and i.file_size<100000]
@@ -46,7 +47,7 @@ for pack,path,count,category in packs:
    seen.add(digest)
    rows.append(dict(id=id,label=name.replace('-',' ').replace('_',' ').title()+' Kenney',category=category,license='CC0',source='https://kenney.nl/assets/'+pack))
    pending[dest/(id+'.glb.b64')]=base64.b64encode(data)
-   report.append(dict(id=id,sha256=digest,archive_sha256=hashlib.sha256(raw).hexdigest(),source=url,member=i.filename))
+   report.append(dict(id=id,sha256=digest,archive_sha256=hashlib.sha256(raw).hexdigest(),source='https://kenney.nl/assets/'+pack,member=i.filename))
    added+=1
    if added==count: break
   if added!=count: raise ValueError(f'{pack}: only {added}/{count} eligible models')
