@@ -10,7 +10,7 @@ export function compileEpisode(spec){
  const motionActions = assets.flatMap(a => (a.actions ?? [])
    .filter(action => action.clip?.startsWith('ual-'))
    .map(action => ({asset:a, action})));
- let sample;
+ let sample,group;
  async function preload(){
    if(motionActions.length){
      const ual = await import('cinema/ual');
@@ -20,17 +20,25 @@ export function compileEpisode(spec){
      }
      sample = ual.motionPose;
    }
+   if(spec.motion||spec.contacts?.length||assets.some(a=>a.motion)){
+     const {ensemble}=await import('cinema/ensemble');
+     group=ensemble(spec);
+   }
    await preloadResources(assets.map(a=>a.type));
  }
  return {duration,shots,preload,cues:dialogue.map(d=>[d.start,d.end,d.text]),setup({scene}){
  const roster=assets.map(a=>[a,createResource(scene,a.type,a)]);
- return t=>{for(const [a,r] of roster){
+ return t=>{const states=group?.at(t);for(const [a,r] of roster){
  const b=beat(t),pos=a.move?.length?b.keys(...a.move):a.position??[0,0,0];r.root.position.set(...pos);
  const line=dialogue.find(d=>d.actor===a.id&&t>=d.start&&t<d.end);
  if(r.act){
    const action=a.actions?.findLast(k=>k.at<=t);
    const face={mood:action?.mood??'smile',voice:line?(.35+.35*Math.abs(Math.sin(t*23))):0};
-   if(action?.clip?.startsWith('ual-')){
+   if(states?.has(a.id)){
+     const state=states.get(a.id);
+     r.root.rotation.y=group.turn(a,t);
+     r.pose(t,{...state,mood:face.mood,voice:line?face.voice:state.voice});
+   }else if(action?.clip?.startsWith('ual-')){
      if(!sample) throw Error('Chiamare film.preload() prima delle clip UAL');
      const time=t-action.at;
      const state=sample(action.clip,time,a.style,action.loop);

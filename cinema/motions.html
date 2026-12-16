@@ -17,11 +17,19 @@ input[type=range]{accent-color:#96efce;flex:1;min-width:92px;padding:0}#list{hei
 footer{padding:16px 0;color:#9eb4cd}#id{color:#96efce}#error{color:#ffc99a}
 @media(max-width:850px){body{padding:10px}main{grid-template-columns:1fr}#list{height:300px}section{padding:10px}canvas{height:390px}}
 </style>
-<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","rounded":"../vendor/RoundedBoxGeometry.js","core/kit":"../src/core/kit.js","actors/face":"../src/actors/face.js","actors/stickman":"../src/actors/stickman.js?v=ual1","cinema/ual":"./ual.js","cinema/ual-data":"./ual-data.js"}}</script>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","rounded":"../vendor/RoundedBoxGeometry.js","core/kit":"../src/core/kit.js","actors/face":"../src/actors/face.js","actors/stickman":"../src/actors/stickman.js?v=motion5","actors/animations":"../src/actors/animations.js?v=motion5","cinema/ensemble":"./ensemble.js?v=motion5","cinema/ual":"./ual.js?v=motion5","cinema/ual-data":"./ual-data.js?v=motion5"}}</script>
 <header><div><small>ANIMATION STUDIO　 /　 MOVIMENTO</small><br><b>Universal Animation Library</b></div>
 <div class="row"><select id="actor" aria-label="Personaggio"><option>Classico</option><option>Felpa</option><option>Giacca</option></select>
 <label class="upload">Apri personaggi<input id="file" type="file" accept=".json" hidden></label><button id="save">Esporta scena JSON</button></div></header>
-<nav><small>6 PROVE</small></nav>
+<nav><small>6 PROVE</small></nav><div class="row" style="margin-top:12px">
+<select id="transition" aria-label="Confronto transizioni">
+<option value="">Clip singola</option>
+<option>Riposo → passo → corsa</option><option>Corsa → arresto</option>
+<option>Passo → parlato</option><option>Corsa → pugno</option>
+<option>Pugno → reazione</option><option>Caduta → recupero</option>
+</select>
+<select id="version" aria-label="Tipo di transizione"><option value="blend">Dopo · progressiva</option><option value="cut">Prima · taglio</option></select>
+</div>
 <main><section><div class="row" style="justify-content:space-between"><div><h1></h1><code id="id"></code></div><small id="meta"></small></div>
 <canvas aria-label="Anteprima tridimensionale"></canvas>
 <div class="row"><button id="play">Pausa</button><input id="seek" aria-label="Tempo" type="range" min="0" step="any"><span id="time"></span><select id="speed" aria-label="Velocità"><option value=".25">0,25×</option><option value=".5">0,5×</option><option value="1" selected>1×</option><option value="1.5">1,5×</option></select></div>
@@ -31,6 +39,7 @@ footer{padding:16px 0;color:#9eb4cd}#id{color:#96efce}#error{color:#ffc99a}
 <script type="module">
 import * as T from 'three';
 import {stickman} from 'actors/stickman';
+import {ensemble} from 'cinema/ensemble';
 import {motions,motionPose} from 'cinema/ual';
 const $=id=>document.getElementById(id);
 const styles=[{},{"hat":false,"hair":"bob","hairColor":"#4a2537","skin":"#e3ac87","showScarf":false,"top":"hoodie","topColor":"#298577","bottom":"pants","bottomColor":"#2b3958","customShoes":true,"shoeColor":"#f6c465","height":0.94,"armLength":0.92},{"hat":false,"hair":"part","skin":"#9d6247","top":"jacket","topColor":"#586fe0","bottom":"pants","showScarf":false,"glasses":"round","shoulders":1.15,"armLength":1.08}];
@@ -56,6 +65,35 @@ const ring=new T.Mesh(new T.RingGeometry(1.81,1.82,96),new T.MeshBasicMaterial({
 ring.rotation.x=-Math.PI/2;ring.position.y=.003;scene.add(ring);
 const demo=["walk-loop","jog-fwd-loop","dance-loop","crouch-fwd-loop","idle-talking-loop","interact"],labels=["Camminata","Corsa","Danza","Passo basso","Conversazione","Interazione"];
 let rig,style,clip,t=0,playing=true,previous=performance.now();
+const sequences=[
+ [[0,'idle-loop'],[1,'walk-loop',.28],[2.5,'jog-fwd-loop',.2]],
+ [[0,'jog-fwd-loop'],[1.4,'idle-loop',.36]],
+ [[0,'walk-loop'],[1.3,'idle-talking-loop',.32]],
+ [[0,'jog-fwd-loop'],[1.35,'punch-jab',.08],[2.25,'idle-loop',.25]],
+ [[0,'punch-jab'],[.56,'hit-chest',.08],[1.04,'idle-loop',.32]],
+ [[0,'death01'],[2.45,'death01',.12,true],[4.56,'idle-loop',.28]]
+];
+let comparison;
+function prepare(){
+ const index=$('transition').selectedIndex-1;
+ if(index<0){comparison=null;return}
+ const actions=sequences[index].map(([at,name,d=.2,reverse=false])=>({
+   at,clip:'ual-'+name,reverse,blend:$('version').value==='cut'?0:d
+ }));
+ const duration=[4,3,3.8,3,2.4,5.4][index];
+ const config={duration,motion:{feet:false},assets:[{id:'actor',type:'stickman',style,actions}]};
+ comparison={config,player:ensemble(config)};
+ clip={id:'transition-'+(index+1),duration,name:$('transition').selectedOptions[0].textContent,frames:Math.round(duration*30)};
+ document.querySelector('h1').textContent=clip.name;
+ $('id').textContent=clip.id;
+ $('meta').textContent=index===5?'Recupero con clip inversa':'Transizione sul posto';
+ $('seek').max=duration;
+}
+$('transition').onchange=()=>{
+ if(!$('transition').selectedIndex)return select('ual-walk-loop');
+ t=0;prepare();draw();run(true);
+};
+$('version').onchange=()=>{prepare();draw()};
 function actor(){
  if(rig){
   scene.remove(rig.root);
@@ -64,7 +102,7 @@ function actor(){
   resources.forEach(r=>r.dispose());
  }
  style=styles[$('actor').selectedIndex];
- rig=stickman(scene,style);
+ rig=stickman(scene,style);prepare();
 }
 function draw(){
  const w=canvas.clientWidth,h=canvas.clientHeight;
@@ -77,7 +115,7 @@ function draw(){
  rig.root.rotation.y=+$('angle').value*Math.PI/180;
  const swimming=clip.id.startsWith('ual-swim-');
  base.visible=ring.visible=!swimming;
- rig.pose(t,motionPose(clip.id,t,style,clip.loop && $('loop').checked && t<clip.duration));
+ rig.pose(t,comparison?comparison.player.at(t).get("actor"):motionPose(clip.id,t,style,clip.loop && $('loop').checked && t<clip.duration));
  if(swimming)rig.root.position.y=scale;
 
  renderer.render(scene,camera);
@@ -86,6 +124,7 @@ function draw(){
 }
 function run(on){playing=on;previous=performance.now();$('play').textContent=on?'Pausa':'Riproduci'}
 function select(id){
+ comparison=null;$('transition').selectedIndex=0;
  clip=motions.find(m=>m.id===id);t=0;
  document.querySelector('h1').textContent=clip.name.replaceAll('_',' ');
  $('id').textContent=id;
@@ -127,6 +166,10 @@ $('file').onchange=async e=>{
 };
 $('save').onclick=()=>{
  const spec={duration:Math.max(1,clip.duration),assets:[{id:'actor',type:'stickman',style,position:[0,clip.id.startsWith('ual-swim-') ? rig.root.position.y : 0,0],rotation:rig.root.rotation.y,actions:[{at:0,clip:clip.id,loop:clip.loop && $('loop').checked}]}],shots:[{at:0,eye:[[0,1.52,5.25]],aim:[[0,1.34,0]],fov:42,blur:0}]};
+ if(comparison){
+  spec.assets[0].actions=comparison.config.assets[0].actions;
+  spec.motion=comparison.config.motion;
+ }
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(spec,null,2)],{type:'application/json'}));a.download=clip.id+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
 };
 function frame(now){

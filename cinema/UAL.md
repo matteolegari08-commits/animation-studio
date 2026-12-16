@@ -36,7 +36,7 @@ In cinema/episode-api.js una scena può usare ad esempio:
 {"id":"actor","type":"stickman","style":{"hat":false,"top":"hoodie"},"actions":[{"at":0,"clip":"ual-walk-loop"},{"at":4,"clip":"ual-interact"}]}
 ~~~
 
-Prima di setup occorre attendere film.preload(). Production e il player offline lo fanno già. L'ID deve appartenere al catalogo e l'asset deve essere stickman. Nei moduli personalizzati usare motionPose da cinema/ual con rig.pose. I vecchi nomi di azione restano validi. Le transizioni tra azioni UAL sono tagli diretti.
+Prima di setup occorre attendere film.preload(). Production e il player offline lo fanno già. L'ID deve appartenere al catalogo e l'asset deve essere stickman. Nei moduli personalizzati usare motionPose da cinema/ual con rig.pose. I vecchi nomi di azione restano validi. Senza motion o contacts le azioni mantengono i tagli diretti della Fase 4. Per raccordi progressivi opzionali, appoggi e interazioni consulta [MOTION.md](MOTION.md).
 
 ## Limiti per la supervisione
 

@@ -17,3 +17,8 @@ English original cinematic 3D stories. Liam TX3LPaxmHKxFdv7VOQHJ narrator/male, 
 Before producing or revising a Whatiffly episode, read `.agents/skills/whatiffly-production/SKILL.md` and `.agents/skills/render-optimization/SKILL.md` from repository root. If automatic skill discovery is unavailable, read these files explicitly. SECURITY.md and owner approval remain mandatory. These instructions do not guarantee performance improvements.
 
 Apply `.agents/skills/token-optimizer/SKILL.md` throughout production; never omit required verification or security checks to reduce usage.
+
+## Stickman motion and choreography
+For new JSON scenes read [MOTION.md](MOTION.md) and [UAL.md](UAL.md). Preview transitions in motions.html. Use motion {"blend":0.24,"feet":true,"sync":true} at scene level for flat-ground locomotion with move keys. Set actions in time order starting at 0. Use per-action blend in seconds, sync false for manual timing and feet false for airborne actions. Leave motion and contacts absent for legacy playback. Await film.preload() before setup. Keep the 43 UAL clips separate from the 297 imported models.
+
+For a custom scene see episodes/blue-hour.js and street-scene.js. Keep imported IDs literal in the episode source so build.pack embeds the models and their shared textures. Check poses before, at and after each transition, stance and contact, then seek out of order in the offline HTML. Follow the existing approval workflow for gallery registration and merging.

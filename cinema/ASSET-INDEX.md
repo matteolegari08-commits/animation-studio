@@ -1,5 +1,12 @@
 # Compact resource index — V20
 Read only the relevant group and its factory documentation. IDs are stable.
+
+## Motion (not model IDs)
+- [UAL](UAL.md) lists the 43 clip IDs for Stickman. Use them in actions[].clip, never as resource types.
+- [Motion guide](MOTION.md) covers ensemble.js, blending, planted feet, coordinated contacts and the JSON example. Compare in [motions.html](motions.html). The 297 imported models remain in imported.js.
+- [Blue Hour](episodes/blue-hour.js) demonstrates a custom Downtown scene. The gallery manifest is independent of this example.
+
+## Resources
 - Characters: stickman, duck (cast.js), probe-pip-v1, angler-v1 (abyss.js; SOS.md).
 - Food/interior: donut, saucer, cup, cafe (bakery.js).
 - Underwater: lure-v1, reef-v1 (abyss.js; SOS.md).
