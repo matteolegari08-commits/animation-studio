@@ -140,7 +140,7 @@ function diner(p,girl,{chef=false,skinTone,hairColor,shirtColor,pantsColor,eyeCo
   }
   for(const {leg,s} of legs)leg.rotation.set(-kick*(.99+.14*s),s*(.12+kick*.39),0)
  }
- root.scale.setScalar(Number.isFinite(scale)?Math.max(.5,Math.min(2,scale)):1);tick(0);return {root,head,tick}
+ root.scale.setScalar(Number.isFinite(scale)?Math.max(.5,Math.min(2,scale)):1);tick(0);return {root,head,tick,hips,chest,arms,legs}
 }
 
 export function chair(parent,{fragile=false}={}){

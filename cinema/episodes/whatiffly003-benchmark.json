@@ -1,0 +1,152 @@
+{
+  "title": "WHATIFFLY 003 • Everyone Has a Death Timer",
+  "branch": "cinema/whatiffly-ep003",
+  "base": "06ecd762d6dcec9f4d802d7bd324c68c01b00154",
+  "date": "2026-12-15",
+  "shots": 29,
+  "production": {
+    "agent": "Codex GPT-6",
+    "effort": null,
+    "allowance_before": null,
+    "allowance_after": null,
+    "elapsed_seconds_from_first_workspace_clock_to_final_QA": 1110.47,
+    "render_seconds": {
+      "first_pass_until_interruption": 34.428,
+      "corrected_full_pass_including_page_start": 216.119,
+      "final_360_png_selection_including_repeated_frames": 13.959
+    },
+    "first_pass_discarded": 181,
+    "corrected_generated": 1200,
+    "reused": 0,
+    "new_dependencies": 0
+  },
+  "renderer": {
+    "engine": "Animation Studio V20 / Three.js / WebKitGTK 2.54.3",
+    "backend": "LIBGL_ALWAYS_SOFTWARE=1, Xorg dummy display, 9 logical CPUs available. WebGL reports Apple GPU, hardware acceleration unverified.",
+    "method": "Local WebKitGTK called renderAt(frame/30) on the offline build. JPEG quality 0.98 at 1080 x 1920. Standard master.py encoding and validation. Chromium launcher unavailable. produce.py --only-html succeeded.",
+    "initial_issue": "Early 1080 frames revealed out-of-focus digits. Moved clock meshes to the lens focal plane and repeated visual checks before starting over."
+  },
+  "audio": {
+    "provider": "ElevenLabs",
+    "voice": "Liam",
+    "id": "TX3LPaxmHKxFdv7VOQHJ",
+    "model": "eleven_v4",
+    "paid_requests": 1,
+    "takes": 2,
+    "selected_take": 2,
+    "credits_each": 279,
+    "charged_credits": 558,
+    "extra_attempts": 0,
+    "take_seconds": [
+      15.28,
+      15.68
+    ],
+    "voice_regions_s": [
+      [
+        0.37,
+        4.917
+      ],
+      [
+        5.27,
+        9.273
+      ],
+      [
+        10.98,
+        13.96
+      ],
+      [
+        16.15,
+        20.722
+      ],
+      [
+        37.74,
+        39.571
+      ]
+    ],
+    "music_stop_s": 32.69,
+    "silence_s": [
+      33.29,
+      34
+    ],
+    "music_return_s": 35.9,
+    "integrated_LUFS_AAC": -15.6,
+    "true_peak_dBTP_AAC": -2.0,
+    "source": "Original procedural stereo score and effects in episodes/score003.py. Paid audio and masters excluded from GitHub."
+  },
+  "reuse": [
+    "EP001 Jake face, clothing and expressions with returned rig handles",
+    "EP002 umbra.js walker from cinema/whatiffly-002-shadow",
+    "core/kit, stage, lens, build, master, registration workflow"
+  ],
+  "registered": [
+    "death-timer-v1",
+    "dusk-junction-v1",
+    "metro-taxi-v1"
+  ],
+  "visual_checks": {
+    "preflight_seconds": [
+      0,
+      8,
+      20,
+      32,
+      39.96666666666667
+    ],
+    "stills_at_360_in_final_selection": 98,
+    "review": "Silent shot boundaries and midpoints. Corrected camera obstructions, framing of the chase, wrist contact and timer focus.",
+    "ledger": "Displayed whole years. 40 to 0 and 0 to 40. Then 40 to 0 and 57 to 97. Ledger tested for non-negative balances and constant sum 97 across 1200 frames. Initial injury uses a separate seconds countdown.",
+    "offline": "Local file test. Embedded font available, audio metadata 40 s, image at 3.1 s identical after seeking to 38.1 s and back.",
+    "panels": "Studio EP003 loaded and rendered at 3.4 and 35.2 seconds. Library previewed all three factories. Production compiled and rendered the three new IDs.",
+    "limitations": [
+      "Stylized poses and simplified hand grips. Some shading bands on faces. No exhaustive mesh collision test.",
+      "Voice timing checked using provider alignment, silence analysis and decoded AAC correlation. No physical listening or device test.",
+      "Realtime WebGL playback depends on device performance. Use MP4 for publication. No controlled visual superiority test against EP001 or EP002."
+    ]
+  },
+  "validation": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "avg_frame_rate": "30/1",
+        "duration": "40.000000",
+        "nb_frames": "1200",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "40.000000",
+        "nb_frames": "1876"
+      }
+    ],
+    "adjacent_identical_luma": [],
+    "near_black": [],
+    "decoded_frames": 1200,
+    "audio_lags_samples": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "encode_validate_seconds": 47.51223011899992
+  },
+  "sha256": {
+    "Whatiffly-003-Death-Timer.mp4": "1d4b0d3eb4252c66052df7849ed02afdc4319801155ac842413e3553d1b09324",
+    "Whatiffly-003-Death-Timer.html": "e41020c66490198da9af4c527a2f339b010d9ada7ee5548b7cf7ed91f9dc1439"
+  }
+}
