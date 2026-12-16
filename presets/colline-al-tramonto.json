@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "style": {},
+  "extras": [],
+  "terrain": {
+    "terrainOn": true,
+    "terrainType": "hills",
+    "terrainHeight": 1,
+    "terrainSize": 32,
+    "terrainWater": false,
+    "terrainSeed": 42
+  },
+  "lighting": {
+    "lighting": "sunset",
+    "power": 1,
+    "fog": 0,
+    "exposure": 1
+  },
+  "weather": {
+    "weather": "none",
+    "weatherCount": 600,
+    "weatherWind": 0
+  },
+  "objects": [
+    {
+      "type": "tree",
+      "count": 30,
+      "scale": 1,
+      "seed": 101
+    },
+    {
+      "type": "rock",
+      "count": 15,
+      "scale": 1,
+      "seed": 102
+    },
+    {
+      "type": "bush",
+      "count": 20,
+      "scale": 1,
+      "seed": 103
+    }
+  ],
+  "architecture": [],
+  "catalog": [],
+  "camera": {
+    "angle": 0.35,
+    "elevation": 0.48,
+    "distance": 26,
+    "x": 0,
+    "y": 0.6,
+    "z": 0,
+    "fov": 46
+  },
+  "camA": null,
+  "camB": null
+}
