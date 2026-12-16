@@ -1,53 +1,47 @@
-{
-  "kenney-race-v1": {
-    "label": "Auto da corsa",
-    "category": "Veicoli",
-    "author": "Kenney",
-    "license": "CC0-1.0",
-    "source": "https://kenney.nl/assets/car-kit",
-    "file": "kenney-race-v1.glb.b64",
-    "encoding": "base64",
-    "bytes": 179604,
-    "sha256": "46e7d5e943c32d96bcb49d619e3a85971426ed3bdac866a210cfe218300980a1"
+[
+  {
+    "id": "kenney-sofa-v1",
+    "label": "Divano Kenney",
+    "category": "Arredamento",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "sha256": "1886b811c0d3ad0d8525a4fd43adf4112c497c8e0ed906f06877ca3517f4c7dd",
+    "bytes": 9644
   },
-  "kenney-police-v1": {
-    "label": "Polizia",
-    "category": "Veicoli",
-    "author": "Kenney",
-    "license": "CC0-1.0",
-    "source": "https://kenney.nl/assets/car-kit",
-    "file": "kenney-police-v1.glb.b64",
-    "encoding": "base64",
-    "bytes": 207660
+  {
+    "id": "kenney-bed-v1",
+    "label": "Letto Kenney",
+    "category": "Arredamento",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "sha256": "d86dd6d0b85b57609932b3f420841183f1ac0b22e60ef4fcacb3164c80166f2d",
+    "bytes": 23368
   },
-  "kenney-truck-v1": {
-    "label": "Camion",
-    "category": "Veicoli",
-    "author": "Kenney",
-    "license": "CC0-1.0",
-    "source": "https://kenney.nl/assets/car-kit",
-    "file": "kenney-truck-v1.glb.b64",
-    "encoding": "base64",
-    "bytes": 188692
+  {
+    "id": "kenney-oak-v1",
+    "label": "Albero Kenney",
+    "category": "Natura",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "sha256": "31729107bfd61183e794a3f2d9d4dd69420a25cf76cf55fe4164a635587e07c5",
+    "bytes": 14644
   },
-  "kenney-race-future-v1": {
-    "label": "Auto futuristica",
-    "category": "Veicoli",
-    "author": "Kenney",
-    "license": "CC0-1.0",
-    "source": "https://kenney.nl/assets/car-kit",
-    "file": "kenney-race-future-v1.glb.b64",
-    "encoding": "base64",
-    "bytes": 185492
+  {
+    "id": "kenney-cactus-v1",
+    "label": "Cactus Kenney",
+    "category": "Natura",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "sha256": "d43a1aca5952e1f8a104d64a0edfec09c39f15102ca6bdc531460dd5a2c53d25",
+    "bytes": 9668
   },
-  "kenney-debris-tire-v1": {
-    "label": "Pneumatico",
-    "category": "Veicoli",
-    "author": "Kenney",
-    "license": "CC0-1.0",
-    "source": "https://kenney.nl/assets/car-kit",
-    "file": "kenney-debris-tire-v1.glb.b64",
-    "encoding": "base64",
-    "bytes": 38924
+  {
+    "id": "kenney-house-v1",
+    "label": "Casa Kenney",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/city-kit-suburban",
+    "sha256": "c9a2751a753d178577580f5ccc62944ad8f9252564e758e31e3fb9e5ed15c72b",
+    "bytes": 110440
   }
-}
+]

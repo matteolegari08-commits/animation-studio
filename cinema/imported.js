@@ -1,6 +1,46 @@
 import * as T from 'three';
+// Catalog metadata only; model bytes are loaded on demand.
+export const importedCatalog=Object.freeze([
+  {
+    "id": "kenney-race-v1",
+    "label": "Auto da corsa",
+    "category": "Veicoli GLB",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/car-kit"
+  },
+  {
+    "id": "kenney-police-v1",
+    "label": "Polizia",
+    "category": "Veicoli GLB",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/car-kit"
+  },
+  {
+    "id": "kenney-truck-v1",
+    "label": "Camion",
+    "category": "Veicoli GLB",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/car-kit"
+  },
+  {
+    "id": "kenney-race-future-v1",
+    "label": "Auto futuristica",
+    "category": "Veicoli GLB",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/car-kit"
+  },
+  {
+    "id": "kenney-debris-tire-v1",
+    "label": "Pneumatico",
+    "category": "Veicoli GLB",
+    "license": "CC0",
+    "source": "https://kenney.nl/assets/car-kit"
+  }
+,{"id":"kenney-oak-v1","label":"Albero Kenney","category":"Natura","license":"CC0","source":"https://kenney.nl/assets/nature-kit"},{"id":"kenney-cactus-v1","label":"Cactus Kenney","category":"Natura","license":"CC0","source":"https://kenney.nl/assets/nature-kit"},{"id":"kenney-house-v1","label":"Casa Kenney","category":"Edifici","license":"CC0","source":"https://kenney.nl/assets/city-kit-suburban"},{"id":"kenney-sofa-v1","label":"Divano Kenney","category":"Arredamento","license":"CC0","source":"https://kenney.nl/assets/furniture-kit"},{"id":"kenney-bed-v1","label":"Letto Kenney","category":"Arredamento","license":"CC0","source":"https://kenney.nl/assets/furniture-kit"}].map(Object.freeze));
+const catalogIds=new Set(importedCatalog.map(a=>a.id));
+export const isImported=id=>catalogIds.has(id);
 const loaded=new Map();
-export async function preloadCatalog(id){if(!["kenney-race-v1","kenney-police-v1","kenney-truck-v1","kenney-race-future-v1","kenney-debris-tire-v1"].includes(id))throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const encoded=globalThis.CAE_GLB?.[id]??await fetch('./imported-assets/'+id+'.glb.b64').then(r=>{if(!r.ok)throw Error('Missing model');return r.text()});return preloadGLB(id,Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0)).buffer)}
+export async function preloadCatalog(id){if(!isImported(id))throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const encoded=globalThis.CAE_GLB?.[id]??await fetch('./imported-assets/'+id+'.glb.b64').then(r=>{if(!r.ok)throw Error('Missing model');return r.text()});return preloadGLB(id,Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0)).buffer)}
 let cloneRig;
 export async function preloadGLB(id,source){
  if(loaded.has(id))return loaded.get(id);
