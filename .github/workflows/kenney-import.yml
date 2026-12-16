@@ -1,4 +1,4 @@
-name: Kenney import 95 (local ZIP)
+name: Kenney import 95 (compatible models)
 on:
   push:
     branches: [library/auto-import-95]
@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: python3 cinema/import_kenney.py
-      - run: git rm -- kenney_furniture-kit.zip kenney_nature-kit.zip kenney_city-kit-suburban_20.zip
+      - run: git rm -- kenney_furniture-kit.zip kenney_nature-kit.zip
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
