@@ -36,7 +36,7 @@ export const importedCatalog=Object.freeze([
     "license": "CC0",
     "source": "https://kenney.nl/assets/car-kit"
   }
-].map(Object.freeze));
+,{"id":"kenney-oak-v1","label":"Albero Kenney","category":"Natura","license":"CC0","source":"https://kenney.nl/assets/nature-kit"},{"id":"kenney-cactus-v1","label":"Cactus Kenney","category":"Natura","license":"CC0","source":"https://kenney.nl/assets/nature-kit"},{"id":"kenney-house-v1","label":"Casa Kenney","category":"Edifici","license":"CC0","source":"https://kenney.nl/assets/city-kit-suburban"},{"id":"kenney-sofa-v1","label":"Divano Kenney","category":"Arredamento","license":"CC0","source":"https://kenney.nl/assets/furniture-kit"},{"id":"kenney-bed-v1","label":"Letto Kenney","category":"Arredamento","license":"CC0","source":"https://kenney.nl/assets/furniture-kit"}].map(Object.freeze));
 const catalogIds=new Set(importedCatalog.map(a=>a.id));
 export const isImported=id=>catalogIds.has(id);
 const loaded=new Map();
