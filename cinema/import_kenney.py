@@ -8,9 +8,8 @@ m=re.search(r'Object.freeze\((\[.*?\])\.map\(Object.freeze\)\)',src,re.S)
 rows=json.loads(m[1])
 seen={hashlib.sha256(base64.b64decode(p.read_text())).hexdigest() for p in dest.glob('*.glb.b64')}
 packs=[
-('furniture-kit','440e0608a4-1677580847/kenney_furniture-kit.zip',40,'Arredamento'),
-('nature-kit','37ac38a37b-1677698939/kenney_nature-kit.zip',35,'Natura'),
-('city-kit-suburban','2c871b7af2-1745479373/kenney_city-kit-suburban_20.zip',20,'Edifici')]
+('furniture-kit','440e0608a4-1677580847/kenney_furniture-kit.zip',50,'Arredamento'),
+('nature-kit','37ac38a37b-1677698939/kenney_nature-kit.zip',45,'Natura')]
 class Redirect(urllib.request.HTTPRedirectHandler):
  def redirect_request(self,req,fp,code,msg,headers,newurl):
   u=urlparse(newurl)
