@@ -1,0 +1,667 @@
+[
+  {
+    "id": "kenney-furniture-kit-bathroomcabinet-v1",
+    "sha256": "9db540227acaaedbbadc6a085f4a00460b73944e608afaad4770e53238a3b7f8",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bathroomCabinet.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bathroomcabinetdrawer-v1",
+    "sha256": "f32d09c6dab20fe823d238310f75ce81f24e893a91c2078b12efd3f7fe6c6b10",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bathroomCabinetDrawer.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bathroommirror-v1",
+    "sha256": "940b986894101ea59b50541554b6dc608a22b133057975849259009012984175",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bathroomMirror.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bathroomsink-v1",
+    "sha256": "39d4f19608cab7e0fed52303b2c689f5f51fae1bad9b6913cb53d838875e797e",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bathroomSink.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bathroomsinksquare-v1",
+    "sha256": "360853c822f268e7267c62ef20cf646f170a13d76254cc0804a1d397a4a3ea67",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bathroomSinkSquare.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bathtub-v1",
+    "sha256": "54c405c7035aab63dc41e709dc3c50fc5bcfbc4cddc91ffc54188075a6d25d01",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bathtub.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bear-v1",
+    "sha256": "fd87c08f81dcd652b1f7f61afae9d1f040fa1322ac4ddda6f543ed423b954aed",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bear.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bedbunk-v1",
+    "sha256": "a3eccbc4a04340dd84878d959e15eede76f517fb8d4de6862ca46877c88d764e",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bedBunk.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-beddouble-v1",
+    "sha256": "c49b33e7d797d2ba1111895587dba7ff63b17a712eb9b4ceeb40a598f73e476c",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bedDouble.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bedsingle-v1",
+    "sha256": "ca00c63f9a12da3138d902b2f5f18e0360fb6e8a5ac42ccb4bc3f185724b65d1",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bedSingle.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bench-v1",
+    "sha256": "ba05a6d23a5a5a44da016757632070e47ff7587ce10e2f6d6d52328b4cf5489b",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bench.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-benchcushion-v1",
+    "sha256": "5186ad938f8b9eff255361fd1fdc48a81f08c318161cde27c93753ab95a2d354",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/benchCushion.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-benchcushionlow-v1",
+    "sha256": "d1fac209eae2ea7393beefa4932dacb54d500e8f9932a1b17d2a842527df1b2c",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/benchCushionLow.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bookcaseclosed-v1",
+    "sha256": "9d210448de5e1179541da895450bbc7a39f4cd673d677654cd6b134e4ea0e047",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bookcaseClosed.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bookcasecloseddoors-v1",
+    "sha256": "ff33f535acdb1825c0e958a293642b39665adcae0b1317b650e83d2bb687f4e2",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bookcaseClosedDoors.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bookcaseclosedwide-v1",
+    "sha256": "55b9903e9646dc407ed5237a1c41c1f0a14f9edc22e3392bdb9a4804d846af6a",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bookcaseClosedWide.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bookcaseopen-v1",
+    "sha256": "750702218d68c062b15dfef6ab06a4014d1cfa8bd05f02e57c53b7e13bec157c",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bookcaseOpen.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-bookcaseopenlow-v1",
+    "sha256": "6d4d625faf977a2dbf155f1313cd32c6310e463114a1cd4c08cb9f80a5fb1d75",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/bookcaseOpenLow.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-books-v1",
+    "sha256": "b8dc56e5d29f6fc1f4727fccb1b9642627fee9942c48060a00034e98df02701c",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/books.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cabinetbed-v1",
+    "sha256": "b651fafb9e2c8e4adcb8cad3d10dc94404b46fe039b26e66b2c9020df4e5301d",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cabinetBed.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cabinetbeddrawer-v1",
+    "sha256": "e3dfd2e120af3d4d29b66509e317452cd15bd3f57ac8945575462c582adc6de8",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cabinetBedDrawer.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cabinetbeddrawertable-v1",
+    "sha256": "fec6271639df5aff9f8ac75d6679385eab2abb7c8d2f51abeba3ed689ddb6f0d",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cabinetBedDrawerTable.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cabinettelevision-v1",
+    "sha256": "811719593d676ff76f7b5904d52c845ce0396af2bc9a6a2636c4818ead320b99",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cabinetTelevision.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cabinettelevisiondoors-v1",
+    "sha256": "8959347bfe26b1ac7e44c476f05789466bb84bcd2ad8b0fb40286005399bfcfc",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cabinetTelevisionDoors.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cardboardboxclosed-v1",
+    "sha256": "4af079dca52960912764574950f0549ff2ae1224b3db1528718629473a2d5d81",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cardboardBoxClosed.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-cardboardboxopen-v1",
+    "sha256": "960da412564774c75e7b32f9af0100895e1edb877fc1e70dd34ee2422a2196d4",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/cardboardBoxOpen.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-ceilingfan-v1",
+    "sha256": "5fdf7b3c4328875462c9887c6b1f2fad08126ea42e758cf86534639b9ea72044",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/ceilingFan.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-chair-v1",
+    "sha256": "c8a11eec93e89e31250ba91afc1b8d56c3bec7ae86640fd1239f595ff4180883",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/chair.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-chaircushion-v1",
+    "sha256": "33544228984857f2cb502b58452fed72157335f9b1caf29e96da5c9094c53fdc",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/chairCushion.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-chairdesk-v1",
+    "sha256": "46406619186034cbe92b19b79a5f1a8e3f442a17a70a7524ef2c0ad0f35095c6",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/chairDesk.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-chairmoderncushion-v1",
+    "sha256": "245132697e633e907e2b48c86d56f6c8543604a3440a055d1c71c06ce11d2858",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/chairModernCushion.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-chairmodernframecushion-v1",
+    "sha256": "fd3351b077cafbd54224e20fa7a3a1b4a4304019cf44c25a6e7709ad71b852b8",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/chairModernFrameCushion.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-chairrounded-v1",
+    "sha256": "53f4933ec547179c499f04dbda1231cf44b83ec82c7f4ab981cdf680aee5c973",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/chairRounded.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-coatrack-v1",
+    "sha256": "0f56540d57367ea6fea6b9aedf305d4fc58abeec8ff3b039dbff44360d819c76",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/coatRack.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-coatrackstanding-v1",
+    "sha256": "d8231c22dab63ceb9fc8678f6c8ceafc62afa8726b51a73b4ce349043d3cdc91",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/coatRackStanding.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-computerkeyboard-v1",
+    "sha256": "9d9135789de2120e9f41ce3f0a56dd1b15f40adcc7888739bb842a2d820da322",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/computerKeyboard.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-computermouse-v1",
+    "sha256": "d3ad1a923f0f7707ef367bb969eb94c9076e211c98c830ba52e133fadc5cdfc0",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/computerMouse.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-computerscreen-v1",
+    "sha256": "5942cbad29a2d2b956619569926e81d50a4174403d592fece6556e57632dc643",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/computerScreen.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-desk-v1",
+    "sha256": "0164fe828f028b321730fb8c74502e353583f751be74da1682d42fff7d3c5a42",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/desk.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-deskcorner-v1",
+    "sha256": "a6a77ba0083d5ecd34ad50f738867b03ed7b7f469429bb1acc78f423bcc3f034",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/deskCorner.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-doorway-v1",
+    "sha256": "08983e299822140d580eb55d4b4e4e4552c37bb6e88571e41d2b7b5d2eef987e",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/doorway.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-doorwayfront-v1",
+    "sha256": "b5b8e4c14ee1f2ffa10ef5c69badc995ae6fbcc868abac240221c61b8c593b0e",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/doorwayFront.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-doorwayopen-v1",
+    "sha256": "cf05e165ea26dbbeaab4dc6296c143ef5f5a001e2ab5af9cd4fd65739408317e",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/doorwayOpen.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-dryer-v1",
+    "sha256": "d8b727612fdfc141c0b56360f75b897f1b71d3420c8c0942b5ec626bd3c8303c",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/dryer.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-floorcorner-v1",
+    "sha256": "7a3ed4473bd7dc71a7fac74a77c548412ed01caf9fd21be605bc8bbda824f8ff",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/floorCorner.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-floorcornerround-v1",
+    "sha256": "d9d5392ecff520a263dd7e5b77e733da125f866002311ea65572731d90fb8990",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/floorCornerRound.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-floorfull-v1",
+    "sha256": "99fc5df646d8dc605d6fe35001fe5b15bb7b269cc5c65f4f7793fbc76ff3d822",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/floorFull.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-floorhalf-v1",
+    "sha256": "8cf16d67b8185f6c28f957458da92a337f0949d2e127df9a50b53ea5e8894673",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/floorHalf.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-hoodlarge-v1",
+    "sha256": "e9b60fa02bba74d99103e8ba9d7ca99fbd99299bc57c4f5f84b2add2a6a3afcc",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/hoodLarge.glb"
+  },
+  {
+    "id": "kenney-furniture-kit-hoodmodern-v1",
+    "sha256": "f5ac7dbadd1d98813c48315e56fa6ab2e8783870b1fb7be30825177bbf2b2afe",
+    "archive_sha256": "e67652d0932cee41683f74711c03d3e192a2af9979ef8e6b237711f5482d46b0",
+    "source": "https://kenney.nl/assets/furniture-kit",
+    "member": "Models/GLTF format/hoodModern.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bed-v1",
+    "sha256": "ed064d4d9e6cf0c87f9146cb38a652d0df5427b60d0486fed190ab74d9510df4",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bed.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bed-floor-v1",
+    "sha256": "a59c8878186ab180f43e55249184b5c8e6af7d6501f908898202ac14c474a05f",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bed_floor.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-center-stone-v1",
+    "sha256": "f3681603a3d6523f8298da7d4c8d00e653c6028136c3427af07952fa3ca10519",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_center_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-center-stoneround-v1",
+    "sha256": "ec0e73f593a3230b9f10bfe69dec5e95c8c031f1a1a81e1a308501ef3a70e68c",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_center_stoneRound.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-center-wood-v1",
+    "sha256": "ed9ede934d5be5737863713f4648d8ffaca48038d299442a2ae2c3a2b6b79984",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_center_wood.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-center-woodround-v1",
+    "sha256": "382c95860d1805457a77e43ae1e47cc77d7a05cb5b1921e5e0f44f6627d0e11f",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_center_woodRound.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-side-stone-v1",
+    "sha256": "2da6236082152f843a29393225be8bbbd28abacf597acc35704c0bb393bc4127",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_side_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-side-stoneround-v1",
+    "sha256": "26554af65f17af00b12246aa950f267fd940cd0b3973314ee767f6a458687005",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_side_stoneRound.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-side-wood-v1",
+    "sha256": "3857c2a286d236375dbae209897884eebc379d18e4af39ee8414f2d9511e2c49",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_side_wood.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-side-woodround-v1",
+    "sha256": "29a2bd3dc9cf5bf3c9354323a3551ad98a279ad785faa8e22152a313cc4f65cd",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_side_woodRound.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-stone-v1",
+    "sha256": "b8b311f525ad616fcdebb6463db8b0c7710af58eb45308b54c08bcb290a2315e",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-stonenarrow-v1",
+    "sha256": "ea011dbaa2926013456c001ac93d24be07c2b1bed98fe5b24aae372f68c5ff24",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_stoneNarrow.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-stoneround-v1",
+    "sha256": "0b2254c5eb59a5fac2c7185cdc9af8efb941a31f0c0fb5a3fabaeb60c0108b41",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_stoneRound.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-stoneroundnarrow-v1",
+    "sha256": "b29d3c2a235861651296e5fb4be6bde4f17b3206d452a83cdafe6e4d90dcffda",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_stoneRoundNarrow.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-wood-v1",
+    "sha256": "3da4c208b0f72b7f2ba42db521b62ec4b0278050c75256a6982c40d21aab5701",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_wood.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-woodnarrow-v1",
+    "sha256": "df46d1ba2ae557f3c69850c4faf03bcd16786fff305bce772f5b260e50def351",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_woodNarrow.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-woodround-v1",
+    "sha256": "3b8593e6f50ae78f0f3f5d51ef5ac4751808fd5cbd462f35d09bbde5388f1034",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_woodRound.glb"
+  },
+  {
+    "id": "kenney-nature-kit-bridge-woodroundnarrow-v1",
+    "sha256": "fbd1bfc4601b7b195861ca85cc9d1e7a36f87d6178cdefb0aa887b1d2fe41c24",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/bridge_woodRoundNarrow.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cactus-short-v1",
+    "sha256": "81ac9fc4c66eacceaf4aebcb6df3468ea450a2f5081151bb11400282efbc51bd",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cactus_short.glb"
+  },
+  {
+    "id": "kenney-nature-kit-campfire-bricks-v1",
+    "sha256": "ecdca761c6c07ee417261140d5449872b7f51f3671df2d536e2a03b65480563f",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/campfire_bricks.glb"
+  },
+  {
+    "id": "kenney-nature-kit-campfire-logs-v1",
+    "sha256": "98d87cdcf9095b94fd348d0946e911dd4ca6c0956bac3318cfd2b0030b86055a",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/campfire_logs.glb"
+  },
+  {
+    "id": "kenney-nature-kit-campfire-planks-v1",
+    "sha256": "0d26e842f7f5cb607ad37205e930822656b7c6ba570f9d0ba6b039cea90f8ab7",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/campfire_planks.glb"
+  },
+  {
+    "id": "kenney-nature-kit-campfire-stones-v1",
+    "sha256": "54869db23243a3f4905bc00bd4cd93b1037b28556ab3ef93e7a893a093791e35",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/campfire_stones.glb"
+  },
+  {
+    "id": "kenney-nature-kit-canoe-v1",
+    "sha256": "ad9c7a315f55accbce8d1ee3dc853f919f01f97ab4e3096bb235d1815aed6941",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/canoe.glb"
+  },
+  {
+    "id": "kenney-nature-kit-canoe-paddle-v1",
+    "sha256": "7f8e0bc5beacfa1e4ae12f942ab045b1f7a13a04b497859f749bf7999b99d0bd",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/canoe_paddle.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockcave-rock-v1",
+    "sha256": "2c373a596840a4f3bffa1aba7a93d7da9d2aa1dded54f7a9966e4e4b3fce7d43",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockCave_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockcave-stone-v1",
+    "sha256": "f02a4190d8428722f00583dc751168c84fb1227bac35c517f2dcad58cb327c7a",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockCave_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockdiagonal-rock-v1",
+    "sha256": "32b61e963ba99695624f213e4d893c5d2ac028dd831ba65bcd220ee5a6006114",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockDiagonal_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockdiagonal-stone-v1",
+    "sha256": "62835e048b252fc2283352ef301b671e3f77f5ca511ffc5b6c90a5eac6869c54",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockDiagonal_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockhalf-rock-v1",
+    "sha256": "a3d29368524dd6968d5920f1aba2bdf6e6d189ccc60123f5d036c56653c31c5e",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockHalf_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockhalf-stone-v1",
+    "sha256": "fa932c3107dcabebafb005f1aeefea5bddb585909320ac7b2781a35caa0b187c",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockHalf_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockquarter-rock-v1",
+    "sha256": "748f3f4c8695e46567819f3ae73ba53bbc7db827254bc68f9fca27f01f481666",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockQuarter_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockquarter-stone-v1",
+    "sha256": "991afa18fbfce25d4b1b758b7266c74e14793351a7875f00be01874b00bc7abb",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockQuarter_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockslopehalfwalls-rock-v1",
+    "sha256": "95a25398990b978071d461998c442c034feb517ecea6538e88ed2ee957a2c3e6",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockSlopeHalfWalls_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockslopehalfwalls-stone-v1",
+    "sha256": "afc1db3ed3cde8d7bb5669f220ea4e6998b59414208bc046e6356829fac581a0",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockSlopeHalfWalls_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockslopewalls-rock-v1",
+    "sha256": "055776add47ad3a13c53900a728ace7533c02f7afa27fdb57557ca117d44a55d",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockSlopeWalls_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockslopewalls-stone-v1",
+    "sha256": "cd2c3d5ce44db2705146b0992ba494ab5d625136ff4e10dab6b94f67f600e3a6",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockSlopeWalls_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockslope-rock-v1",
+    "sha256": "82fe2e0477c7ce2c5994435f44074022cb2a36f56ff40bd34598cbfc87286885",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockSlope_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-blockslope-stone-v1",
+    "sha256": "88fbc6e54df6bff3793dd4b296471173220e0f88800c7cb744ce9747150a4c5b",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_blockSlope_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-block-rock-v1",
+    "sha256": "2f31de8502288d6adcdae4d5605cfe65d4bcd4369dd0decd116c2615b9d3d01f",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_block_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-block-stone-v1",
+    "sha256": "5c73f45e20848747b38695ba155882f8645630fb47f7d4f80ab565786fcf65a3",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_block_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-cave-rock-v1",
+    "sha256": "2d83296b0166ad0e980152ad4f45b4e45349e932a6b6c2adbe7eb606a6472d8d",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_cave_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-cave-stone-v1",
+    "sha256": "8795c3d3bf3311d30403c10a8d1225d1e2075535554dab8a5235146668168c5c",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_cave_stone.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-cornerinnerlarge-rock-v1",
+    "sha256": "03b7038dfc6449f646e789819014f3a26548a64ef42d028979c00df949c5d49f",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_cornerInnerLarge_rock.glb"
+  },
+  {
+    "id": "kenney-nature-kit-cliff-cornerinnerlarge-stone-v1",
+    "sha256": "3f8956c7c3c9cad4a93d54f9fed1aac138e32767b3d1811ca0056331007237bf",
+    "archive_sha256": "fa7974a0d342bfe63c38664ba9f8ec1a4aab8ea25f099bdc56870e33588c4d9d",
+    "source": "https://kenney.nl/assets/nature-kit",
+    "member": "Models/GLTF format/cliff_cornerInnerLarge_stone.glb"
+  }
+]
