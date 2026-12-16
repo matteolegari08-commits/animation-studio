@@ -1008,12 +1008,1101 @@ export const importedCatalog=Object.freeze([
     "category": "Natura",
     "license": "CC0",
     "source": "https://kenney.nl/assets/city-kit-suburban"
+  },
+  {
+    "id": "quaternius-downtown-brick-90angle-l-v1",
+    "label": "Brick 90Angle L · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-90angle-r-v1",
+    "label": "Brick 90Angle R · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-bottomtrim-v1",
+    "label": "Brick Bottom Trim · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-column-redbricks-v1",
+    "label": "Brick Column Red Bricks · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-column-small-v1",
+    "label": "Brick Column Small · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-column-trimbricks-v1",
+    "label": "Brick Column Trim Bricks · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-cornercolumn-bottom-v1",
+    "label": "Brick Corner Column Bottom · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-cornercolumn-cap-v1",
+    "label": "Brick Corner Column Cap · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-cornercolumn-capshort-v1",
+    "label": "Brick Corner Column Cap Short · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-cornercolumn-center-v1",
+    "label": "Brick Corner Column Center · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-cornercolumn-center-half-v1",
+    "label": "Brick Corner Column Center Half · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-cornercolumn-top-v1",
+    "label": "Brick Corner Column Top · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-corner-plain-v1",
+    "label": "Brick Corner Plain · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-halfcolumn-bottom-v1",
+    "label": "Brick Half Column Bottom · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-halfcolumn-center-v1",
+    "label": "Brick Half Column Center · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-halfcolumn-top-v1",
+    "label": "Brick Half Column Top · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-halftrim-v1",
+    "label": "Brick Half Trim · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-inset-v1",
+    "label": "Brick Inset · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-inset-window-v1",
+    "label": "Brick Inset Window · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-inset-window-curved-v1",
+    "label": "Brick Inset Window Curved · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-inset-window-curved-small-v1",
+    "label": "Brick Inset Window Curved Small · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-interiorwall-1-v1",
+    "label": "Brick Interior Wall 1 · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-interiorwall-3-v1",
+    "label": "Brick Interior Wall 3 · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-interiorwall-4-v1",
+    "label": "Brick Interior Wall 4 · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-ornament-horizontal-v1",
+    "label": "Brick Ornament Horizontal · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-plain-1-v1",
+    "label": "Brick Plain 1 · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-plain-3-v1",
+    "label": "Brick Plain 3 · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-plain-3-nowear-v1",
+    "label": "Brick Plain 3 no Wear · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-plain-4-v1",
+    "label": "Brick Plain 4 · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-redwhite-doublewindow-v1",
+    "label": "Brick Red White Double Window · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-toptrim-v1",
+    "label": "Brick Top Trim · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-toptrim-90angle-l-v1",
+    "label": "Brick Top Trim 90Angle L · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-toptrim-90angle-r-v1",
+    "label": "Brick Top Trim 90Angle R · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-toptrim-corner-v1",
+    "label": "Brick Top Trim Corner · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-window-curveddouble-v1",
+    "label": "Brick Window Curved Double · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-window-square-single-v1",
+    "label": "Brick Window Square Single · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-window-trim-v1",
+    "label": "Brick Window Trim · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-brick-window-trim-single-v1",
+    "label": "Brick Window Trim Single · Downtown",
+    "category": "Mattoni",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-building-large-2-v1",
+    "label": "Building Large 2 · Downtown",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-building-medium-2-001-v1",
+    "label": "Building Medium 2 001 · Downtown",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-building-small-1-v1",
+    "label": "Building Small 1 · Downtown",
+    "category": "Edifici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-brick-90angle-l-v1",
+    "label": "Cornice Brick 90Angle L · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-brick-90angle-r-v1",
+    "label": "Cornice Brick 90Angle R · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-brick-center-v1",
+    "label": "Cornice Brick Center · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-brick-l-v1",
+    "label": "Cornice Brick L · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-brick-r-v1",
+    "label": "Cornice Brick R · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-metal-90angle-l-v1",
+    "label": "Cornice Metal 90Angle L · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-metal-90angle-r-v1",
+    "label": "Cornice Metal 90Angle R · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-metal-center-v1",
+    "label": "Cornice Metal Center · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-metal-l-v1",
+    "label": "Cornice Metal L · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-metal-r-v1",
+    "label": "Cornice Metal R · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-trim-90angle-l-v1",
+    "label": "Cornice Trim 90Angle L · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-trim-90angle-r-v1",
+    "label": "Cornice Trim 90Angle R · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-trim-center-v1",
+    "label": "Cornice Trim Center · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-trim-l-v1",
+    "label": "Cornice Trim L · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-cornice-trim-r-v1",
+    "label": "Cornice Trim R · Downtown",
+    "category": "Cornici",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-arrowforwardleft-v1",
+    "label": "Decal Arrow Forward Left · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-arrowforwardright-v1",
+    "label": "Decal Arrow Forward Right · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-arrowstraight-v1",
+    "label": "Decal Arrow Straight · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-arrowturnleft-v1",
+    "label": "Decal Arrow Turn Left · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-arrowturnright-v1",
+    "label": "Decal Arrow Turn Right · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-bikelane-v1",
+    "label": "Decal Bikelane · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-brokenline-straight-v1",
+    "label": "Decal Broken Line Straight · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-crosswalk-v1",
+    "label": "Decal Crosswalk · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-crosswalk-wide-v1",
+    "label": "Decal Crosswalk Wide · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-curve-2lane-stripe-v1",
+    "label": "Decal Curve 2Lane Stripe · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-curve-4laneshort-v1",
+    "label": "Decal Curve 4Lane Short · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-curve-4laneshort-doubleyellow-v1",
+    "label": "Decal Curve 4Lane Short Double Yellow · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-curve-4laneshort-stripe-v1",
+    "label": "Decal Curve 4Lane Short Stripe · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-doubleyellow-straight-v1",
+    "label": "Decal Double Yellow Straight · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-only-v1",
+    "label": "Decal Only · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-slow-v1",
+    "label": "Decal Slow · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-decal-stop-v1",
+    "label": "Decal Stop · Downtown",
+    "category": "Segnaletica",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-doorframe-metal-single-v1",
+    "label": "Door Frame Metal Single · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-doorframe-trim-v1",
+    "label": "Door Frame Trim · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-doorframe-wooden-v1",
+    "label": "Door Frame Wooden · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-door-1-v1",
+    "label": "Door 1 · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-door-2-v1",
+    "label": "Door 2 · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-door-3-v1",
+    "label": "Door 3 · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-entrance-concrete-2x1-v1",
+    "label": "Entrance Concrete 2x1 · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-entrance-concrete-2x2-v1",
+    "label": "Entrance Concrete 2x2 · Downtown",
+    "category": "Ingressi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-floor-2x2-v1",
+    "label": "Floor 2x2 · Downtown",
+    "category": "Pavimenti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-floor-4x4-v1",
+    "label": "Floor 4x4 · Downtown",
+    "category": "Pavimenti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-floor-inset-v1",
+    "label": "Floor Inset · Downtown",
+    "category": "Pavimenti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-column-bottom-v1",
+    "label": "Metal Column Bottom · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-column-center-v1",
+    "label": "Metal Column Center · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-column-small-bottom-v1",
+    "label": "Metal Column Small Bottom · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-column-small-center-v1",
+    "label": "Metal Column Small Center · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-column-small-top-v1",
+    "label": "Metal Column Small Top · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-column-top-v1",
+    "label": "Metal Column Top · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-firstfloor-wall-v1",
+    "label": "Metal First Floor Wall · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-firstfloor-wall-1-v1",
+    "label": "Metal First Floor Wall 1 · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-firstfloor-window-v1",
+    "label": "Metal First Floor Window · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-fullwindow-v1",
+    "label": "Metal Full Window · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-plain-1-v1",
+    "label": "Metal Plain 1 · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-plain-3-v1",
+    "label": "Metal Plain 3 · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-window-v1",
+    "label": "Metal Window · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-metal-window-half-v1",
+    "label": "Metal Window Half · Downtown",
+    "category": "Facciate metalliche",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-prop-acunit-v1",
+    "label": "Prop ACUnit · Downtown",
+    "category": "Arredo urbano",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-prop-bollard-v1",
+    "label": "Prop Bollard · Downtown",
+    "category": "Arredo urbano",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-prop-drain-v1",
+    "label": "Prop Drain · Downtown",
+    "category": "Arredo urbano",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-prop-manholecover-v1",
+    "label": "Prop Manhole Cover · Downtown",
+    "category": "Arredo urbano",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-prop-planter-single-v1",
+    "label": "Prop Planter Single · Downtown",
+    "category": "Arredo urbano",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-2x2-v1",
+    "label": "Roof 2x2 · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-2x2-90angle-center-v1",
+    "label": "Roof 2x2 90Angle Center · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-2x2-90angle-l-v1",
+    "label": "Roof 2x2 90Angle L · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-2x2-90angle-r-v1",
+    "label": "Roof 2x2 90Angle R · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-4x4-v1",
+    "label": "Roof 4x4 · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slatecornice-center-v1",
+    "label": "Roof Slate Cornice Center · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slatecornice-corner-v1",
+    "label": "Roof Slate Cornice Corner · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slatecornice-innercorner-v1",
+    "label": "Roof Slate Cornice Inner Corner · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slatecornice-window-1-v1",
+    "label": "Roof Slate Cornice Window 1 · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slate-center-v1",
+    "label": "Roof Slate Center · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slate-corner-v1",
+    "label": "Roof Slate Corner · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slate-innercorner-v1",
+    "label": "Roof Slate Inner Corner · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-roof-slate-window-1-v1",
+    "label": "Roof Slate Window 1 · Downtown",
+    "category": "Tetti",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-corner-flat-3m-v1",
+    "label": "Sidewalk Corner Flat 3m · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-corner-flat-3m-stripe-v1",
+    "label": "Sidewalk Corner Flat 3m Stripe · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-corner-round-3m-v1",
+    "label": "Sidewalk Corner Round 3m · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-corner-round-3m-stripe-v1",
+    "label": "Sidewalk Corner Round 3m Stripe · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-nocurb-3m-v1",
+    "label": "Sidewalk No Curb 3m · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-planter-v1",
+    "label": "Sidewalk Planter · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-straight-3m-v1",
+    "label": "Sidewalk Straight 3m · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-sidewalk-straight-3m-stripe-v1",
+    "label": "Sidewalk Straight 3m Stripe · Downtown",
+    "category": "Marciapiedi",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-stairs-entrance-concrete-v1",
+    "label": "Stairs Entrance Concrete · Downtown",
+    "category": "Scale",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-stairs-rails-metal-v1",
+    "label": "Stairs Rails Metal · Downtown",
+    "category": "Scale",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-stairs-rails-metal-straight-1-v1",
+    "label": "Stairs Rails Metal Straight 1 · Downtown",
+    "category": "Scale",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-stairs-rails-metal-straight-2-v1",
+    "label": "Stairs Rails Metal Straight 2 · Downtown",
+    "category": "Scale",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-2lane-v1",
+    "label": "Street 2Lane · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-2lane-nosidewalk-v1",
+    "label": "Street 2Lane no Sidewalk · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-4lane-v1",
+    "label": "Street 4Lane · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-4lane-nosidewalk-v1",
+    "label": "Street 4Lane no Sidewalk · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-4wayintersection-v1",
+    "label": "Street 4Way Intersection · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-asphalt-6x6-v1",
+    "label": "Street Asphalt 6x6 · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-asphalt-9x9-v1",
+    "label": "Street Asphalt 9x9 · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-asphalt-curve-2lane-v1",
+    "label": "Street Asphalt Curve 2Lane · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-asphalt-curve-4lane-short-v1",
+    "label": "Street Asphalt Curve 4Lane Short · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-curve-2lane-v1",
+    "label": "Street Curve 2Lane · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-curve-2lane-curb-v1",
+    "label": "Street Curve 2Lane Curb · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-curve-4laneshort-v1",
+    "label": "Street Curve 4Lane Short · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-curve-4lane-short-curb-v1",
+    "label": "Street Curve 4Lane Short Curb · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-street-tintersection-v1",
+    "label": "Street TIntersection · Downtown",
+    "category": "Strade",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-90angle-topcover-v1",
+    "label": "Trim 90Angle Top Cover · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-column-bottom-v1",
+    "label": "Trim Column Bottom · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-column-center-v1",
+    "label": "Trim Column Center · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-column-top-v1",
+    "label": "Trim Column Top · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-corner-v1",
+    "label": "Trim Corner · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-firstfloor-wall-v1",
+    "label": "Trim First Floor Wall · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-firstfloor-window-001-v1",
+    "label": "Trim First Floor Window 001 · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-firstfloor-window-columns-v1",
+    "label": "Trim First Floor Window Columns · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-plain-3-v1",
+    "label": "Trim Plain 3 · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-wall-guard-v1",
+    "label": "Trim Wall Guard · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
+  },
+  {
+    "id": "quaternius-downtown-trim-window-v1",
+    "label": "Trim Window · Downtown",
+    "category": "Finiture",
+    "license": "CC0",
+    "source": "https://quaternius.com/packs/downtowncitymegakit.html"
   }
 ].map(Object.freeze));
 const catalogIds=new Set(importedCatalog.map(a=>a.id));
 export const isImported=id=>catalogIds.has(id);
 const loaded=new Map();
 export async function preloadCatalog(id){if(!isImported(id))throw Error('Unknown imported model');if(loaded.has(id))return loaded.get(id);const encoded=globalThis.CAE_GLB?.[id]??await fetch('./imported-assets/'+id+'.glb.b64').then(r=>{if(!r.ok)throw Error('Missing model');return r.text()});return preloadGLB(id,Uint8Array.from(atob(encoded.trim()),c=>c.charCodeAt(0)).buffer)}
+// Downtown meshes share the same PNGs. Clone the texture settings, retaining
+// the underlying Three.js Source so the renderer can reuse image data.
+const downtownTextures = new Map();
+function downtownManager() {
+ const manager = new T.LoadingManager();
+ manager.addHandler(/^downtown\/[a-f0-9]{20}\.png$/, {
+  load(uri, resolve, progress, reject) {
+   if (!downtownTextures.has(uri)) {
+    const source = globalThis.CAE_TEXTURES?.[uri] ?? './imported-assets/' + uri;
+    const task = new T.TextureLoader().loadAsync(source);
+    downtownTextures.set(uri, task);
+    task.catch(() => downtownTextures.delete(uri));
+   }
+   downtownTextures.get(uri).then(texture => resolve(texture.clone()), error => { manager.itemError(uri); reject(error); });
+  }
+ });
+ return manager;
+}
 let cloneRig;
 export async function preloadGLB(id,source){
  if(loaded.has(id))return loaded.get(id);
@@ -1021,7 +2110,18 @@ export async function preloadGLB(id,source){
   const {GLTFLoader}=await import('cinema/GLTFLoader');
   const {clone}=await import('cinema/SkeletonUtils');cloneRig=clone;
   const bytes=source instanceof ArrayBuffer?source:await fetch(source).then(r=>{if(!r.ok)throw Error('GLB download failed: '+id);return r.arrayBuffer()});
-  return new GLTFLoader().parseAsync(bytes,'');
+  if (!id.startsWith('quaternius-downtown-')) return new GLTFLoader().parseAsync(bytes,'');
+  const manager = downtownManager();
+  let failed;
+  manager.onError = uri => { failed = uri; };
+  const asset = await new GLTFLoader(manager).parseAsync(bytes,'');
+  if (failed) throw Error('Missing Downtown texture for ' + id);
+  // The kit uses vertex colors as wear masks for a custom shader.
+  // Standard glTF shading would multiply the albedo by the red mask.
+  asset.scene.traverse(node => {
+   if (node.isMesh && node.geometry.hasAttribute('color')) node.material.vertexColors = false;
+  });
+  return asset;
  })();
  loaded.set(id,task);
  try{const asset=await task;loaded.set(id,asset);return asset}catch(e){loaded.delete(id);throw e}

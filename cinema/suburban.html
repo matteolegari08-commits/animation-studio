@@ -14,13 +14,13 @@ dialog::backdrop{background:#08191fce}code{overflow-wrap:anywhere}input{width:10
 </style>
 <script type="importmap">{"imports":{"cinema/GLTFLoader":"./GLTFLoader.js","cinema/BufferGeometryUtils":"./BufferGeometryUtils.js","cinema/SkeletonUtils":"./SkeletonUtils.js","three":"../vendor/three.module.min.js"}}</script>
 <header><div><small>KENNEY / CC0 · 2.0</small><h1>City Kit Suburban</h1></div>
-<nav><a href="library.html">Library</a><select aria-label="Categoria"><option value="">Tutte le categorie</option></select></nav></header>
+<nav><a href="library.html?v=downtown2">Library</a><select aria-label="Categoria"><option value="">Tutte le categorie</option></select></nav></header>
 <p role="status">Caricamento…</p><main></main>
 <dialog><nav><strong></strong><button>Chiudi</button></nav>
 <canvas width="720" height="540"></canvas><input aria-label="Rotazione" type="range" min="-180" max="180" value="35"><code></code></dialog>
 <script type="module">
 import * as T from 'three';
-import {importedCatalog,preloadCatalog,importedResource} from './imported.js?v=suburban2';
+import {importedCatalog,preloadCatalog,importedResource} from './imported.js?v=downtown2';
 const $=s=>document.querySelector(s), dialog=$('dialog'), filter=$('select');
 const items=importedCatalog.filter(a=>a.source==='https://kenney.nl/assets/city-kit-suburban');
 const renderer=new T.WebGLRenderer({canvas:$('canvas'),antialias:true});

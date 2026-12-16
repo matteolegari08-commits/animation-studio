@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Downtown City · Animation Studio</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1260px;padding:3vw;background:#14252d;color:#eef8fa;font:16px system-ui}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a,small{color:#91d9ca}h1{margin:.4em 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,205px),1fr));gap:14px}
+button,select{background:#233b43;color:inherit;font:inherit;border:1px solid #37545a;border-radius:12px;padding:10px;cursor:pointer}
+button:hover,button:focus-visible{border-color:#91d9ca}img,canvas{width:100%;display:block;border-radius:7px;margin-bottom:8px}
+dialog{background:#14252d;color:inherit;border:1px solid #37545a;border-radius:14px;width:min(92vw,580px)}
+dialog::backdrop{background:#08191fce}code{overflow-wrap:anywhere}input{width:100%}
+</style>
+<script type="importmap">{"imports":{"cinema/GLTFLoader":"./GLTFLoader.js","cinema/BufferGeometryUtils":"./BufferGeometryUtils.js","cinema/SkeletonUtils":"./SkeletonUtils.js","three":"../vendor/three.module.min.js"}}</script>
+<header><div><small>QUATERNIUS / STANDARD · CC0</small><h1>Downtown City</h1></div>
+<nav><a href="library.html?v=downtown2">Library</a><select aria-label="Categoria"><option value="">Tutte le categorie</option></select></nav></header>
+<p role="status">Caricamento…</p><main></main>
+<dialog><nav><strong></strong><button>Chiudi</button></nav>
+<canvas width="720" height="540"></canvas><input aria-label="Rotazione" type="range" min="-180" max="180" value="35"><code></code></dialog>
+<script type="module">
+import * as T from 'three';
+import {importedCatalog,preloadCatalog,importedResource} from './imported.js?v=downtown2';
+const $=s=>document.querySelector(s), dialog=$('dialog'), filter=$('select');
+const items=importedCatalog.filter(a=>a.id.startsWith('quaternius-downtown-'));
+items.sort((a,b)=>Number(b.category==='Edifici')-Number(a.category==='Edifici')||a.category.localeCompare(b.category,'it'));
+const renderer=new T.WebGLRenderer({canvas:$('canvas'),antialias:true});
+const scene=new T.Scene(), camera=new T.PerspectiveCamera(32,4/3,.01,500);
+scene.background=new T.Color(0xcbd6da);
+const sun=new T.DirectionalLight(0xfff3db,2.1);
+sun.position.set(4,8,3);
+scene.add(sun,new T.HemisphereLight(0xffffff,0xc0ccd6,1.9));
+let current, overhead;
+function draw(angle){
+  const box=new T.Box3().setFromObject(current.root), center=box.getCenter(new T.Vector3());
+  const distance=box.getSize(new T.Vector3()).length()*1.92;
+  camera.position.setFromSphericalCoords(distance,overhead ? .48 : 1.14,angle*Math.PI/180).add(center);
+  camera.lookAt(center);
+  renderer.render(scene,camera);
+}
+function display(a){
+  current?.dispose();
+  current=importedResource(scene,a.id);
+  overhead=['Segnaletica','Strade','Marciapiedi','Pavimenti'].includes(a.category);
+  scene.background.set(a.category==='Segnaletica'?0x485461:0xcbd6da);
+  $('input').value=35;
+  draw(35);
+}
+$('input').oninput=e=>draw(+e.target.value);
+$('dialog button').onclick=()=>dialog.close();
+filter.onchange=()=>{for(const card of $('main').children)card.hidden=!!filter.value&&card.dataset.category!==filter.value};
+for(const c of new Set(items.map(a=>a.category)))filter.add(new Option(c,c));
+let count=0;
+for(const a of items){
+  const card=document.createElement('button');
+  card.dataset.category=a.category;
+  card.textContent=a.label.replace(' · Downtown','');
+  try{
+    await preloadCatalog(a.id);
+    if(dialog.open)await new Promise(resolve=>dialog.addEventListener('close',resolve,{once:true}));
+    renderer.setSize(360,270,false);
+    display(a);
+    const img=new Image();
+    img.alt='';
+    img.src=renderer.domElement.toDataURL();
+    card.prepend(img);
+    const category=document.createElement('small');
+    category.style.display='block';
+    category.textContent=a.category;
+    card.append(category);
+    card.onclick=()=>{
+      renderer.setSize(720,540,false);
+      display(a);
+      $('strong').textContent=a.label;
+      $('code').textContent=a.id;
+      dialog.showModal();
+    };
+    count++;
+  }catch(error){card.disabled=true;card.append(' · '+error.message)}
+  $('main').append(card);
+  filter.onchange();
+  $('p').textContent=count+' / '+items.length+' modelli caricati · Seleziona un modello per ruotarlo e leggere il suo ID.';
+}
+</script></html>

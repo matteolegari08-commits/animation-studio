@@ -11,3 +11,5 @@ proof/
 outputs/
 !suburban.html
 !IMPORT-SUBURBAN.json
+!downtown.html
+!IMPORT-DOWNTOWN.json

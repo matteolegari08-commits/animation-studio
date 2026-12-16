@@ -23,6 +23,22 @@ export function character(key, overrides={}) {
     return "data:text/javascript;base64," + base64.b64encode(source.encode()).decode()
 
 
+def downtown_textures(embedded):
+    """Include each shared PNG once, only for models used in this film."""
+    wanted = {key for key in embedded if key.startswith("quaternius-downtown-")}
+    if not wanted:
+        return {}
+    manifest = json.loads((C / "IMPORT-DOWNTOWN.json").read_text(encoding="utf-8"))
+    models = {row["id"]: row["textures"] for row in manifest["models"]}
+    images = {}
+    for name in sorted({name for key in wanted for name in models[key]}):
+        if not re.fullmatch(r"[a-f0-9]{20}\.png", name):
+            raise ValueError("Invalid Downtown texture name")
+        data = (C / "imported-assets" / "downtown" / name).read_bytes()
+        images["downtown/" + name] = "data:image/png;base64," + base64.b64encode(data).decode()
+    return images
+
+
 def pack(audio=False, episode="ciambella", library=None):
     if not re.fullmatch("[a-zA-Z0-9_-]+", episode):
         raise ValueError("Invalid episode identifier")
@@ -65,7 +81,7 @@ def pack(audio=False, episode="ciambella", library=None):
     return f"""<!doctype html><html lang="it"><meta charset="utf-8"><title>Animation Studio • Cinema</title>
 <style>@font-face{{font-family:Lilita;src:url(data:font/woff2;base64,{font})}}body{{margin:0;display:grid;place-items:center;height:100dvh;background:#160e1b}}canvas{{height:100dvh;max-width:100vw;object-fit:contain;cursor:pointer}}</style>
 <body><canvas title="Play / pausa"></canvas>{player}
-<script>globalThis.CAE_GLB={json.dumps(embedded)}</script><script type="importmap">{json.dumps({'imports':imports})}</script><script type="module">import 'cinema/main'</script>
+<script>globalThis.CAE_GLB={json.dumps(embedded)};globalThis.CAE_TEXTURES={json.dumps(downtown_textures(embedded))}</script><script type="importmap">{json.dumps({'imports':imports})}</script><script type="module">import 'cinema/main'</script>
 <!--{licenses}--></body></html>"""
 
 
