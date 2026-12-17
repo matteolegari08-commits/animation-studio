@@ -6,7 +6,16 @@ sr=48000
 def clip(a,b,speed):
  return np.frombuffer(subprocess.check_output(['ffmpeg','-v','error','-i',sys.argv[1],'-af',f'atrim=start={a}:end={b},asetpts=PTS-STARTPTS,atempo={speed}','-ar','48000','-ac','1','-f','f32le','-']),'<f4')
 voice=np.zeros(sr*35)
-# Liam edits
+edits=[(0, 4.76, 0, 1.195), (4.99, 10.17, 4, 1.12), (10.49, 13.89, 8.65, 1.02), (14.2, 18.22, 12, 1.01), (18.49, 21.82, 16, 0.88), (21.98, 27.81, 20, 1.02), (28.08, 30.65, 25.79, 0.86), (30.78, 36.27, 29, 0.92)]
+end=0
+for a,b,d,s in edits:
+ v=clip(a,b,s)
+ start=round(d*sr)
+ assert start>=end
+ end=start+len(v)
+ print(d,end/sr)
+ voice[start:end]=v
+voice*=.105/np.sqrt(np.mean(voice**2))
 rng=np.random.default_rng(42)
 bed=np.zeros((len(voice),2))
 def note(at,d,f,g,dec=2,pan=0,attack=.012,end=None,noise=0):
