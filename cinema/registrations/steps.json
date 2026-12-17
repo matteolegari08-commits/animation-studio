@@ -1,0 +1,42 @@
+{
+  "approved": true,
+  "id": "steps",
+  "title": "Every Step Doubles in Length",
+  "production": "30 s · 1080 × 1920 · 30 fps",
+  "stats": "11 camera setups · Whatiffly",
+  "modules": [],
+  "assets": [
+    {
+      "id": "football-pitches-miniature-v1",
+      "module": "price-steps-assets",
+      "factory": "pitches",
+      "label": "Tre campi da calcio (diorama)",
+      "category": "Ambientazioni",
+      "notes": "Source steps.js. Three marked pitches with stands and lamps; miniature scale (original 9/358.4); ground Y=0, longitudinal axis +Z. Ground cropped to the diorama."
+    },
+    {
+      "id": "aerial-city-miniature-v1",
+      "module": "price-steps-assets",
+      "factory": "aerial",
+      "label": "Città in miniatura con fiume",
+      "category": "Ambientazioni",
+      "notes": "Source steps.js. Procedural aerial city, river and bridges; fixed per-instance seed option; ground cropped to the diorama. Use overhead camera."
+    },
+    {
+      "id": "stylized-earth-v1",
+      "module": "price-steps-assets",
+      "factory": "earth",
+      "label": "Terra con atmosfera",
+      "category": "Oggetti",
+      "notes": "Source steps.js. Procedural stylized texture, radius 1, centre pivot; deterministic tick(seconds) rotates surface. No geographical accuracy claim."
+    },
+    {
+      "id": "stylized-moon-v1",
+      "module": "price-steps-assets",
+      "factory": "moon",
+      "label": "Luna craterizzata",
+      "category": "Oggetti",
+      "notes": "Source steps.js. Procedural craters, radius 1, centre pivot; deterministic tick(seconds) rotates surface. Scale separately from Earth."
+    }
+  ]
+}

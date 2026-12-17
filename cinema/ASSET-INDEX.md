@@ -336,3 +336,15 @@ Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColo
 - quaternius-downtown-trim-plain-3-v1 — Finiture — Trim Plain 3 · Downtown
 - quaternius-downtown-trim-wall-guard-v1 — Finiture — Trim Wall Guard · Downtown
 - quaternius-downtown-trim-window-v1 — Finiture — Trim Window · Downtown
+
+- cinematic-coupe-v1 (price-steps-assets.js): Coupé di lusso. Source price.js / steps.js (same car, registered once). Procedural, 4.97 units long, forward +Z, ground Y=0, options.color; wheels static.
+
+- metropolitan-district-v1 (price-steps-assets.js): Quartiere metropolitano. Source price.js. Procedural facades, paved plaza and lamps; seed option, foreground at origin, camera faces -Z. No characters or car.
+
+- football-pitches-miniature-v1 (price-steps-assets.js): Tre campi da calcio (diorama). Source steps.js. Three marked pitches with stands and lamps; miniature scale (original 9/358.4); ground Y=0, longitudinal axis +Z. Ground cropped to the diorama.
+
+- aerial-city-miniature-v1 (price-steps-assets.js): Città in miniatura con fiume. Source steps.js. Procedural aerial city, river and bridges; fixed per-instance seed option; ground cropped to the diorama. Use overhead camera.
+
+- stylized-earth-v1 (price-steps-assets.js): Terra con atmosfera. Source steps.js. Procedural stylized texture, radius 1, centre pivot; deterministic tick(seconds) rotates surface. No geographical accuracy claim.
+
+- stylized-moon-v1 (price-steps-assets.js): Luna craterizzata. Source steps.js. Procedural craters, radius 1, centre pivot; deterministic tick(seconds) rotates surface. Scale separately from Earth.
