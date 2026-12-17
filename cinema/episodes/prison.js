@@ -571,9 +571,5 @@ function overlay(c,t){
  if(row)text(c,row[1],521,t>=29?1648:1447,77,878,'#fff',14);
  c.restore()
 }
-const cues=[[0,"You get"],[0.43,"a hundred million dollars"],[1.46,"if you survive"],[2.05,"one year"],[2.59,"in one of these"],[3.3,"three places."],
-[4,"Number one."],[4.83,"An abandoned city."],[5.87,"Unlimited food,"],[6.79,"electricity,"],[7.51,"and anything you need."],[8.58,"But every night,"],[9.69,"you hear footsteps"],[10.86,"outside your window."],
-[12,"Number two."],[12.86,"A luxury mansion"],[14.06,"with everything"],[14.91,"you could ever want."],[16,"But every night"],[16.85,"at midnight,"],[17.71,"something tries"],[18.84,"to get inside."],
-[20,"Number three."],[20.79,"A fully automated"],[21.87,"space station."],[22.75,"You're perfectly safe,"],[23.81,"with enough supplies"],[24.69,"for a year."],[25.55,"But you can never"],[26.76,"contact another"],[27.8,"human being."],
-[29,"One year."],[29.93,"A hundred million dollars."],[31.7,"No second chances."],[33.05,"Which one"],[33.86,"are you choosing?"]];
+const cues=[[0, "You get a hundred"], [0.76, "million dollars"], [1.43, "if you survive"], [2.06, "one year"], [2.56, "in one of these"], [3.3, "three places."], [4, "Number one."], [4.79, "An abandoned city."], [6.04, "Unlimited food,"], [7.04, "electricity,"], [7.57, "and anything you need."], [8.64, "But every night,"], [9.89, "you hear footsteps"], [10.76, "outside your window."], [12, "Number two."], [12.95, "A luxury mansion"], [14.1, "with everything"], [14.77, "you could ever want."], [16, "But every night"], [16.73, "at midnight,"], [17.73, "something tries"], [18.45, "to get inside."], [20, "Number three."], [20.96, "A fully automated"], [22.14, "space station."], [22.97, "You're perfectly safe,"], [24.02, "with enough supplies"], [24.88, "for a year."], [25.79, "But you can never"], [26.92, "contact another"], [27.76, "human being."], [29, "One year."], [30.12, "A hundred million dollars."], [32.25, "No second chances."], [33.81, "Which one are you choosing?"]];
 export default {duration:35,shots,setup,overlay};
