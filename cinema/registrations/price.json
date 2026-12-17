@@ -1,0 +1,28 @@
+{
+  "approved": true,
+  "id": "price",
+  "title": "Everyone Has a Price Tag",
+  "production": "25 s · 1080 × 1920 · 30 fps",
+  "stats": "15 inquadrature · Whatiffly",
+  "modules": [
+    "price-steps-assets"
+  ],
+  "assets": [
+    {
+      "id": "cinematic-coupe-v1",
+      "module": "price-steps-assets",
+      "factory": "coupe",
+      "label": "Coupé di lusso",
+      "category": "Oggetti",
+      "notes": "Source price.js / steps.js (same car, registered once). Procedural, 4.97 units long, forward +Z, ground Y=0, options.color; wheels static."
+    },
+    {
+      "id": "metropolitan-district-v1",
+      "module": "price-steps-assets",
+      "factory": "district",
+      "label": "Quartiere metropolitano",
+      "category": "Ambientazioni",
+      "notes": "Source price.js. Procedural facades, paved plaza and lamps; seed option, foreground at origin, camera faces -Z. No characters or car."
+    }
+  ]
+}
