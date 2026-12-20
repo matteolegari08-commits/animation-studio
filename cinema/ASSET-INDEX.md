@@ -336,3 +336,5 @@ Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColo
 - quaternius-downtown-trim-plain-3-v1 — Finiture — Trim Plain 3 · Downtown
 - quaternius-downtown-trim-wall-guard-v1 — Finiture — Trim Wall Guard · Downtown
 - quaternius-downtown-trim-window-v1 — Finiture — Trim Window · Downtown
+
+- whatiffly-match-ball-v1 (football-kit.js): Match football. Ball, twelve dark pentagons. Set radius in scene units, rotate root for rolling.
