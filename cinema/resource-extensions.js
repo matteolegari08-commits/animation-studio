@@ -1,3 +1,4 @@
+import {chessSet as asset_whatiffly_chess_set_v1} from "cinema/chess-set";
 import {cab as asset_metro_taxi_v1} from "cinema/dusk";
 import {junction as asset_dusk_junction_v1} from "cinema/dusk";
 import {clock as asset_death_timer_v1} from "cinema/hourglass";
@@ -8,6 +9,7 @@ import {probe,angler,beacon,reef} from 'cinema/abyss';
 import {snail,salt,city} from 'cinema/fuga';
 import {jake,mia,chair,trattoria,dinner} from 'cinema/firstdate';
 export const extensions={
+ "whatiffly-chess-set-v1":{label:"Tournament chess set",category:"Oggetti",create:asset_whatiffly_chess_set_v1},
  "metro-taxi-v1":{label:"Taxi urbano",category:"Oggetti",create:asset_metro_taxi_v1},
  "dusk-junction-v1":{label:"Incrocio al tramonto con vicolo",category:"Ambientazioni",create:asset_dusk_junction_v1},
  "death-timer-v1":{label:"Death Timer",category:"Oggetti",create:asset_death_timer_v1},

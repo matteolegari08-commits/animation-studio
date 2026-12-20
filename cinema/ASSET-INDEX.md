@@ -336,3 +336,5 @@ Jake and Mia accept options skinTone, hairColor, shirtColor, pantsColor, eyeColo
 - quaternius-downtown-trim-plain-3-v1 — Finiture — Trim Plain 3 · Downtown
 - quaternius-downtown-trim-wall-guard-v1 — Finiture — Trim Wall Guard · Downtown
 - quaternius-downtown-trim-window-v1 — Finiture — Trim Window · Downtown
+
+- whatiffly-chess-set-v1 (chess-set.js): Tournament chess set. 8×8, 32 pieces. White at +Z, a1 dark. position() accepts non-capturing coordinate moves from the initial position. Optional size in scene units.
